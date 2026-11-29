@@ -1,84 +1,45 @@
 {
-  "generated_at": "2026-11-29T06:45:00.722978+00:00",
+  "generated_at": "2026-11-29T11:44:28.133833+00:00",
   "lookback_hours": 24,
   "world": [
+    {
+      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
+      "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+      "importance": 8,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
+        "מלחמה"
+      ],
+      "published": "Sun, 29 Nov 2026 10:50:38 +0000"
+    },
     {
       "title": "Taiwan's local elections could have big impact on geopolitics across the region",
       "source": "NPR World",
       "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
       "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-      "importance": 8,
+      "importance": 7,
       "topics": [
         "טייוואן",
-        "סין",
-        "בחירות"
+        "בחירות",
+        "סין"
       ],
       "published": "Sat, 28 Nov 2026 17:24:42 -0500"
     },
     {
-      "title": "Netanyahu proposes rotational govt as he fights for survival",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
-      "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "ממשלה"
-      ],
-      "published": "Sun, 29 Nov 2026 03:07:13 +0000"
-    },
-    {
-      "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
-      "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "ארצות הברית",
-        "דיפלומטיה"
-      ],
-      "published": "Sun, 29 Nov 2026 03:03:48 +0000"
-    },
-    {
-      "title": "הכטב\"מים שהקפיצו אלפי חיילים בבריטניה - והשימוש האיראני בלוויינים של מאסק",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/h1zbwwy1qe",
-      "summary": "לפי \"פייננשל טיימס\", כ-6 כטב\"מים הופיעו סביב בסיס חיל האוויר האמריקני הגדול מסוגו באירופה, נהדפו - אך לא אותרו. איראן חשודה, הרשויות לא יודעות אם הכטב\"מים נשאו אמל\"ח או ציוד ריגול. במקביל, \"וושינגטון פוסט\" חשף כי טהרן השתמשה ברשת הלוויינים \"סטארלינק\" לצרכים צבאיים - והמיליארדר הזועם פיטר בכירים בחברה: \"מי שולט בנכס צבאי משמעותי - ארה\"ב או אדם פרטי?\"",
-      "importance": 8,
-      "topics": [
-        "איראן",
-        "ארצות-הברית",
-        "ביטחון"
-      ],
-      "published": "Sun, 29 Nov 2026 05:16:51 +0200"
-    },
-    {
-      "title": "\"הקשר הישראלי\" בהפצצת הגשר של פוטין. זלנסקי המום מטראמפ: \"כמו להגיד שהיטלר חבר\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/h10s5p00yxg",
-      "summary": "אוקראינה שיגרה עוד מתקפת ענק על רוסיה, עם יותר מ-1,200 כטב\"מים, וב\"וול סטריט ג'ורנל\" חשפו: המתקפה על גשר קרים האסטרטגי נעשתה גם בעזרת שירות לווייני של חברה ישראלית, כחלופה לשיבושים האמריקניים בשימוש ב\"סטארלינק\" של SpaceX. זלנסקי בביקורת חריפה על טראמפ, שאמר שפוטין \"חבר\" שלו - והשווה זאת לאמירה שהיטלר הוא \"חבר\" בעיצומה של מלחה\"ע ה-2: \"זה מוזר\"",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "ישראל"
-      ],
-      "published": "Sun, 29 Nov 2026 00:06:31 +0200"
-    },
-    {
-      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "title": "Israeli leadership rivals hold talks to break election deadlock",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
       "importance": 7,
       "topics": [
         "ישראל",
-        "פוליטיקה",
-        "בחירות"
+        "בחירות",
+        "ממשלה"
       ],
-      "published": "Sun, 29 Nov 2026 04:12:53 GMT"
+      "published": "Sun, 29 Nov 2026 09:15:55 GMT"
     },
     {
       "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
@@ -88,53 +49,117 @@
       "importance": 7,
       "topics": [
         "מיאנמר",
-        "אבטחה",
-        "זכויות אדם"
+        "ביטחון",
+        "אסון"
       ],
       "published": "Sat, 28 Nov 2026 16:53:20 GMT"
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "עזה",
-        "קונפליקט"
+        "אסון",
+        "אפגניסטן"
       ],
-      "published": "Sat, 28 Nov 2026 10:34:58 GMT"
+      "published": "Sat, 28 Nov 2026 14:10:01 GMT"
     },
     {
-      "title": "Spain votes as far right eyes first government role in half a century",
+      "title": "Why Spain's election is so important",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "importance": 7,
+      "topics": [
+        "בחירות",
+        "ספרד",
+        "פוליטיקה"
+      ],
+      "published": "Sun, 29 Nov 2026 08:41:47 GMT"
+    },
+    {
+      "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
-      "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+      "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+      "summary": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
+      "importance": 7,
+      "topics": [
+        "בית הדין הבינלאומי",
+        "פיליפינים",
+        "דוטרטה"
+      ],
+      "published": "Sun, 29 Nov 2026 10:15:23 +0000"
+    },
+    {
+      "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
+      "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+      "importance": 7,
+      "topics": [
+        "תימן",
+        "סעודיה",
+        "חות'ים"
+      ],
+      "published": "Sun, 29 Nov 2026 09:05:49 +0000"
+    },
+    {
+      "title": "בחירות גורליות בספרד: רה\"מ האנטי-ישראלי \"לא מדמיין הפסד\", גם מנהיג הימין טוען ל\"טבח בעזה\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/s1oibsyyqg",
+      "summary": "מיליונים מצביעים בבחירות שהפכו למשאל עם על שלטונו בן 8 השנים של פדרו סנצ'ס, \"כוכב השמאל העולמי\" בשל מתקפותיו על ישראל, התנגדותו לטראמפ ומדיניות הגירה פתוחה. הסקרים חוזים ניצחון ל\"טכנוקרט\" ומנהיג הימין אלברטו נונייס פייחו, שמבטיח לשים סוף ל\"שנים של שחיתות\", ותוקף את סנצ'ס על ניהול כושל שהביא לזינוק ביוקר המחיה ולהסתערות המהגרים על סאוטה. כדי לסלקו מהשלטון הוא יצטרך את הימין הקיצוני - שמבטיח \"פחות ב",
       "importance": 7,
       "topics": [
         "ספרד",
         "בחירות",
-        "פוליטיקה"
-      ],
-      "published": "Sun, 29 Nov 2026 04:50:30 +0000"
-    },
-    {
-      "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
-      "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
-      "importance": 7,
-      "topics": [
-        "טייוואן",
-        "סין",
         "גיאופוליטיקה"
       ],
-      "published": "Sun, 29 Nov 2026 04:14:06 +0000"
+      "published": "Sun, 29 Nov 2026 12:01:15 +0200"
+    },
+    {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+      "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+      "importance": 6,
+      "topics": [
+        "פקיסטן",
+        "סעודיה",
+        "חות'ים"
+      ],
+      "published": "Sun, 29 Nov 2026 06:29:44 -0500"
     }
   ],
   "business": [],
   "tech": [
+    {
+      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+      "summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
+      "importance": 7,
+      "topics": [
+        "Meta",
+        "רגולציה",
+        "פרטיות"
+      ],
+      "published": "Sun, 29 Nov 2026 11:00:00 +0000"
+    },
+    {
+      "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
+      "summary": "אם אתם עובדים בפיתוח תוכנה, ברשתות או באבטחת מידע, במשרד העבודה מעריכים שה-AI עלול לפגוע משמעותית בביקוש לתפקידים שלכם. אבל זה לא עוצר רק בהייטק הישראלי, וההשפעה עלולה להתרחב הרבה מעבר לכך. פחות משרות פתוחות, וגם השכר עלול להיפגע דוח חדש של משרד העבודה טוען כי כ-290 אלף מתוך 476 אלף המשרות במקצועות ההייטק בישראל […] The post דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI appeared",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "הייטק ישראלי",
+        "שוק העבודה"
+      ],
+      "published": "Sun, 29 Nov 2026 10:08:40 +0000"
+    },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "source": "TechCrunch",
@@ -143,7 +168,7 @@
       "importance": 6,
       "topics": [
         "AI",
-        "OpenAI",
+        "משפטי",
         "Apple"
       ],
       "published": "Sat, 28 Nov 2026 17:46:47 +0000"
@@ -162,28 +187,15 @@
       "published": "2026-11-28T11:04:47-05:00"
     },
     {
-      "title": "החוקרים הישראלים שמלמדים AI לעצב פונטים",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/israeli-ai-research-variable-fonts-neurips-2026/",
-      "summary": "לפני עשר שנים, בסתיו 2016, התכנסו בוורשה הצוננת שבפולין נציגי גוגל, מיקרוסופט, אפל ואדובי, עמדו כנראה בפעם הראשונה בהיסטוריה יחדיו על במה, והכריזו על הסטנדרט (תקן) המשותף של הפונטים הווריאביליים. הפונטים (גופנים) שרובנו מכירים הם סטטיים ואינם ווריאביליים (משתנים). כאשר אנחנו משנים את הסגנון להיות נטוי (Italic), בעצם אנחנו מקבלים גרסה שונה לחלוטין של הפונט, […] The post החוקרים הישראלים שמלמדים AI ",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "מחקר",
-        "עיצוב"
-      ],
-      "published": "Sat, 28 Nov 2026 11:12:45 +0000"
-    },
-    {
       "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "source": "The Verge",
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
       "importance": 5,
       "topics": [
-        "Samsung",
         "AI",
-        "תמונות"
+        "Samsung",
+        "טכנולוגיה מובייל"
       ],
       "published": "2026-11-28T13:54:58-05:00"
     }
