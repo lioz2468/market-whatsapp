@@ -1,149 +1,150 @@
 {
-  "generated_at": "2026-11-30T06:45:03.136927+00:00",
+  "generated_at": "2026-11-30T13:17:00.118188+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
-      "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+      "title": "חיילים זרים על אדמת עזה - \"כבר מינואר\" | דיווח: אלה המדינות שישלחו כוחות לרצועה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sjqkuyj17g",
+      "summary": "לפי דיווח ברויטרס, כוח הייצוב הבינלאומי נערך להיפרס בחלקים מרצועת עזה כבר עם תחילת השנה האזרחית החדשה. הקבינט אישר אמש להכניס כ-4,000 חיילים ל\"פיילוט ראשון\" אחרי לחץ אמריקני כבד, חמש מדינות צפויות לשלוח לוחמים",
+      "importance": 9,
+      "topics": [
+        "עזה",
+        "כוחות בינלאומיים",
+        "ישראל"
+      ],
+      "published": "Mon, 30 Nov 2026 14:28:04 +0200"
+    },
+    {
+      "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
+      "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
       "importance": 8,
       "topics": [
-        "איראן",
-        "מפרץ פרס",
-        "ביטחון ים"
-      ],
-      "published": "Mon, 30 Nov 2026 03:57:40 +0000"
-    },
-    {
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "importance": 7,
-      "topics": [
-        "תימן",
-        "הוותים",
-        "סעודיה"
-      ],
-      "published": "Sun, 29 Nov 2026 21:25:49 GMT"
-    },
-    {
-      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
-      "summary": "James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.",
-      "importance": 7,
-      "topics": [
-        "פנגיה",
+        "צפון קוריאה",
         "סין",
-        "טייוואן"
+        "דיפלומטיה"
       ],
-      "published": "Mon, 30 Nov 2026 04:47:46 +0000"
+      "published": "Mon, 30 Nov 2026 09:12:54 GMT"
     },
     {
-      "title": "Spain swings to the right, handing Vox kingmaker role",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
-      "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
-      "importance": 7,
-      "topics": [
-        "ספרד",
-        "בחירות",
-        "קיצוניות"
-      ],
-      "published": "Mon, 30 Nov 2026 04:34:32 +0000"
-    },
-    {
-      "title": "Israel to seek death penalty for Palestinian in first case under new law",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
-      "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "פלסטינים",
-        "מדיניות משפטית"
-      ],
-      "published": "Mon, 30 Nov 2026 02:04:11 +0000"
-    },
-    {
-      "title": "הקרב על אנשי הקבע - והצניחה המדאיגה: קצינים נוטים שלא לחתום על הארכת שירות",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra5095083",
-      "summary": "העומס שלא מפסיק כבר 3 שנים, השחיקה המתמשכת, התנאים, והנתון שחושף: מאגר העתודה הפיקודית ל-2028 צנח כבר עכשיו מ-800 ל-500 איש בלבד. בצה\"ל מודאגים מתופעה הולכת ומתרחבת של כוח אדם איכותי שלא רואה בו את עתידו. הפגיעה בצבא - ומה הוא מתכנן לעשות כדי להפוך את המשך השירות למשתלם",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "צה\"ל",
-        "ביטחון"
-      ],
-      "published": "Mon, 30 Nov 2026 07:15:38 +0200"
-    },
-    {
-      "title": "Switzerland votes to ease strict arms export rules",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-      "importance": 6,
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "importance": 8,
       "topics": [
-        "שוויץ",
-        "מדיניות ביטחון",
-        "ניטרליות"
+        "בית דין בינלאומי",
+        "פיליפינים",
+        "משפט"
       ],
-      "published": "Sun, 29 Nov 2026 14:09:46 GMT"
+      "published": "Mon, 30 Nov 2026 02:00:50 GMT"
     },
     {
-      "title": "Bangladesh must not let political violence take over",
+      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
-      "summary": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.",
-      "importance": 6,
+      "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
+      "summary": "Israel, with US support, pushes to end UNIFIL's mandate, but officials worry about vacuum in southern Lebanon.",
+      "importance": 8,
       "topics": [
-        "בנגלדש",
-        "משבר פוליטי",
-        "אלימות"
+        "לבנון",
+        "UNIFIL",
+        "ישראל"
       ],
-      "published": "Mon, 30 Nov 2026 06:21:23 +0000"
+      "published": "Mon, 30 Nov 2026 10:15:12 +0000"
     },
     {
-      "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
-      "summary": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time.",
-      "importance": 6,
+      "title": "נתניהו ביקש את הסכמת איזנקוט לתקיפה באיראן, טראמפ: אל תעשה זאת לפני הקמת ממשלה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/b1jkfr5yxl",
+      "summary": "פרסום ראשון: רה\"מ עדיין רוצה לתקוף בטווח הזמן המיידי, עם או בלי ארה\"ב, וניסה לרתום למהלך את יו\"ר ישר בפגישה ביניהם. עם זאת, לטענת איזנקוט \"המודיעין לא מצדיק פעולה דחופה\". כעת גם הנשיא האמריקני מעביר לנתניהו מסר פומבי ברור: אל תתקוף לפני השבעת ממשלה. בשיחה עם \"אקסיוס\" טראמפ גם הטיל ספק בדברי נתניהו שאיראן מנסה לפתח נשק כימי: \"ככה הוא טוען\"",
+      "importance": 8,
       "topics": [
-        "ספרד",
-        "בחירות",
-        "פדרו סנצ'ס"
+        "ישראל",
+        "איראן",
+        "ארה״ב"
       ],
-      "published": "Mon, 30 Nov 2026 05:42:53 +0000"
+      "published": "Mon, 30 Nov 2026 12:41:55 +0200"
     },
     {
-      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
-      "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
-      "importance": 6,
+      "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+      "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+      "importance": 7,
       "topics": [
-        "מיאנמר",
-        "גנוסיד",
-        "בין-לאומי"
+        "פיליפינים",
+        "משפט בינלאומי",
+        "זכויות אדם"
       ],
-      "published": "Mon, 30 Nov 2026 00:47:55 +0000"
+      "published": "Mon, 30 Nov 2026 05:00:00 -0500"
+    },
+    {
+      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
+      "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "importance": 7,
+      "topics": [
+        "צפון קוריאה",
+        "סין",
+        "גיאופוליטיקה"
+      ],
+      "published": "Mon, 30 Nov 2026 03:40:34 -0500"
+    },
+    {
+      "title": "Modi revives bill to dramatically redraw India's political map",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
+      "importance": 7,
+      "topics": [
+        "הודו",
+        "פוליטיקה",
+        "בחירות"
+      ],
+      "published": "Mon, 30 Nov 2026 10:07:27 GMT"
+    },
+    {
+      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+      "importance": 7,
+      "topics": [
+        "אלסקה",
+        "רעידת אדמה",
+        "אסון טבע"
+      ],
+      "published": "Mon, 30 Nov 2026 09:52:09 GMT"
+    },
+    {
+      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "פוליטיקה",
+        "ממשלה"
+      ],
+      "published": "Sun, 29 Nov 2026 14:47:03 GMT"
     }
   ],
   "business": [
     {
-      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
       "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
-      "summary": "אופ\"ק פלוס נראה שישאיר את תפוקת הנפט ללא שינוי - וזו לא החלטה פשוטה. מאחורי הקלעים יש שתי בעיות רציניות: מלחמת איראן ומריבות פנימיות על כמה כל מדינה באמת יכולה לייצר. בינתיים ארה\"ב ממשיכה לגנוב נתחי שוק מהקרטל. מי שצריך לשים לב - מחירי הנפט ישפיעו על אינפלציה גלובלית, על חברות תעופה וספנות, ועל כל מי שמסתכל על הריבית.",
-      "importance": 8,
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "summary": "הפער בין AI אמריקאי לסיני עשוי להתרחב משמעותית עד 2027 - וזה לא מקרה.\n\nוושינגטון מהדקת את ההגבלות על ייצוא מעבדים מתקדמים לסין, ובמקביל מנסה לחסום טכניקה שבה מודלים סינים \"לומדים\" ממודלים אמריקאים מבלי לגשת ישירות לחומרה. שתי הדרכים שבהן סין עקפה את הפערים - הולכות להיסגר.\n\nמי שלא חושבים על זה מספיק: חברות ענן אירופאיות ואסייתיות שתכננו לבנות על תשתיות סיניות - פתאום הן צריכות לבחור צד.",
+      "importance": 9,
       "topics": [
-        "נפט",
-        "OPEC+",
-        "מחירים גלובליים"
+        "בינה מלאכותית",
+        "רגולציה",
+        "גיאופוליטיקה",
+        "טכנולוגיה"
       ],
       "tag": "גלובלי"
     },
@@ -173,6 +174,33 @@
         "מגמה מקרו"
       ],
       "tag": "ישראל"
+    },
+    {
+      "title": "Leon: OPEC+ Faces Surplus as Oil Demand Slows",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "נפט ב-2025 עשוי להיכנס לעודף - כך לפחות מעריכים ב-Rystad Energy. OPEC+ דחתה שתי החלטות מרכזיות על מכסות הפקה לשנה הבאה, בזמן שהמלחמה באיראן ממשיכה לסבך את הזרימה הגלובלית. הפרדוקס: יש שיבוש אמיתי באספקה, אבל הביקוש מאט מספיק כדי שעדיין ייתכן עודף. מי שצריך לשים לב - לא רק חברות אנרגיה. מחירי נפט נמוכים משפיעים ישירות על האינפלציה, על הריבית, ועל התחושה הכללית בשוק.",
+      "importance": 8,
+      "topics": [
+        "אנרגיה",
+        "אופק",
+        "שרשרת אספקה",
+        "נפט"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "summary": "ארה\"ב סגרה פרצה שאפשרה לסין להמשיך לרכוש שבבים מתקדמים - ועכשיו גם מנסה לחסום את טכניקת ה-distillation, שבה מודל סיני לומד מתוך מודל אמריקאי מתקדם בלי גישה ישירה אליו. לפי ההערכות, שני המהלכים יחד עלולים להרחיב משמעותית את הפער בין המודלים המובילים של שתי המדינות עד 2027.\n\nמי שפחות מדברים עליו: חברות הענן האסיאתיות וספקיות התשתיות שבנו את עצמן סביב הגישה הסינית לשבבים - הן עלולות להיפגע לא פחות מהמעבדות עצמן.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "רגולציה",
+        "תחרות דיגיטלית"
+      ],
+      "tag": "ארה\"ב"
     },
     {
       "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
@@ -212,9 +240,35 @@
         "שיבוש"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "מחירי הנפט צפויים לרשום את הירידה החודשית הראשונה שלהם מאז יוני - כ-20% ירידה בנובמבר לבד. זה מסיים רצף של ארבעה חודשים של עליות.\n\nמה שמעניין פה הוא שהירידה מגיעה בדיוק כשנחשפים סדקים פנימיים בתוך OPEC+. כשהקרטל לא מדבר בקול אחד, השוק מאבד את אחד המנועים המרכזיים שלו לתמיכה במחירים.\n\nההשפעה העקיפה: נפט זול יותר מקל על לחצי האינפלציה בישראל - ובמיוחד על מחירי האנרגיה והובלה.",
+      "importance": 7,
+      "topics": [
+        "אנרגיה",
+        "מחירי סחורות",
+        "גיאופוליטיקה"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
+    {
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Amazon",
+        "Microsoft"
+      ],
+      "published": "2026-11-30T08:14:30-05:00"
+    },
     {
       "title": "Jensen Huang scheduled to testify before Congress this week",
       "source": "The Verge",
@@ -229,55 +283,81 @@
       "published": "2026-11-29T16:43:48-05:00"
     },
     {
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
       "importance": 7,
       "topics": [
-        "אבטחה סייבר",
-        "פריצת נתונים"
+        "AI",
+        "הצפנה",
+        "פרטיות"
       ],
-      "published": "2026-11-29T15:02:26-05:00"
+      "published": "Mon, 30 Nov 2026 08:00:00 +0000"
+    },
+    {
+      "title": "גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/google-banned-engineer-by-mistake/",
+      "summary": "בואו נודה בזה. בין אם אנחנו רוצים או לא, חלק נכבד מהחיים שלנו מופקד בידי גוגל. המיילים, הקבצים וכמובן התמונות שלנו – רובם מקושרים לחשבון הגוגל שלנו, ואתם יודעים מה אומרים על ביצים וכמה כדאי לשים אותן בסל אחד. עצרתם פעם לחשוב מה יקרה ביום שבו חשבון הגוגל שלכם פשוט ייחסם ואתם תאבדו את הגישה […] The post גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה appeared first on גיקטיים .",
+      "importance": 7,
+      "topics": [
+        "גוגל",
+        "פרטיות",
+        "מדיניות"
+      ],
+      "published": "Mon, 30 Nov 2026 08:03:12 +0000"
+    },
+    {
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "importance": 6,
+      "topics": [
+        "SpaceX",
+        "אבטחה",
+        "סטארלינק"
+      ],
+      "published": "Sun, 29 Nov 2026 19:46:59 +0000"
+    },
+    {
+      "title": "US county court is now paper-only following cybersecurity incident",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+      "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice released by the court, and will continue until the database issues are resolved. […]",
+      "importance": 6,
+      "topics": [
+        "אבטחה סייבר",
+        "תקלה"
+      ],
+      "published": "2026-11-30T05:35:46-05:00"
+    },
+    {
+      "title": "אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/amazon-aws-quick-docs-sheets-slides/",
+      "summary": "אתם כבר עשורים עורכים את המסמכים שלכם ב-Word, או בגוגל דוקס. עכשיו אמזון רוצה קצת מהנתח, ובכנס re:Invent בלאס וגאס הציגה היום (ב') שלושה כלים חדשים שנותנים פייט לכלים הפופולריים מאוד של מיקרוסופט וגוגל. זה הזמן להכיר אותם. עוד סמן במסמך אמזון חשפה את AWS Quick, משפחת מוצרים חדשה, ובמסגרתה 3 אפליקציות דגל. Quick Docs […] The post אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט appeared first on ",
+      "importance": 6,
+      "topics": [
+        "אמזון",
+        "AWS",
+        "מוצרי עסקיות"
+      ],
+      "published": "Mon, 30 Nov 2026 12:48:43 +0000"
     },
     {
       "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "importance": 6,
+      "importance": 5,
       "topics": [
         "AI",
         "סטארטאפים",
-        "מימון"
+        "משקי הון"
       ],
       "published": "Sun, 29 Nov 2026 15:36:00 +0000"
-    },
-    {
-      "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
-      "summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
-      "importance": 6,
-      "topics": [
-        "Meta",
-        "רגולציה",
-        "משקפיים חכמים"
-      ],
-      "published": "Sun, 29 Nov 2026 11:00:00 +0000"
-    },
-    {
-      "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
-      "summary": "אם אתם עובדים בפיתוח תוכנה, ברשתות או באבטחת מידע, במשרד העבודה מעריכים שה-AI עלול לפגוע משמעותית בביקוש לתפקידים שלכם. אבל זה לא עוצר רק בהייטק הישראלי, וההשפעה עלולה להתרחב הרבה מעבר לכך. פחות משרות פתוחות, וגם השכר עלול להיפגע דוח חדש של משרד העבודה טוען כי כ-290 אלף מתוך 476 אלף המשרות במקצועות ההייטק בישראל […] The post דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI appeared",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "הייטק",
-        "שוק עבודה"
-      ],
-      "published": "Sun, 29 Nov 2026 10:08:40 +0000"
     }
   ]
 }
