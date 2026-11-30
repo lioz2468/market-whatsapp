@@ -1,149 +1,268 @@
 {
-  "generated_at": "2026-11-29T11:44:28.133833+00:00",
+  "generated_at": "2026-11-30T06:45:03.136927+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/russian-strikes-on-ukraine-kill-three-as-moscow-claims-to-capture-village?traffic_source=rss",
-      "summary": "A woman was killed when Russian aerial bombs hit Zaporizhzhia's city centre, says local governor.",
+      "url": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+      "summary": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
       "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "מלחמה"
+        "איראן",
+        "מפרץ פרס",
+        "ביטחון ים"
       ],
-      "published": "Sun, 29 Nov 2026 10:50:38 +0000"
+      "published": "Mon, 30 Nov 2026 03:57:40 +0000"
     },
     {
-      "title": "Taiwan's local elections could have big impact on geopolitics across the region",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
-      "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
-      "importance": 7,
-      "topics": [
-        "טייוואן",
-        "בחירות",
-        "סין"
-      ],
-      "published": "Sat, 28 Nov 2026 17:24:42 -0500"
-    },
-    {
-      "title": "Israeli leadership rivals hold talks to break election deadlock",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government.",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "בחירות",
-        "ממשלה"
-      ],
-      "published": "Sun, 29 Nov 2026 09:15:55 GMT"
-    },
-    {
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "importance": 7,
-      "topics": [
-        "מיאנמר",
-        "ביטחון",
-        "אסון"
-      ],
-      "published": "Sat, 28 Nov 2026 16:53:20 GMT"
-    },
-    {
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "importance": 7,
-      "topics": [
-        "אסון",
-        "אפגניסטן"
-      ],
-      "published": "Sat, 28 Nov 2026 14:10:01 GMT"
-    },
-    {
-      "title": "Why Spain's election is so important",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
-      "importance": 7,
-      "topics": [
-        "בחירות",
-        "ספרד",
-        "פוליטיקה"
-      ],
-      "published": "Sun, 29 Nov 2026 08:41:47 GMT"
-    },
-    {
-      "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
-      "summary": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
-      "importance": 7,
-      "topics": [
-        "בית הדין הבינלאומי",
-        "פיליפינים",
-        "דוטרטה"
-      ],
-      "published": "Sun, 29 Nov 2026 10:15:23 +0000"
-    },
-    {
-      "title": "Saudi-led coalition strikes Houthi targets in Yemen",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss",
-      "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
       "importance": 7,
       "topics": [
         "תימן",
-        "סעודיה",
-        "חות'ים"
+        "הוותים",
+        "סעודיה"
       ],
-      "published": "Sun, 29 Nov 2026 09:05:49 +0000"
+      "published": "Sun, 29 Nov 2026 21:25:49 GMT"
     },
     {
-      "title": "בחירות גורליות בספרד: רה\"מ האנטי-ישראלי \"לא מדמיין הפסד\", גם מנהיג הימין טוען ל\"טבח בעזה\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/s1oibsyyqg",
-      "summary": "מיליונים מצביעים בבחירות שהפכו למשאל עם על שלטונו בן 8 השנים של פדרו סנצ'ס, \"כוכב השמאל העולמי\" בשל מתקפותיו על ישראל, התנגדותו לטראמפ ומדיניות הגירה פתוחה. הסקרים חוזים ניצחון ל\"טכנוקרט\" ומנהיג הימין אלברטו נונייס פייחו, שמבטיח לשים סוף ל\"שנים של שחיתות\", ותוקף את סנצ'ס על ניהול כושל שהביא לזינוק ביוקר המחיה ולהסתערות המהגרים על סאוטה. כדי לסלקו מהשלטון הוא יצטרך את הימין הקיצוני - שמבטיח \"פחות ב",
+      "title": "PNG leader says he closed Taiwan office to win China’s UN backing",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/png-leader-says-he-closed-taiwan-office-to-win-chinas-un-backing?traffic_source=rss",
+      "summary": "James Marape also ties the move to Bougainville’s push for independence, ahead of a parliamentary vote on Wednesday.",
+      "importance": 7,
+      "topics": [
+        "פנגיה",
+        "סין",
+        "טייוואן"
+      ],
+      "published": "Mon, 30 Nov 2026 04:47:46 +0000"
+    },
+    {
+      "title": "Spain swings to the right, handing Vox kingmaker role",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss",
+      "summary": "The far-right party could enter national government for the first time since Spain returned to democracy in 1975.",
       "importance": 7,
       "topics": [
         "ספרד",
         "בחירות",
-        "גיאופוליטיקה"
+        "קיצוניות"
       ],
-      "published": "Sun, 29 Nov 2026 12:01:15 +0200"
+      "published": "Mon, 30 Nov 2026 04:34:32 +0000"
     },
     {
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
-      "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+      "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "פלסטינים",
+        "מדיניות משפטית"
+      ],
+      "published": "Mon, 30 Nov 2026 02:04:11 +0000"
+    },
+    {
+      "title": "הקרב על אנשי הקבע - והצניחה המדאיגה: קצינים נוטים שלא לחתום על הארכת שירות",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/yokra5095083",
+      "summary": "העומס שלא מפסיק כבר 3 שנים, השחיקה המתמשכת, התנאים, והנתון שחושף: מאגר העתודה הפיקודית ל-2028 צנח כבר עכשיו מ-800 ל-500 איש בלבד. בצה\"ל מודאגים מתופעה הולכת ומתרחבת של כוח אדם איכותי שלא רואה בו את עתידו. הפגיעה בצבא - ומה הוא מתכנן לעשות כדי להפוך את המשך השירות למשתלם",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "צה\"ל",
+        "ביטחון"
+      ],
+      "published": "Mon, 30 Nov 2026 07:15:38 +0200"
+    },
+    {
+      "title": "Switzerland votes to ease strict arms export rules",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
       "importance": 6,
       "topics": [
-        "פקיסטן",
-        "סעודיה",
-        "חות'ים"
+        "שוויץ",
+        "מדיניות ביטחון",
+        "ניטרליות"
       ],
-      "published": "Sun, 29 Nov 2026 06:29:44 -0500"
+      "published": "Sun, 29 Nov 2026 14:09:46 GMT"
+    },
+    {
+      "title": "Bangladesh must not let political violence take over",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2026/11/30/bangladesh-must-not-let-political-violence-take-over?traffic_source=rss",
+      "summary": "As Sheikh Hasina talks of her return, violence is spiking. The Bangladeshi authorities must maintain control.",
+      "importance": 6,
+      "topics": [
+        "בנגלדש",
+        "משבר פוליטי",
+        "אלימות"
+      ],
+      "published": "Mon, 30 Nov 2026 06:21:23 +0000"
+    },
+    {
+      "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
+      "summary": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time.",
+      "importance": 6,
+      "topics": [
+        "ספרד",
+        "בחירות",
+        "פדרו סנצ'ס"
+      ],
+      "published": "Mon, 30 Nov 2026 05:42:53 +0000"
+    },
+    {
+      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+      "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+      "importance": 6,
+      "topics": [
+        "מיאנמר",
+        "גנוסיד",
+        "בין-לאומי"
+      ],
+      "published": "Mon, 30 Nov 2026 00:47:55 +0000"
     }
   ],
-  "business": [],
+  "business": [
+    {
+      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html",
+      "summary": "אופ\"ק פלוס נראה שישאיר את תפוקת הנפט ללא שינוי - וזו לא החלטה פשוטה. מאחורי הקלעים יש שתי בעיות רציניות: מלחמת איראן ומריבות פנימיות על כמה כל מדינה באמת יכולה לייצר. בינתיים ארה\"ב ממשיכה לגנוב נתחי שוק מהקרטל. מי שצריך לשים לב - מחירי הנפט ישפיעו על אינפלציה גלובלית, על חברות תעופה וספנות, ועל כל מי שמסתכל על הריבית.",
+      "importance": 8,
+      "topics": [
+        "נפט",
+        "OPEC+",
+        "מחירים גלובליים"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+      "summary": "תיקון שוק אמריקאי מתחיל להתגבש - אבל הפד עדיין יכול לשנות את התמונה לחלוטין.\n\nההיסטוריה ברורה: כשהפד מעלה ריבית, רוב ה\"תחתיות\" שמתגבשות מתבררות בדיעבד כתחנות ביניים - לא נקודות כניסה. הראלי מגיע, מושך משקיעים פנימה, ואז מתמוסס.\n\nמה שחשוב לשים לב אליו: זרימת ההון בתקופות כאלה לא נעלמת - היא מחפשת מחסה. זה טוב לאג\"ח ממשלתי, לדולר, ולפעמים דווקא לשווקים מתפתחים שכבר \"תמחרו\" את הסיכון. ישראל בתמונה הזו יכולה להפתיע.",
+      "importance": 8,
+      "topics": [
+        "שוק מניות",
+        "פד",
+        "ריבית"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
+      "source": "גיקטיים",
+      "url": "",
+      "summary": "דוח של משרד העבודה קובע שכ-290 אלף מתוך 476 אלף משרות ההייטק בישראל בסיכון בגלל AI - כ-60% מהענף.\n\nהכי חשוב להבין: זה לא אומר שהמשרות נעלמות מחר, אבל זה כנראה מתחיל לאכול כבר עכשיו - בפחות משרות פתוחות ולחץ כלפי מטה על שכר. מי שיישפע ראשון: מפתחים ג'וניורים, QA, ואנשי רשתות ואבטחה.\n\nומעבר להייטק ישיר - חברות גיוס, שכר דירה בת\"א, וצריכה פרטית של עובדים בענף. הכל מחובר.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "שוק עבודה",
+        "הייטק",
+        "מגמה מקרו"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "מה שקורה בבינה מלאכותית כבר מזמן לא נשאר רק בסקטור הטכנולוגיה. זהב, אג\"ח, סחורות - כולם מתחילים לנוע בהתאם לחדשות ה-AI. כשמשקיעים מזיזים כסף לכיוון מניות טכנולוגיה, הם מוכרים דברים אחרים. וכשה-AI מייצר ציפיות לצמיחה כלכלית, זה משפיע על ריביות, על דולר, ועל כל מה שמתמחר עתיד. מרתק לראות איך טרנד אחד יכול לשנות את כללי המשחק בשווקים שנראים לא קשורים בכלל.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "שווקים פיננסיים",
+        "זרימת הון"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "שוק המניות בדרום קוריאה מקבל רשת ביטחון ממשלתית ענקית. הנשיא לי ג'ה-מיונג הצהיר שיש לפעול נגד התנודתיות החריגה בשווקים, וחברות פיננסיות שוקלות להכפיל כמעט את קרן החירום של המדינה - מ-10 ל-20 טריליון וון, כ-15 מיליארד דולר.\n\nמה שמעניין פה: זו לא רק קוריאה. כשממשלות מפעילות קרנות הצלה לשווקים, זה בדרך כלל סימן שמשהו ברקע מדאיג אותן יותר ממה שרואים על פני השטח. שווה לשים לב איך שווקים אסייתיים אחרים יגיבו.",
+      "importance": 7,
+      "topics": [
+        "שווקים",
+        "קוריאה",
+        "יציבות פיננסית"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "Netflix מחדדת את אסטרטגיית המשחקים שלה - במקום לרוץ לכל כיוון, היא מתמקדת בארבעה תחומים ספציפיים. המטרה: להשאיר מנויים מחוברים לפלטפורמה גם כשאין להם מה לצפות.\n\nזה מעניין כי זו בעצם הודאה שמשחקים לא יהיו מנוע צמיחה עצמאי - אלא כלי לשימור מנויים. ההשפעה העקיפה: חברות גיימינג קטנות שתלויות בהפצה דרך Netflix עשויות להרגיש את הצמצום הזה. שווה לעקוב איך Spotify ו-Apple ימגישו תגובה.",
+      "importance": 7,
+      "topics": [
+        "עמידה מחודשת",
+        "משחקים",
+        "שיבוש"
+      ],
+      "tag": "גלובלי"
+    }
+  ],
   "tech": [
+    {
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "importance": 7,
+      "topics": [
+        "NVIDIA",
+        "רגולציה",
+        "אנטי-טראסט"
+      ],
+      "published": "2026-11-29T16:43:48-05:00"
+    },
+    {
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+      "importance": 7,
+      "topics": [
+        "אבטחה סייבר",
+        "פריצת נתונים"
+      ],
+      "published": "2026-11-29T15:02:26-05:00"
+    },
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "סטארטאפים",
+        "מימון"
+      ],
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000"
+    },
     {
       "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
       "source": "Wired",
       "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
       "summary": "Don’t want some creep filming you with smart glasses? You’re not alone. From the US to Australia, businesses and other institutions are restricting the use of smart glasses like Ray-Ban Meta specs.",
-      "importance": 7,
+      "importance": 6,
       "topics": [
         "Meta",
         "רגולציה",
-        "פרטיות"
+        "משקפיים חכמים"
       ],
       "published": "Sun, 29 Nov 2026 11:00:00 +0000"
     },
@@ -152,52 +271,13 @@
       "source": "גיקטיים",
       "url": "https://www.geektime.co.il/ai-impact-israeli-tech-jobs-labor-ministry-report/",
       "summary": "אם אתם עובדים בפיתוח תוכנה, ברשתות או באבטחת מידע, במשרד העבודה מעריכים שה-AI עלול לפגוע משמעותית בביקוש לתפקידים שלכם. אבל זה לא עוצר רק בהייטק הישראלי, וההשפעה עלולה להתרחב הרבה מעבר לכך. פחות משרות פתוחות, וגם השכר עלול להיפגע דוח חדש של משרד העבודה טוען כי כ-290 אלף מתוך 476 אלף המשרות במקצועות ההייטק בישראל […] The post דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI appeared",
-      "importance": 7,
+      "importance": 6,
       "topics": [
         "AI",
-        "הייטק ישראלי",
-        "שוק העבודה"
+        "הייטק",
+        "שוק עבודה"
       ],
       "published": "Sun, 29 Nov 2026 10:08:40 +0000"
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "משפטי",
-        "Apple"
-      ],
-      "published": "Sat, 28 Nov 2026 17:46:47 +0000"
-    },
-    {
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]",
-      "importance": 6,
-      "topics": [
-        "Meta",
-        "רגולציה",
-        "הודו"
-      ],
-      "published": "2026-11-28T11:04:47-05:00"
-    },
-    {
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-      "importance": 5,
-      "topics": [
-        "AI",
-        "Samsung",
-        "טכנולוגיה מובייל"
-      ],
-      "published": "2026-11-28T13:54:58-05:00"
     }
   ]
 }
