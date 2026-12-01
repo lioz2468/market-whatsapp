@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-11-30T13:17:00.118188+00:00",
+  "generated_at": "2026-12-01T06:45:10.801128+00:00",
   "lookback_hours": 24,
   "world": [
-    {
-      "title": "חיילים זרים על אדמת עזה - \"כבר מינואר\" | דיווח: אלה המדינות שישלחו כוחות לרצועה",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sjqkuyj17g",
-      "summary": "לפי דיווח ברויטרס, כוח הייצוב הבינלאומי נערך להיפרס בחלקים מרצועת עזה כבר עם תחילת השנה האזרחית החדשה. הקבינט אישר אמש להכניס כ-4,000 חיילים ל\"פיילוט ראשון\" אחרי לחץ אמריקני כבד, חמש מדינות צפויות לשלוח לוחמים",
-      "importance": 9,
-      "topics": [
-        "עזה",
-        "כוחות בינלאומיים",
-        "ישראל"
-      ],
-      "published": "Mon, 30 Nov 2026 14:28:04 +0200"
-    },
     {
       "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
       "source": "BBC World",
@@ -22,50 +9,50 @@
       "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
       "importance": 8,
       "topics": [
-        "צפון קוריאה",
+        "קוריה הצפונית",
         "סין",
-        "דיפלומטיה"
+        "אמריקה"
       ],
       "published": "Mon, 30 Nov 2026 09:12:54 GMT"
     },
     {
-      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
-      "importance": 8,
-      "topics": [
-        "בית דין בינלאומי",
-        "פיליפינים",
-        "משפט"
-      ],
-      "published": "Mon, 30 Nov 2026 02:00:50 GMT"
-    },
-    {
-      "title": "Is Israel trying to spoil any post-UNIFIL peacekeeping force in Lebanon?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/11/30/is-israel-trying-to-spoil-any-post-unifil-peacekeeping-force-in-lebanon?traffic_source=rss",
-      "summary": "Israel, with US support, pushes to end UNIFIL's mandate, but officials worry about vacuum in southern Lebanon.",
-      "importance": 8,
-      "topics": [
-        "לבנון",
-        "UNIFIL",
-        "ישראל"
-      ],
-      "published": "Mon, 30 Nov 2026 10:15:12 +0000"
-    },
-    {
-      "title": "נתניהו ביקש את הסכמת איזנקוט לתקיפה באיראן, טראמפ: אל תעשה זאת לפני הקמת ממשלה",
+      "title": "איזנקוט שוחח לראשונה עם טראמפ, ביוזמת הבית הלבן",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/b1jkfr5yxl",
-      "summary": "פרסום ראשון: רה\"מ עדיין רוצה לתקוף בטווח הזמן המיידי, עם או בלי ארה\"ב, וניסה לרתום למהלך את יו\"ר ישר בפגישה ביניהם. עם זאת, לטענת איזנקוט \"המודיעין לא מצדיק פעולה דחופה\". כעת גם הנשיא האמריקני מעביר לנתניהו מסר פומבי ברור: אל תתקוף לפני השבעת ממשלה. בשיחה עם \"אקסיוס\" טראמפ גם הטיל ספק בדברי נתניהו שאיראן מנסה לפתח נשק כימי: \"ככה הוא טוען\"",
+      "url": "https://www.ynet.co.il/news/article/sjw11fyh1ml",
+      "summary": "בבית הלבן נערכים לחילופי שלטון בישראל? נשיא ארה\"ב יזם את השיחה עם יו\"ר ישר, שעות אחרי שהעביר מסר פומבי לנתניהו שלפיו הוא מתנגד לתקיפה באיראן \"לפני השבעת ממשלה יציבה\". הם דנו על המצב הפוליטי והאפשרות לאחדות, ולפי הודעת איזנקוט, גם על איראן, התוכנית לעזה - וגם הסכמי אברהם: \"מצפה לעבוד איתך\"",
       "importance": 8,
       "topics": [
         "ישראל",
-        "איראן",
-        "ארה״ב"
+        "ארה\"ב",
+        "דיפלומטיה"
       ],
-      "published": "Mon, 30 Nov 2026 12:41:55 +0200"
+      "published": "Tue, 01 Dec 2026 08:01:11 +0200"
+    },
+    {
+      "title": "North Korea's Kim Jong Un heads to China for first state visit",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+      "summary": "It's Kim's second visit to China in a month. Observers say Kim's train was expected to arrive in Beijing on Tuesday.",
+      "importance": 7,
+      "topics": [
+        "צפון קוריאה",
+        "סין",
+        "גיאופוליטיקה"
+      ],
+      "published": "Mon, 30 Nov 2026 20:47:24 -0500"
+    },
+    {
+      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
+      "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
+      "importance": 7,
+      "topics": [
+        "סוריה",
+        "פשעי מלחמה",
+        "אמריקה"
+      ],
+      "published": "Mon, 30 Nov 2026 15:46:16 -0500"
     },
     {
       "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
@@ -74,63 +61,76 @@
       "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
       "importance": 7,
       "topics": [
+        "בית דין בינלאומי",
         "פיליפינים",
-        "משפט בינלאומי",
-        "זכויות אדם"
+        "פשעי מלחמה"
       ],
       "published": "Mon, 30 Nov 2026 05:00:00 -0500"
     },
     {
-      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit",
-      "summary": "North Korean leader Kim Jong Un will visit China at the invitation of President Xi Jinping, both countries announced Monday, a trip expected to focus on further expanding their cooperation.",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
       "importance": 7,
       "topics": [
-        "צפון קוריאה",
+        "פיליפינים",
+        "משפט",
+        "זכויות אדם"
+      ],
+      "published": "Mon, 30 Nov 2026 17:12:42 GMT"
+    },
+    {
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "importance": 7,
+      "topics": [
+        "סוריה",
+        "דיני בינלאומי",
+        "פשעי קרב"
+      ],
+      "published": "Mon, 30 Nov 2026 19:37:09 GMT"
+    },
+    {
+      "title": "North Korea’s Kim Jong Un travels to China for first state visit",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+      "summary": "Kim and Xi expected to discuss bilateral relations, regional issues and strategic trust during talks in Beijing.",
+      "importance": 7,
+      "topics": [
+        "קוריאה הצפונית",
         "סין",
+        "דיפלומטיה"
+      ],
+      "published": "Tue, 01 Dec 2026 05:15:15 +0000"
+    },
+    {
+      "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+      "summary": "AI company says its discovery poses no practical threat to the security of encrypted information.",
+      "importance": 7,
+      "topics": [
+        "טכנולוגיה",
+        "אבטחה",
+        "בינה מלאכותית"
+      ],
+      "published": "Tue, 01 Dec 2026 04:02:53 +0000"
+    },
+    {
+      "title": "Estonia shuts its border with Russia",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
+      "summary": "Estonia has closed all five border crossings with Russia, cutting off one of the few remaining land routes for Russians",
+      "importance": 7,
+      "topics": [
+        "אסטוניה",
+        "רוסיה",
         "גיאופוליטיקה"
       ],
-      "published": "Mon, 30 Nov 2026 03:40:34 -0500"
-    },
-    {
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-      "importance": 7,
-      "topics": [
-        "הודו",
-        "פוליטיקה",
-        "בחירות"
-      ],
-      "published": "Mon, 30 Nov 2026 10:07:27 GMT"
-    },
-    {
-      "title": "Powerful Alaska earthquake prompts brief tsunami warning",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
-      "importance": 7,
-      "topics": [
-        "אלסקה",
-        "רעידת אדמה",
-        "אסון טבע"
-      ],
-      "published": "Mon, 30 Nov 2026 09:52:09 GMT"
-    },
-    {
-      "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "ממשלה"
-      ],
-      "published": "Sun, 29 Nov 2026 14:47:03 GMT"
+      "published": "Tue, 01 Dec 2026 02:23:35 +0000"
     }
   ],
   "business": [
@@ -149,31 +149,45 @@
       "tag": "גלובלי"
     },
     {
-      "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-      "summary": "תיקון שוק אמריקאי מתחיל להתגבש - אבל הפד עדיין יכול לשנות את התמונה לחלוטין.\n\nההיסטוריה ברורה: כשהפד מעלה ריבית, רוב ה\"תחתיות\" שמתגבשות מתבררות בדיעבד כתחנות ביניים - לא נקודות כניסה. הראלי מגיע, מושך משקיעים פנימה, ואז מתמוסס.\n\nמה שחשוב לשים לב אליו: זרימת ההון בתקופות כאלה לא נעלמת - היא מחפשת מחסה. זה טוב לאג\"ח ממשלתי, לדולר, ולפעמים דווקא לשווקים מתפתחים שכבר \"תמחרו\" את הסיכון. ישראל בתמונה הזו יכולה להפתיע.",
-      "importance": 8,
+      "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/30/nvidia-sakana-ai-foundation-models-depreciate.html",
+      "summary": "מודלי הבסיס של AI הם אולי הנכסים שמאבדים ערך הכי מהר בהיסטוריה - כך אמר דיוויד הה, מנכ\"ל Sakana AI, בגיבוי Nvidia.\n\nהטענה שלו: ההתקדמות הטכנולוגית הולכת לחתוך בחדות את עלויות אימון המודלים הגדולים. מה שעולה היום מיליארדי דולרים - יעלה הרבה פחות בעוד שנה.\n\nזה משנה משהו מהותי: אם המודלים הופכים לסחורה זולה, היתרון עובר לאלה שיודעים מה לבנות איתם - לא לאלה שמאמנים אותם. חברות כמו Meta ו-Google שמשקיעות עשרות מיליארדים בתשתיות - שווה לעקוב איך הן מגיבות לנרטיב הזה.",
+      "importance": 9,
       "topics": [
-        "שוק מניות",
-        "פד",
-        "ריבית"
+        "AI",
+        "פחת נכסים",
+        "מודלים שפה"
       ],
       "tag": "גלובלי"
     },
     {
-      "title": "דוח ממשלתי חדש: 60% מהמשרות בהייטק הישראלי נמצאות בסיכון בגלל AI",
-      "source": "גיקטיים",
-      "url": "",
-      "summary": "דוח של משרד העבודה קובע שכ-290 אלף מתוך 476 אלף משרות ההייטק בישראל בסיכון בגלל AI - כ-60% מהענף.\n\nהכי חשוב להבין: זה לא אומר שהמשרות נעלמות מחר, אבל זה כנראה מתחיל לאכול כבר עכשיו - בפחות משרות פתוחות ולחץ כלפי מטה על שכר. מי שיישפע ראשון: מפתחים ג'וניורים, QA, ואנשי רשתות ואבטחה.\n\nומעבר להייטק ישיר - חברות גיוס, שכר דירה בת\"א, וצריכה פרטית של עובדים בענף. הכל מחובר.",
-      "importance": 8,
+      "title": "Nvidia to fuel massive AI infrastructure expansion in Israel",
+      "source": "גלובס כללי",
+      "url": "https://en.globes.co.il/en/article-1001565656#utm_source=RSS",
+      "summary": "200,000 מעבדי AI של Nvidia מגיעים לישראל - זה מספר שכדאי לעצור עליו רגע.\n\nארבע חברות שמשכירות שטחי מרכזי נתונים יקבלו את הציוד, מה שהופך את ישראל לאחד מרכזי המחשוב הגדולים בעולם. לא סתם תשתית - מדובר בקפיצת מדרגה שמשנה את המפה.\n\nמי שצריך לשים לב מעבר לחברות הישירות: חברות חשמל, תשתיות סייבר, וכל מי שמספק שירותים לסביבות מחשוב כבדות - הביקוש אליהם עומד לגדול משמעותית.",
+      "importance": 9,
       "topics": [
         "AI",
-        "שוק עבודה",
-        "הייטק",
-        "מגמה מקרו"
+        "תשתיות",
+        "ישראל",
+        "Nvidia"
       ],
       "tag": "ישראל"
+    },
+    {
+      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "summary": "ממשל בייטן הוציא אתמול אזהרה רשמית: תקנות סין החדשות מגבירות את הסיכון לחברות אמריקאיות שפועלות שם. התזמון לא מקרי - יום לפני שג'נסן הואנג מעיד בקונגרס על חשש שרכיבי AI של Nvidia מגיעים לסין בעקיפין. הסיפור הזה גדול יותר מ-Nvidia: כל חברת טק אמריקאית עם שרשרת אספקה אסייתית עלולה למצוא את עצמה בין שתי אש רגולטוריות. וזה רק מתחיל.",
+      "importance": 9,
+      "topics": [
+        "AI",
+        "סינה",
+        "שבבים",
+        "רגולציה"
+      ],
+      "tag": "גלובלי"
     },
     {
       "title": "Leon: OPEC+ Faces Surplus as Oil Demand Slows",
@@ -203,41 +217,42 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
-      "source": "WSJ Markets",
-      "url": "",
-      "summary": "מה שקורה בבינה מלאכותית כבר מזמן לא נשאר רק בסקטור הטכנולוגיה. זהב, אג\"ח, סחורות - כולם מתחילים לנוע בהתאם לחדשות ה-AI. כשמשקיעים מזיזים כסף לכיוון מניות טכנולוגיה, הם מוכרים דברים אחרים. וכשה-AI מייצר ציפיות לצמיחה כלכלית, זה משפיע על ריביות, על דולר, ועל כל מה שמתמחר עתיד. מרתק לראות איך טרנד אחד יכול לשנות את כללי המשחק בשווקים שנראים לא קשורים בכלל.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "שווקים פיננסיים",
-        "זרימת הון"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "S. Korea’s Lee Backs Action as Firms Weigh Rescue Fund Boost",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "שוק המניות בדרום קוריאה מקבל רשת ביטחון ממשלתית ענקית. הנשיא לי ג'ה-מיונג הצהיר שיש לפעול נגד התנודתיות החריגה בשווקים, וחברות פיננסיות שוקלות להכפיל כמעט את קרן החירום של המדינה - מ-10 ל-20 טריליון וון, כ-15 מיליארד דולר.\n\nמה שמעניין פה: זו לא רק קוריאה. כשממשלות מפעילות קרנות הצלה לשווקים, זה בדרך כלל סימן שמשהו ברקע מדאיג אותן יותר ממה שרואים על פני השטח. שווה לשים לב איך שווקים אסייתיים אחרים יגיבו.",
-      "importance": 7,
-      "topics": [
-        "שווקים",
-        "קוריאה",
-        "יציבות פיננסית"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
       "source": "CNBC Top News",
       "url": "",
-      "summary": "Netflix מחדדת את אסטרטגיית המשחקים שלה - במקום לרוץ לכל כיוון, היא מתמקדת בארבעה תחומים ספציפיים. המטרה: להשאיר מנויים מחוברים לפלטפורמה גם כשאין להם מה לצפות.\n\nזה מעניין כי זו בעצם הודאה שמשחקים לא יהיו מנוע צמיחה עצמאי - אלא כלי לשימור מנויים. ההשפעה העקיפה: חברות גיימינג קטנות שתלויות בהפצה דרך Netflix עשויות להרגיש את הצמצום הזה. שווה לעקוב איך Spotify ו-Apple ימגישו תגובה.",
-      "importance": 7,
+      "summary": "מניית Summit Therapeutics זינקה יותר מ-70% במסחר המוקדם (pre-market) אחרי שהתרופה שלהם לסרטן ריאה הראתה תוצאות מרשימות בניסוי קליני מאוחר - היא הפחיתה משמעותית את הסיכון להתקדמות המחלה.\n\nמה שמעניין: זה קורה בדיוק כמה שבועות אחרי שה-FDA דחה את אותה תרופה לאינדיקציה אחרת. כלומר החברה ספגה מכה, חזרה עם נתונים חדשים - ועכשיו השוק מחשב מחדש. כדאי לשים לב גם ל-BioNTech ו-Merck - תוצאות כאלה משפיעות על כל מי שמתחרה באותה קטגוריה.",
+      "importance": 8,
       "topics": [
-        "עמידה מחודשת",
-        "משחקים",
-        "שיבוש"
+        "בחקרי",
+        "סוגיות רופא",
+        "שווקי בריאות"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "מכלית שלישית פגעה במוקש ימי במיצרי הורמוז - הפעם השלישית בתקופה קצרה, לפי הודעת משמרות המהפכה האיראנית.\n\nתעבורת הספינות באזור עדיין מתחת לרמות שלפני המלחמה, וזה לא במקרה. כשמיצרי הורמוז מתחילים להרגיש מסוכנים, חברות שילוח מחשבות מחדש על המסלולים שלהן - וזה אומר עלויות הובלה גבוהות יותר, ביטוח יקר יותר, ולחץ מחודש על מחירי הנפט. כדאי לשים לב לאיך שוק הנפט מגיב בימים הקרובים.",
+      "importance": 8,
+      "topics": [
+        "אנרגיה",
+        "בטחון אספקה",
+        "גיאופוליטיקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "source": "CNBC World",
+      "url": "",
+      "summary": "הכלכלה ההודית צמחה ב-7.9% - אחד הקצבים הגבוהים בעולם כרגע. הנתון הזה נותן לבנק המרכזי שם \"מרחב אוויר\" להעלות ריבית בלי לפגוע בצמיחה, וזה בדיוק מה שצפוי לקרות כדי לרסן את האינפלציה.\n\nלמה זה מעניין גם מחוץ להודו: כשכלכלה מתעוררת גדולה מעלה ריבית, הון נוטה לזרום לשם מחיפוש תשואה - וזה יכול להגיע על חשבון שווקים מתעוררים אחרים, כולל אזורנו.",
+      "importance": 8,
+      "topics": [
+        "הודו",
+        "צמיחה",
+        "מדיניות מוניטרית",
+        "אינפלציה"
       ],
       "tag": "גלובלי"
     },
@@ -257,107 +272,108 @@
   ],
   "tech": [
     {
-      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+      "title": "אנבידיה מודיעה: יותר מ-200 אלף מעבדים שלנו ירוצו בישראל עד 2030",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/nvidia-200000-ai-gpus-israel/",
+      "summary": "זה לא סוד ש-NVIDIA היא אולי השחקנית החשובה ביותר בהייטק הישראלי, כשזה מגיע ל-Big Tech, והקשר ההדוק הזה אף נחשב לנקודת תורפה בימים שבהם מנכ\"ל החברה ואוהד ישראל ג'נסן הואנג התפטר מתפקידו. היום (ב'), שבוע אחרי שהואנג חזר לתפקידו, חושפת הענקית את התוכנית שלה להשקעה משמעותית בבניית תשתית ה-AI בישראל. 200 אלף שבבים מפלצתיים תוך […] The post אנבידיה מודיעה: יותר מ-200 אלף מעבדים שלנו ירוצו בישראל עד 2030",
+      "importance": 8,
+      "topics": [
+        "NVIDIA",
+        "AI",
+        "תשתיות"
+      ],
+      "published": "Mon, 30 Nov 2026 17:00:47 +0000"
+    },
+    {
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
       "importance": 7,
       "topics": [
         "AI",
-        "Amazon",
-        "Microsoft"
+        "OpenAI",
+        "רגולציה"
       ],
-      "published": "2026-11-30T08:14:30-05:00"
+      "published": "Mon, 30 Nov 2026 21:17:40 +0000"
     },
     {
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
+      "importance": 7,
+      "topics": [
+        "Nvidia",
+        "שינוי הנהלה",
+        "ממשל תאגידי"
+      ],
+      "published": "Mon, 30 Nov 2026 20:59:55 +0000"
+    },
+    {
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Google",
+        "מדע וטכנולוגיה"
+      ],
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Anthropic",
+        "רגולציה"
+      ],
+      "published": "Mon, 30 Nov 2026 15:59:45 +0000"
+    },
+    {
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "importance": 7,
+      "topics": [
+        "רובוטיקה",
+        "סחר בינלאומי",
+        "גיאופוליטיקה"
+      ],
+      "published": "Mon, 30 Nov 2026 22:07:30 +0000"
+    },
+    {
+      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
       "importance": 7,
       "topics": [
         "NVIDIA",
-        "רגולציה",
-        "אנטי-טראסט"
+        "גיאופוליטיקה",
+        "סחר בינלאומי"
       ],
-      "published": "2026-11-29T16:43:48-05:00"
+      "published": "Mon, 30 Nov 2026 18:28:09 +0000"
     },
     {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may represent a new way forward for fully private AI tools.",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
       "importance": 7,
       "topics": [
         "AI",
-        "הצפנה",
-        "פרטיות"
+        "בטיחות AI",
+        "Anthropic"
       ],
-      "published": "Mon, 30 Nov 2026 08:00:00 +0000"
-    },
-    {
-      "title": "גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/google-banned-engineer-by-mistake/",
-      "summary": "בואו נודה בזה. בין אם אנחנו רוצים או לא, חלק נכבד מהחיים שלנו מופקד בידי גוגל. המיילים, הקבצים וכמובן התמונות שלנו – רובם מקושרים לחשבון הגוגל שלנו, ואתם יודעים מה אומרים על ביצים וכמה כדאי לשים אותן בסל אחד. עצרתם פעם לחשוב מה יקרה ביום שבו חשבון הגוגל שלכם פשוט ייחסם ואתם תאבדו את הגישה […] The post גוגל מודה שחסמה חשבון של משתמש בטעות, ומשנה את הנהלים שלה appeared first on גיקטיים .",
-      "importance": 7,
-      "topics": [
-        "גוגל",
-        "פרטיות",
-        "מדיניות"
-      ],
-      "published": "Mon, 30 Nov 2026 08:03:12 +0000"
-    },
-    {
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "importance": 6,
-      "topics": [
-        "SpaceX",
-        "אבטחה",
-        "סטארלינק"
-      ],
-      "published": "Sun, 29 Nov 2026 19:46:59 +0000"
-    },
-    {
-      "title": "US county court is now paper-only following cybersecurity incident",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
-      "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice released by the court, and will continue until the database issues are resolved. […]",
-      "importance": 6,
-      "topics": [
-        "אבטחה סייבר",
-        "תקלה"
-      ],
-      "published": "2026-11-30T05:35:46-05:00"
-    },
-    {
-      "title": "אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/amazon-aws-quick-docs-sheets-slides/",
-      "summary": "אתם כבר עשורים עורכים את המסמכים שלכם ב-Word, או בגוגל דוקס. עכשיו אמזון רוצה קצת מהנתח, ובכנס re:Invent בלאס וגאס הציגה היום (ב') שלושה כלים חדשים שנותנים פייט לכלים הפופולריים מאוד של מיקרוסופט וגוגל. זה הזמן להכיר אותם. עוד סמן במסמך אמזון חשפה את AWS Quick, משפחת מוצרים חדשה, ובמסגרתה 3 אפליקציות דגל. Quick Docs […] The post אמזון חושפת תחרות ל-Google Docs, אקסל ופאוור פוינט appeared first on ",
-      "importance": 6,
-      "topics": [
-        "אמזון",
-        "AWS",
-        "מוצרי עסקיות"
-      ],
-      "published": "Mon, 30 Nov 2026 12:48:43 +0000"
-    },
-    {
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "importance": 5,
-      "topics": [
-        "AI",
-        "סטארטאפים",
-        "משקי הון"
-      ],
-      "published": "Sun, 29 Nov 2026 15:36:00 +0000"
+      "published": "Mon, 30 Nov 2026 17:22:08 +0000"
     }
   ]
 }
