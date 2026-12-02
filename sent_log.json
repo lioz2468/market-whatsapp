@@ -1335,7 +1335,8 @@
     "7b7d129c061cadc4": "2026-12-02T12:00:45.728539+00:00",
     "e23de83d97c63ce6": "2026-12-02T13:31:17.257608+00:00",
     "6b7b37c58eedb42e": "2026-12-02T15:00:48.867327+00:00",
-    "080489c0ce3fcf1f": "2026-12-02T16:38:02.082915+00:00"
+    "080489c0ce3fcf1f": "2026-12-02T16:38:02.082915+00:00",
+    "55d10172ecbbae54": "2026-12-02T18:13:18.860051+00:00"
   },
   "messages": [
     {
@@ -19546,7 +19547,21 @@
         "שווקים מתפתחים",
         "אפריקה"
       ]
+    },
+    {
+      "sent_at": "2026-12-02T18:13:18.860051+00:00",
+      "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+      "message": "חברי קונגרס משני הצדדים כועסים על ג'נסן הואנג. בעדות שנתן לאחרונה בוועדת הבית, חזר שוב ושוב על \"אני לא יודע, אני לא זוכר\" - ועכשיו הם קוראים לעורך הדין הבכיר של Nvidia לעדות.\n\nזה לא רק צרות יחסי ציבור. כשהקונגרס מתחיל לחפור בהנהלה הבכירה של החברה הכי חשובה בתשתיות ה-AI - זה סימן שהרגולציה בתחום מתחממת ברצינות. שווה לעקוב אחרי איך זה משפיע על עסקאות הייצוא של Nvidia, שהן כבר תחת מגבלות.",
+      "importance": 8,
+      "tag": "גלובלי",
+      "topics": [
+        "AI",
+        "רגולציה",
+        "Nvidia"
+      ]
     }
   ],
-  "last_auto_run": "2026-12-02T16:37:59.869214+00:00"
+  "last_auto_run": "2026-12-02T18:12:23.206774+00:00"
 }
