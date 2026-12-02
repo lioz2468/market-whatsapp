@@ -1332,7 +1332,8 @@
     "a83fdb065ccfc4c4": "2026-12-02T07:31:24.021685+00:00",
     "dd28202c5c52d56b": "2026-12-02T09:00:44.374340+00:00",
     "ab2af81f2ab3ac42": "2026-12-02T10:30:40.859519+00:00",
-    "7b7d129c061cadc4": "2026-12-02T12:00:45.728539+00:00"
+    "7b7d129c061cadc4": "2026-12-02T12:00:45.728539+00:00",
+    "e23de83d97c63ce6": "2026-12-02T13:31:17.257608+00:00"
   },
   "messages": [
     {
@@ -19500,7 +19501,22 @@
         "נווידיה",
         "בורסות"
       ]
+    },
+    {
+      "sent_at": "2026-12-02T13:31:17.257608+00:00",
+      "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "message": "ג'נסן הואנג נחקר בקונגרס אחרי שחברי בית הנבחרים טוענים שהודה כי מעבדי Nvidia הוברחו לסין. חבר קונגרס אחד קורא לכך \"עיוורון מכוון\" (willful blindness), ואחר דורש לדעת אם Nvidia הפרה חוקי בקרת יצוא - ואם הממשל פשוט עצם עיניים.\n\nזה לא רק סיפור של Nvidia. אם ייפתחו חקירות רציניות, כל ספקי הציוד שמוכרים שבבים לשוקי ביניים - חברות כמו AMD ואינטל - יתחילו לקבל שאלות על שרשרת ההפצה שלהן.",
+      "importance": 9,
+      "tag": "ארה\"ב",
+      "topics": [
+        "Nvidia",
+        "רגולציה",
+        "ייצוא",
+        "גיאופוליטיקה"
+      ]
     }
   ],
-  "last_auto_run": "2026-12-02T12:00:44.074663+00:00"
+  "last_auto_run": "2026-12-02T13:30:38.628511+00:00"
 }
