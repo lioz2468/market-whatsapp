@@ -1,372 +1,361 @@
 {
-  "generated_at": "2026-12-01T20:45:45.450306+00:00",
+  "generated_at": "2026-12-03T01:55:41.590332+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-      "summary": "The U.N. human rights office says it has turned up \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in its conduct of the war in Lebanon since March.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "לבנון",
-        "פשעי מלחמה"
-      ],
-      "published": "Tue, 01 Dec 2026 05:38:36 -0500"
-    },
-    {
-      "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-      "summary": "China has long been North Korea's main diplomatic backer and economic pipeline. But there have been questions about the countries' ties in recent years as Kim has shifted his foreign policy focus to Russia.",
-      "importance": 8,
-      "topics": [
-        "סין",
-        "צפון קוריאה",
-        "דיפלומטיה"
-      ],
-      "published": "Mon, 30 Nov 2026 20:47:24 -0500"
-    },
-    {
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "חיזבוללה",
-        "פשעי מלחמה"
-      ],
-      "published": "Tue, 01 Dec 2026 17:47:29 GMT"
-    },
-    {
-      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
       "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "מלחמה"
+        "קיאיב"
       ],
-      "published": "Tue, 01 Dec 2026 15:58:01 GMT"
+      "published": "Thu, 03 Dec 2026 00:15:42 GMT"
     },
     {
-      "title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
-      "summary": "UK foreign secretary urges Israel to lift aid restrictions, citing 'avoidable' humanitarian crisis in Gaza.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "עזה",
-        "דיפלומטיה"
-      ],
-      "published": "Tue, 01 Dec 2026 18:07:44 +0000"
-    },
-    {
-      "title": "ראשי גוש השינוי נפגשו, ההחלטה: מחכים להכרעת רבני יהדות התורה",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/bybczwh1xx",
-      "summary": "איזנקוט רוצה להכריז תוך 24 שעות שעלה בידו להרכיב ממשלה, אך בפגישה בהרצליה הוחלט - בצל הפערים הגדולים במו\"מ עם יהדות התורה וההמתנה של בנט לסיכומים איתה - לחכות להחלטת הרבנים לנדו והירש אם להצביע בעד הממשלה. אלה האפשרויות גם בלעדיהם - והדרישה של מנסור עבאס לאחר הקמת הממשלה",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "הרכבת ממשלה"
-      ],
-      "published": "Tue, 01 Dec 2026 21:58:07 +0200"
-    },
-    {
-      "title": "\"נתניהו וידא שצה\"ל והמוסד מוכנים לתקיפה, איזנקוט מעריך שהוא יעשה כמעט הכול כדי למנוע ממשלה\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/r1rt11ihjxx",
-      "summary": "\"ניו יורק טיימס\" דיווח מפי בכירים ביטחוניים בישראל כי בימים האחרונים ראש ממשלת המעבר וידא כי כוחות הביטחון מוכנים לתקיפה נגד אתרי גרעין, אנרגיה ונשק כימי באיראן - חרף התנגדותו הפומבית של טראמפ. בסביבת איזנקוט העריכו שההכנות עלולות לגרום לאיראן לפתוח במתקפת מנע",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "איראן",
-        "ביטחון"
-      ],
-      "published": "Tue, 01 Dec 2026 16:33:42 +0200"
-    },
-    {
-      "title": "Canadian government detects suspected AI-assisted cyberattack",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
-      "summary": "The Canadian government said it had detected unauthorized activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may go offline.",
-      "importance": 7,
-      "topics": [
-        "טכנולוגיה",
-        "ביטחון סייבר",
-        "בינה מלאכותית"
-      ],
-      "published": "Tue, 01 Dec 2026 01:21:51 -0500"
-    },
-    {
-      "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice",
-      "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon.",
-      "importance": 7,
-      "topics": [
-        "סוריה",
-        "לבנון",
-        "פשעי מלחמה"
-      ],
-      "published": "Mon, 30 Nov 2026 15:46:16 -0500"
-    },
-    {
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+      "title": "China tested a new space-based weapon, Pentagon says",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+      "importance": 8,
+      "topics": [
+        "סין",
+        "ארה\"ב",
+        "נשק חלל"
+      ],
+      "published": "Wed, 02 Dec 2026 11:10:28 GMT"
+    },
+    {
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+      "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
+      "importance": 8,
+      "topics": [
+        "אוקראינה",
+        "נאטו",
+        "רוסיה"
+      ],
+      "published": "Thu, 03 Dec 2026 00:55:43 +0000"
+    },
+    {
+      "title": "Famine warnings ‘flashing red’ in Somalia, South Sudan and Sudan, UN says",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/famine-signs-flashing-red-in-somalia-south-sudan-and-sudan-un-says?traffic_source=rss",
+      "summary": "Antonio Guterres calls for urgent action, saying millions in the three African countries were facing acute hunger.",
+      "importance": 8,
+      "topics": [
+        "אפריקה",
+        "הומניטארי",
+        "אומ\"צ"
+      ],
+      "published": "Thu, 03 Dec 2026 00:15:55 +0000"
+    },
+    {
+      "title": "המספרים שהפנטגון מסתיר: הנזק האמיתי שספגה ארה\"ב בקרב על הורמוז",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/rjyohec1ql",
+      "summary": "ב\"ניו יורק טיימס\" דווח כי הלחימה במצר הגיעה לשיא עוצמה מאז הקיץ. מאז פרוץ המלחמה, איבדה ארה\"ב 69 כלי טיס, בהם 51 כטב\"מים מדגם ריפר - כרבע מהצי שברשותה. לפי גורמים אמריקניים, בין אמצע לסוף נובמבר איראן תקפה לפחות 15 מכליות שניסו לצאת מהמצר בחסות אמריקנית. וגם - הערכת המודיעין הישראלי",
+      "importance": 8,
+      "topics": [
+        "ארה\"ב",
+        "איראן",
+        "הומוז"
+      ],
+      "published": "Thu, 03 Dec 2026 03:15:31 +0200"
+    },
+    {
+      "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+      "summary": "China and North Korea lauded their deepening cooperation Wednesday on the second day of North Korean leader Kim Jong Un 's first state visit to China, as Beijing and Pyongyang draw closer.",
       "importance": 7,
       "topics": [
-        "משבר הגירה",
-        "אפריקה",
-        "אסון"
+        "סין",
+        "צפון קוריאה",
+        "גיאופוליטיקה"
       ],
-      "published": "Tue, 01 Dec 2026 17:24:49 GMT"
+      "published": "Wed, 02 Dec 2026 05:22:26 -0500"
+    },
+    {
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "importance": 7,
+      "topics": [
+        "אוקראינה",
+        "נאט״ו",
+        "רוסיה"
+      ],
+      "published": "Wed, 02 Dec 2026 23:41:16 GMT"
+    },
+    {
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+      "importance": 7,
+      "topics": [
+        "אפריקה",
+        "אסון",
+        "מהגרים"
+      ],
+      "published": "Wed, 02 Dec 2026 20:42:41 GMT"
+    },
+    {
+      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
+      "importance": 7,
+      "topics": [
+        "רוסיה",
+        "ירן",
+        "סנקציות"
+      ],
+      "published": "Wed, 02 Dec 2026 13:50:57 GMT"
+    },
+    {
+      "title": "Iran war live: Houthi missile debris hits Riyadh office tower, four injured",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+      "summary": "Saudi-led coalition says four injured after intercepted Houthi cruise missile debris hits Riyadh office tower.",
+      "importance": 7,
+      "topics": [
+        "איראן",
+        "סעודיה",
+        "חות'ים"
+      ],
+      "published": "Thu, 03 Dec 2026 00:00:00 +0000"
     }
   ],
   "business": [
     {
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+      "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
       "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-      "summary": "ממשל בייטן הוציא אתמול אזהרה רשמית: תקנות סין החדשות מגבירות את הסיכון לחברות אמריקאיות שפועלות שם. התזמון לא מקרי - יום לפני שג'נסן הואנג מעיד בקונגרס על חשש שרכיבי AI של Nvidia מגיעים לסין בעקיפין. הסיפור הזה גדול יותר מ-Nvidia: כל חברת טק אמריקאית עם שרשרת אספקה אסייתית עלולה למצוא את עצמה בין שתי אש רגולטוריות. וזה רק מתחיל.",
+      "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "summary": "ג'נסן הואנג נחקר בקונגרס אחרי שחברי בית הנבחרים טוענים שהודה כי מעבדי Nvidia הוברחו לסין. חבר קונגרס אחד קורא לכך \"עיוורון מכוון\" (willful blindness), ואחר דורש לדעת אם Nvidia הפרה חוקי בקרת יצוא - ואם הממשל פשוט עצם עיניים.\n\nזה לא רק סיפור של Nvidia. אם ייפתחו חקירות רציניות, כל ספקי הציוד שמוכרים שבבים לשוקי ביניים - חברות כמו AMD ואינטל - יתחילו לקבל שאלות על שרשרת ההפצה שלהן.",
       "importance": 9,
       "topics": [
-        "AI",
-        "סינה",
-        "שבבים",
-        "רגולציה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "China restricts exports of humanoid robots — and underlying tech",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "summary": "סין הכריזה על הגבלות ייצוא חדשות על רובוטים הומנואידים וטכנולוגיות הבסיס שלהם - עם דגש על הדגמים החזקים ביותר.\n\nזה לא אקראי. סין בונה שנים את עצמה כמעצמת הרובוטיקה הבאה, ועכשיו היא מחליטה שהטכנולוגיה הזו נשארת בבית. זה בדיוק מה שעשתה עם סוללות ומינרלים נדירים - תחילה שלטה בשוק, אחר כך סגרה את הברז.\n\nמי שצריך לשים לב: חברות אמריקאיות ואירופאיות שתכננו לרכוש רכיבים או לשתף פעולה עם יצרנים סינים בתחום - פתאום יש להן בעיה.",
-      "importance": 9,
-      "topics": [
-        "סינה",
+        "Nvidia",
         "רגולציה",
-        "אני"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "summary": "ג'נסן הואנג העיד השבוע בקונגרס ודחה את הטענות שחברתו הפרה את מגבלות הייצוא לסין. לפי הדיווחים, הוא גם נשאל על קשריו עם גורם שחשוד כסוכן מודיעין סיני.\n\nזה לא עוד דיון על ציות לרגולציה - זה סימן שהקונגרס מתחיל לחפש איפה בדיוק עובר הקו בין עסקים לגיאופוליטיקה. AMD ו-Intel נצפות בזה מקרוב, כי מה שייקבע כאן ישרטט מחדש את גבולות השוק לכולן.",
-      "importance": 9,
-      "topics": [
-        "סנקציות",
-        "סין",
-        "צ'יפים",
+        "ייצוא",
         "גיאופוליטיקה"
       ],
-      "tag": "גלובלי"
+      "tag": "ארה\"ב"
     },
     {
-      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-      "source": "CNBC Top News",
+      "title": "Fed May Need 20% Stock Drop to Worry: T. Rowe's Uruci",
+      "source": "Bloomberg Markets",
       "url": "",
-      "summary": "טילי שיוט של החות'ים הגיעו לכיוון ריאד אתמול, לראשונה מזה שנים - וזה סימן שהמלחמה באזור מתרחבת הרבה מעבר לתחום שמישהו תכנן.\n\nהנקודה החשובה: סעודיה היא עמוד השדרה של שוק הנפט העולמי. כל פגיעה בתשתיות האנרגיה שלה - או אפילו חשש מכך - מזיזה מחירים מיד. זה משפיע ישירות על עלויות הדלק, על האינפלציה, ועל כל חברה שמסיעה, מייצרת או שולחת סחורה.\n\nשווה לשים עין על חוזי הנפט ועל מניות ענקי האנרגיה בימים הקרובים.",
+      "summary": "ירידה של 20% במניות - זה הסף שלפי הכלכלנית הראשית של T. Rowe Price עשוי באמת לדאוג לפד. הרעיון: כשהתיק שלך קטן משמעותית, אתה מוציא פחות כסף - וזה מה שמאט את הצריכה הפרטית, שהיא עמוד השדרה של הכלכלה האמריקאית.\n\nמה שמעניין פה: היא לא מדברת על עכשיו, אלא על 2027. עד אז השוק יכול להמשיך לעלות - אבל הרוחות הגבייתיות שתמכו בצמיחה עד היום מתחילות להתפוגג. מי שיושפע בשקט: חברות צריכה, ריטייל, וכל מי שהמודל שלו מסתמך על הצרכן האמריקאי שממשיך לקנות.",
       "importance": 8,
       "topics": [
-        "אנרגיה",
-        "חוסר ודאות"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "מניות סייבר קפצו היום בחדות אחרי שעלו שמועות שבינה מלאכותית כבר מסוגלת לפצח הצפנות דיגיטליות - אבל האנליסטים ממהרים לצנן את ההתלהבות. הפריצה הגדולה, כנראה, עוד לא קרתה. מה שכן קורה: משקיעים מוסדיים מזהים שהאיום העתידי מספיק אמיתי כדי להגדיל חשיפה לתחום עכשיו. ההשפעה העקיפה שמעניינת אותי - בנקים, חברות ביטוח וספקיות תשתית ענן ייאלצו לשדרג מערכות הצפנה בהיקפים אדירים, גם אם האיום עדיין לא כאן.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "סייבר",
-        "הצפנה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-      "summary": "ה-S&P 500 כבר עלה משמעותית מהשפל של אפריל, אבל יש תקרה שמתחילה להתגבש סביב 7,500 - ולא מסיבה טכנית.\n\nהלוגיקה: כשהשוק יורד, הפד נחלץ לעזרה. אבל כשהשוק עולה בחזרה, הפד חוזר לעסוק בבעיה האמיתית שלו - אינפלציה. כלומר, הציפייה לקיצוצי ריבית מתרחקת בדיוק כשהמדדים מתאוששים. זה מה שנקרא \"מלכודת הפד\".\n\nההשפעה העקיפה: אג\"ח ממשלתיות, שוק הנדל\"ן ומניות צמיחה עם מכפילים גבוהים - כולם תלויים בציפיות ריבית, וכולם ירגישו את זה לפני שהמדד עצמו יעצור.",
-      "importance": 8,
-      "topics": [
+        "שווקי הון",
         "פד",
-        "ריבית",
-        "הערכה"
+        "צריכה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/nyse-and-nasdaq-rivalry-shifts-to-a-new-battleground-tokenized-stocks-7a7911e7?mod=rss_markets_main",
+      "summary": "שתי הבורסות הגדולות בעולם - NYSE ו-Nasdaq - מכינות תוכניות מקבילות להנפיק מניות דיגיטליות. לא מטבעות קריפטו, אלא טוקנים שמייצגים בדיוק את אותן מניות שנסחרות היום, רק על בלוקצ'יין.\n\nלמה זה חשוב: מסחר בטוקנים יכול לאפשר פיצול מניות יקרות, מסחר 24/7, וסליקה מיידית - במקום שלושה ימי עסקים. זה לא רק שינוי טכני, זה נגיעה ישירה בתפקיד של ברוקרים, חברות סליקה וקסטודיאנים שכולם חיים על הפער הזה.",
+      "importance": 8,
+      "topics": [
+        "בורסות",
+        "בלוקצ'יין",
+        "דיגיטליזציה"
       ],
       "tag": "ארה\"ב"
     },
     {
-      "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "מחקר של Anthropic מצא חולשה תיאורטית בשני תקני ההצפנה הממשלתיים האמריקאיים שנועדו להתמודד עם מחשבי קוונטום. הקיצור המתמטי שגילה ה-AI עדיין לא מהווה סכנה מיידית - אבל הוא מראה שהתקנים שהושקעו בהם שנים של עבודה אולי לא מוצקים כפי שחשבנו.\n\nההשפעות העקיפות פה מעניינות: חברות אבטחת סייבר שמוכרות פתרונות \"עמידים לקוונטום\" יצטרכו להגיב, וגם ממשלות שכבר התחילו לאמץ את התקנים האלה. זה גם מדגיש עד כמה AI יכול לשמש ככלי מחקר בתחומים קריטיים לתשתיות דיגיטליות.",
-      "importance": 8,
-      "topics": [
-        "סייבר",
-        "AI",
-        "תקנים"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Expensive artificial-intelligence stocks alone won’t pop this market bubble — history shows what actually triggers a bust",
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
       "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
-      "summary": "מניות ה-AI יקרות - אבל זה לבד לא מה שפוצץ בועות בהיסטוריה.\n\nDeutsche Bank עשו השוואה מעניינת: מחזור ה-AI עוקב די מקרוב אחרי טכנולוגיות פורצות דרך מהעבר. מה שבפועל גרם לקריסות לא היו ההערכות השווי הגבוהות - אלא זעזועים חיצוניים: ריבית שעולה חדה, מיתון, משבר אשראי.\n\nכלומר: כל עוד הכלכלה מחזיקה ואין הפתעה מאקרו גדולה - שוק ה-AI יכול להישאר מנופח הרבה יותר זמן ממה שנראה הגיוני.",
+      "url": "",
+      "summary": "התשואות על אגרות החוב האמריקאיות ומחירי הנפט עולים ביחד - וזה דווקא סימן טוב.\n\nבדרך כלל כשהתשואות עולות, זה אומר שמשהו נשבר: אינפלציה, פחד, חוסר אמון. אבל כשנפט ותשואות עולים ביחד בגלל צמיחה כלכלית אמיתית - זו תמונה שונה לגמרי. השוק מתמחר יותר ביקוש, לא יותר סיכון.\n\nמי שפחות ברור שיושפע: חברות תשתיות ואנרגיה נהנות, אבל גם הדולר מתחזק - וזה לחץ ישיר על שווקים מתעוררים ועל סחורות כמו זהב.",
       "importance": 8,
       "topics": [
-        "בועה",
+        "תשואות",
+        "נפט",
+        "כלכלה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe its restricted chips would go to China",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "ג'נסן הואנג נחקר בדלתיים סגורות בקונגרס - ואמר לחברי הסנאט שהוא לא האמין שהשבבים המוגבלים שלו יגיעו לסין. זה לא הכחשה פשוטה: Nvidia נמצאת עכשיו בלב המתיחות בין וושינגטון לבייג'ינג, וכל מה שייצא מהחקירה הזו עשוי להשפיע ישירות על הרגולציה של ייצוא שבבים - לא רק עליה, אלא על כל התעשייה. AMD, Qualcomm וחברות fab כמו TSMC צופות בזה מקרוב.",
+      "importance": 8,
+      "topics": [
+        "טכנולוגיה",
+        "רגולציה",
+        "ביטחון"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Stocks Decline After Huang Testimony, Oil Climbs: Markets Wrap",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "עצרת המניות שהייתה בדרך לסגור יום יפה - נבלמה אחרי שחברי קונגרס הטילו ספק בהצהרות של ג'נסן הואנג מ-NVIDIA בעדותו בוושינגטון. לא עוד בגלל נתוני מקרו או רווחים - הפעם זה פוליטי לגמרי.\n\nמה שמעניין: השמן עלה באותו זמן שהמניות ירדו - שתי נכסים שלא בהכרח קשורים, אבל ביחד הם מספרים שמשהו בסנטימנט השוק השתנה היום.\n\nחברות שתלויות ב-NVIDIA לתשתית AI - ענני ה-AI, חברות דאטה סנטר, אפילו סטארטאפים קטנים - יכולות להרגיש את זה מחר.",
+      "importance": 8,
+      "topics": [
         "AI",
-        "בורסה"
+        "נווידיה",
+        "בורסות"
       ],
-      "tag": "גלובלי"
+      "tag": "ארה\"ב"
     },
     {
-      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "source": "CNBC Top News",
+      "title": "Sticky inflation, an El Niño food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
+      "source": "MarketWatch",
       "url": "",
-      "summary": "פורד סוגרת את קו הייצור בקלן שבגרמניה - 2,300 עובדים יאבדו את מקום עבודתם, והחברה תרשום הפסדים של עד 2.2 מיליארד דולר. זה לא רק חדשות רעות לפורד - זה סימן נוסף שמפעלי רכב אירופאים במשבר רציני. הספקים שעובדים עם הצמח בקלן יושפעו ישירות, וגם הערים שסביב - כלכלית ופוליטית. גרמניה, שבנתה את זהותה על תעשיית הרכב, מתמודדת עם גל של סגירות שרק מתחיל.",
+      "summary": "אחת מחברות המחקר המובילות מזהירה: השווקים פשוט לא מתמחרים נכון את מה שעשוי לקרות ב-2027. שלושה גורמי סיכון שמדאיגים אותה - אינפלציה שמסרבת לרדת, זעזוע במחירי המזון בגלל אל ניניו, והיפוך עקומת התשואות. הצירוף הזה יכול לתפוס את המשקיעים לא מוכנים. מי שכדאי לשים לב: חברות צריכה, מדינות מתפתחות שמייצאות מזון, וכל מי שמחזיק אג\"ח ארוכות טווח.",
       "importance": 8,
       "topics": [
-        "רכב",
-        "EV",
-        "אירופה"
+        "אינפלציה",
+        "מדיניות מוניטרית",
+        "שווקים"
       ],
       "tag": "גלובלי"
     },
     {
-      "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-      "source": "CNBC Top News",
+      "title": "Why Dangote’s Nigeria Refinery IPO Is Such a Big Deal for Africa",
+      "source": "Bloomberg Markets",
       "url": "",
-      "summary": "אמזון שחררה מודל AI בקוד פתוח - וזה לא במקרה עכשיו.\n\nברקע יש דיון ברצינות בוושינגטון על חיוב חברות לדווח אם הן משתמשות במודלים סיניים. אמזון, שמוכרת שירותי ענן לחצי העולם, יודעת שאם הרגולציה הזו תצא לדרך - עדיף שיהיה לה מודל אמריקאי פתוח שלקוחות יכולים לעבור אליו בלי בעיות.\n\nההשפעה העקיפה: זה לחץ על חברות שהשתמשו ב-DeepSeek ובמודלים סיניים דומים - פתאום עלות המעבר לאלטרנטיבה מערבית נעשית נמוכה יותר.",
+      "summary": "ה-IPO הגדול ביותר בהיסטוריה של אפריקה הושלם השבוע: בית הזיקוק של אליקו דנגוטה, העשיר ביותר ביבשת, גייס כ-2 מיליארד דולר בהנפקה ציבורית בנייגריה - עם רישום במקביל במספר מדינות.\n\nמה שמעניין פה הוא לא רק הסכום. ההנפקה תוכננה כ\"IPO לעם\" - המינימום להשקעה עמד על 4 דולר בלבד, מה שמשך משקיעים לראשונה בחייהם.\n\nזה מהלך שמסמן רגע חדש בבשלות של השווקים ההוניים באפריקה. כדאי לשים לב.",
+      "importance": 8,
+      "topics": [
+        "IPO",
+        "שווקים מתפתחים",
+        "אפריקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+      "summary": "חברי קונגרס משני הצדדים כועסים על ג'נסן הואנג. בעדות שנתן לאחרונה בוועדת הבית, חזר שוב ושוב על \"אני לא יודע, אני לא זוכר\" - ועכשיו הם קוראים לעורך הדין הבכיר של Nvidia לעדות.\n\nזה לא רק צרות יחסי ציבור. כשהקונגרס מתחיל לחפור בהנהלה הבכירה של החברה הכי חשובה בתשתיות ה-AI - זה סימן שהרגולציה בתחום מתחממת ברצינות. שווה לעקוב אחרי איך זה משפיע על עסקאות הייצוא של Nvidia, שהן כבר תחת מגבלות.",
       "importance": 8,
       "topics": [
         "AI",
         "רגולציה",
-        "Amazon",
-        "ג'יאופוליטיקה"
+        "Nvidia"
       ],
-      "tag": "ארה\"ב"
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Google Search with AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
-      "importance": 9,
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "importance": 8,
       "topics": [
         "AI",
-        "Google",
-        "חיפוש"
+        "סטארטאפ",
+        "גיוס הון"
       ],
-      "published": "2026-12-01T15:45:10-05:00"
+      "published": "Wed, 02 Dec 2026 21:42:03 +0000"
     },
     {
-      "title": "Huang defends China chip strategy, denies national security violations",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
       "importance": 8,
       "topics": [
         "NVIDIA",
         "שבבים",
-        "פוליטיקה"
+        "רגולציה"
       ],
-      "published": "Tue, 01 Dec 2026 15:10:22 +0000"
+      "published": "Wed, 02 Dec 2026 16:55:23 +0000"
     },
     {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
+      "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL), […]",
       "importance": 8,
       "topics": [
-        "רובוטיקה",
-        "סיכסוך גיאופוליטי",
-        "שרשרת אספקה"
-      ],
-      "published": "Mon, 30 Nov 2026 22:07:30 +0000"
-    },
-    {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "בטיחות"
-      ],
-      "published": "Tue, 01 Dec 2026 18:59:25 +0000"
-    },
-    {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "Amazon"
-      ],
-      "published": "Tue, 01 Dec 2026 17:45:00 +0000"
-    },
-    {
-      "title": "Xbox finds a way forward for its Blade game and Arkane",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1047869/xbox-arkane-lyon-blade-buyer-notepad",
-      "summary": "Microsoft is close to finalizing a deal to divest Arkane Lyon, the development studio behind the Dishonored games and the upcoming Blade title. Sources familiar with Xbox's plans tell me that Microsoft's gaming arm has weighed up several options for the French studio, including selling to Ubisoft. Bloomberg reported last month that bidders for Arkane […]",
-      "importance": 7,
-      "topics": [
-        "Microsoft",
-        "M&A"
-      ],
-      "published": "2026-12-01T12:00:00-05:00"
-    },
-    {
-      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
-      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
-      "importance": 7,
-      "topics": [
         "NVIDIA",
-        "הנהלה בכירה"
+        "רגולציה",
+        "שבבים"
       ],
-      "published": "Tue, 01 Dec 2026 18:40:54 +0000"
+      "published": "2026-12-02T13:23:07-05:00"
     },
     {
-      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "summary": "Ergo gives the US a homegrown open-weight model to compete with both China and proprietary AI labs.",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "Google",
+        "Gemini"
+      ],
+      "published": "Wed, 02 Dec 2026 19:21:36 +0000"
+    },
+    {
+      "title": "כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Applied Materials",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/applied-materials-new-office-tour-2026/",
+      "summary": "כגיקים של טכנולוגיה אנחנו מריירים לא פעם כשאנחנו שומעים על המעבדים החדשים של אנבידיה, אפל או AMD, אבל מי שמבין, יודע ש\"בשרשרת המזון\" הטכנולוגית הזו יש חוליה, שבלעדיה, שום דבר לא היה קורה. אנחנו מדברים כמובן על החברות שמייצרות את המערכות ש… ובכן, מייצרות את השבבים האלה, ובראשן, Applied Materials. תעשיית ה-AI והסיליקון, שמגלגלת כיום […] The post כמעט כל צ’יפ בעולם עובר כאן: קפצנו לסייט הישראלי של Ap",
+      "importance": 8,
+      "topics": [
+        "שבבים",
+        "Applied Materials",
+        "תעשייה"
+      ],
+      "published": "Wed, 02 Dec 2026 16:19:39 +0000"
+    },
+    {
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "importance": 7,
+      "topics": [
+        "אבטחה",
+        "דליפת נתונים"
+      ],
+      "published": "Wed, 02 Dec 2026 19:08:06 +0000"
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
       "importance": 7,
       "topics": [
         "AI",
-        "Amazon",
-        "מודלים פתוחים"
+        "Google",
+        "Gemini"
       ],
-      "published": "Tue, 01 Dec 2026 17:35:16 +0000"
+      "published": "2026-12-02T14:01:43-05:00"
+    },
+    {
+      "title": "How new materials can beat copper for internal chip wiring",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "summary": "Wiring connections between transistors is a major bottleneck on chip performance.",
+      "importance": 7,
+      "topics": [
+        "שבבים",
+        "מוליכים למחצה",
+        "חומרים"
+      ],
+      "published": "Wed, 02 Dec 2026 17:05:18 +0000"
     }
   ]
 }
