@@ -1,374 +1,241 @@
 {
-  "generated_at": "2026-12-04T04:04:29.425587+00:00",
+  "generated_at": "2026-12-05T11:42:45.606651+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
-      "summary": "Earth's average temperature for November soared to a level of warmth many climate models didn't expect for seven or eight more years. Scientists called the readings \"horrifying,\" \"insane\" and \"crazy.\"",
-      "importance": 8,
-      "topics": [
-        "אקלים",
-        "משבר אקלימי",
-        "סביבה"
-      ],
-      "published": "Thu, 03 Dec 2026 01:55:46 -0500"
-    },
-    {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "מלחמה"
-      ],
-      "published": "Thu, 03 Dec 2026 22:21:29 GMT"
-    },
-    {
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-      "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-      "importance": 8,
-      "topics": [
-        "אקלים",
-        "סביבה",
-        "טמפרטורות גלובליות"
-      ],
-      "published": "Thu, 03 Dec 2026 09:49:12 GMT"
-    },
-    {
-      "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-      "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
-      "importance": 8,
-      "topics": [
-        "איראן",
-        "ים של עומן",
-        "גיאופוליטיקה"
-      ],
-      "published": "Fri, 04 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-      "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "ארה״ב"
-      ],
-      "published": "Thu, 03 Dec 2026 23:53:49 +0000"
-    },
-    {
-      "title": "לידיעת הממשלה החדשה: עזה לא מחכה",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14978426",
-      "summary": "\"אחרי הבחירות\" הגיע, העולם מאבד סבלנות והמכבש בעיצומו: הכוח הרב–לאומי עומד להיפרס באזורים שבשליטת צה\"ל ברצועה, וישראל מותקפת על מדיניותה בעזה ומואשמת בעיכוב השיקום | חמאס, מצידו, מתמיד בסירוב להתפרק מנשקו ומאמין שהכוח לא יפריע לפעילות הארגון | הממשלה החדשה תקבל לידיה מיד עם הקמתה את תפוח האדמה הלוהט הזה",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "עזה",
-        "גיאופוליטיקה"
-      ],
-      "published": "Fri, 04 Dec 2026 00:00:00 +0200"
-    },
-    {
-      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
-      "summary": "Secretary of State Marco Rubio warns Russia's war on Ukraine could spill beyond its borders as escalating drone attacks raise fears of a wider NATO conflict.",
-      "importance": 7,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "נאטו"
-      ],
-      "published": "Thu, 03 Dec 2026 06:44:42 -0500"
-    },
-    {
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "importance": 7,
-      "topics": [
-        "סין",
-        "אמריקה",
+        "תעלת הורמוז",
+        "ארה״ב",
         "ביטחון"
       ],
-      "published": "Thu, 03 Dec 2026 23:02:31 GMT"
+      "published": "Sat, 05 Dec 2026 11:20:56 GMT"
     },
     {
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
-      "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
+      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+      "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "קואליציה"
+        "רוסיה",
+        "ארה״ב",
+        "דיפלומטיה"
       ],
-      "published": "Thu, 03 Dec 2026 13:51:18 GMT"
+      "published": "Fri, 04 Dec 2026 11:21:45 -0500"
     },
     {
-      "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss",
-      "summary": "The delimitation bill is considered to be one of India's most significant electoral reforms in decades.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
       "importance": 7,
       "topics": [
-        "הודו",
-        "בחירות",
-        "רפורמה"
+        "בינה מלאכותית",
+        "סכנות טכנולוגיה"
       ],
-      "published": "Thu, 03 Dec 2026 10:41:17 GMT"
-    }
-  ],
-  "business": [
+      "published": "Sat, 05 Dec 2026 10:59:40 GMT"
+    },
     {
-      "title": "עצרו הכל וקראו את ההצהרה המשותפת של אפל, גוגל, OpenAI, אנת'רופיק ועוד",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/big-tech-nsa-urge-post-quantum-cryptography-migration/",
-      "summary": "אפל, גוגל, OpenAI, אנת'רופיק, מיקרוסופט, אמזון, Cloudflare ואורקל פרסמו הלילה הצהרה משותפת - קריאה לשנות את האופן שבו מוצפן המידע באינטרנט. זה לא קרה מעולם בסקייל הזה.\n\nהרקע: השבוע אנת'רופיק הראתה שהצפנה שנחשבה בטוחה עלולה להיות פגיעה. התגובה לא איחרה לבוא.\n\nמה שמעניין פה הוא לא רק אבטחת מידע - אלא שכל תשתית הסחר הדיגיטלי, הבנקאות ואימות הזהות ברשת עלולה להצטרך לעבור שדרוג רוחבי. חברות שבונות אבטחת סייבר ותשתיות ענן - שווה לשים לב.",
-      "importance": 9,
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "importance": 7,
       "topics": [
-        "סייבר",
-        "ריגולציה",
+        "רוסיה",
+        "ביטחון גרעיני",
+        "אסון"
+      ],
+      "published": "Fri, 04 Dec 2026 18:19:52 GMT"
+    },
+    {
+      "title": "Gaza families face winter storms in fragile, flooded tents",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+      "summary": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+      "importance": 7,
+      "topics": [
+        "עזה",
+        "משבר הומניטרי",
+        "חורף"
+      ],
+      "published": "Sat, 05 Dec 2026 10:54:13 +0000"
+    },
+    {
+      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+      "importance": 7,
+      "topics": [
+        "לבנון",
+        "חזבאללה",
+        "ביטחון"
+      ],
+      "published": "Sat, 05 Dec 2026 10:42:21 +0000"
+    },
+    {
+      "title": "מאות תשובות של \"לא יודע\" ו\"לא זוכר\": הלחץ על מנכ\"ל אנבידיה גובר, טראמפ מגונן עליו",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/byyzk5xeqg",
+      "summary": "תמליל בן 253 עמודים חושף את תשובותיו של ג'נסן הואנג בתשאול בקונגרס בפרשת החשד להברחת שבבים לסין. בין היתר, הוא לא זכר אם ידע שהמודיעין הסיני מתעניין בשבבי החברה - ועורר את זעם המחוקקים כשטען כי מכירת שבבים מתקדמים לבייג'ינג תיטיב עם ארה\"ב. גם תומכיו של טראמפ יצאו בחריפות נגד המנכ\"ל - וסיפקו הצצה לשנתיים המאתגרות שצפויות לנשיא בבית הלבן",
+      "importance": 7,
+      "topics": [
+        "ארה\"ב",
+        "סין",
         "טכנולוגיה"
       ],
-      "tag": "גלובלי"
+      "published": "Sat, 05 Dec 2026 04:36:12 +0200"
     },
     {
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "76,000 משרות נוספו במגזר הפרטי בנובמבר - קרוב לתחזיות, אבל בצד החלש.\n\nדוח ה-ADP הזה הוא בעצם חימום לפני המשחק האמיתי: מחר יוצא דוח התעסוקה הרשמי של ממשלת ארה\"ב, שהוא אחד הנתונים שהפד הכי מסתכל עליהם כשמחליט על ריביות.\n\nשוק חלש = סיכוי גבוה יותר להורדת ריבית. זה משפיע לא רק על אג\"ח אמריקאי - גם על הדולר, על שווקים מתעוררים ועל כל מי שלווה בדולרים.",
-      "importance": 8,
+      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "importance": 6,
       "topics": [
-        "תעסוקה",
-        "מקרו",
-        "פד"
+        "פקיסטן",
+        "טרור",
+        "בלוצ'יסתן"
       ],
-      "tag": "גלובלי"
+      "published": "Sat, 05 Dec 2026 05:43:08 -0500"
     },
     {
-      "title": "EDF Sees Annual Investment Rising to €30 Billion on New French Nuclear Projects",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "EDF הצרפתית מכריזה על השקעה שנתית של 30 מיליארד יורו - ואת הכסף הזה היא מתכננת לשים על שישה כורים גרעיניים חדשים שאישורם צפוי בימים הקרובים.\n\nזה אחד הפרויקטים התשתיתיים הגדולים באירופה בעשורים האחרונים. מעבר לאנרגיה עצמה - זה עבודה עצומה לתעשיית הפלדה, הבנייה וחברות ההנדסה הכבדה. וגם אות לשאר מדינות אירופה שמהססות לחזור לגרעין - פתאום יש מישהו שעשה את הצעד.",
-      "importance": 8,
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "importance": 6,
       "topics": [
-        "אנרגיה גרעינית",
-        "השקעות ענקיות",
-        "אירופה"
+        "ארה״ב",
+        "משפט",
+        "סיווגי"
       ],
-      "tag": "גלובלי"
+      "published": "Sat, 05 Dec 2026 03:48:08 GMT"
     },
     {
-      "title": "Motional goes driverless in Las Vegas",
-      "source": "TechCrunch",
-      "url": "",
-      "summary": "מוציונל (Motional), חברת הרכב האוטונומי שבשליטת יונדאי, השיקה שירות רובוטקסי ללא נהג בלאס וגאס - דרך אובר. זו לא הפגנת טכנולוגיה, זה שירות אמיתי שמשתמשים אמיתיים קוראים לו מהאפליקציה.\n\nההשפעה העקיפה: חברות השכרת רכב ונהגי אובר מקומיים כבר מרגישים את זה. ולאס וגאס, שמביאה 40 מיליון תיירים בשנה, היא מקום מושלם להוכיח שזה עובד בקנה מידה גדול.",
-      "importance": 8,
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "importance": 6,
       "topics": [
-        "רכבים אוטונומיים",
-        "תחבורה",
-        "שיבוש"
+        "סין",
+        "אסון"
       ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Biolojic expands Eli Lilly collaboration",
-      "source": "גלובס כללי",
-      "url": "",
-      "summary": "חברת Biolojic הישראלית הרחיבה את שיתוף הפעולה שלה עם Eli Lilly - הסכם שעשוי להגיע למעל מיליארד דולר. החברה מפתחת נוגדנים בשיטות חישוביות, כלומר משתמשת ב-AI ובמודלים מתמטיים במקום בניסויים מסורתיים. זה מהיר יותר, זול יותר, ומסביר למה ענקית התרופות האמריקאית מחפשת לעמיק את הקשר. כדאי לשים לב לתחום הזה - חברות ביוטק ישראליות שמשלבות חישוב ורפואה הפכו ליעד מאוד אטרקטיבי לשיתופי פעולה גלובליים.",
-      "importance": 8,
-      "topics": [
-        "ביוטכנולוגיה",
-        "תרופות",
-        "שיתופי פעולה"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "שבבי Nvidia שימשו לאימון מערכת הבינה המלאכותית של לוויין בבעלות איראנית - לוויין שמיועד לאיתור בסיסים צבאיים אמריקאיים. זה לפי מסמכים שסקר CNBC.\n\nהסיפור הזה עלול לשנות את כל השיחה על בקרת יצוא של שבבי AI. לא רק Nvidia - כל חברת סמיקונדקטור אמריקאית עשויה למצוא את עצמה מול רגולציה מחמירה בקרוב. וזה משפיע גם על מחקרי AI שנשענים על שיתופי פעולה בין-לאומיים.",
-      "importance": 8,
-      "topics": [
-        "סנקציות",
-        "ניוויה",
-        "ביטחון"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "מחיר הנפט ירד היום אחרי שני ימים של עליות, על רקע דיווחים שהעימות בין ארה\"ב לאיראן על מצר הורמוז חזר לרמת העוצמה הגבוהה ביותר מאז הקיץ - כולל נזק לכוחות אמריקאים שהפנטגון לא פרסם.\n\nמצר הורמוז הוא נקודת המחנק של כ-20% מסחר הנפט הגלובלי. כשיש שם מתח, הביטוח על מכליות קופץ, מחירי הנפט זוזים, וכל מה שתלוי בעלויות אנרגיה - שילוח, תעשייה, חקלאות - מרגיש את זה בסוף.",
-      "importance": 8,
-      "topics": [
-        "אנרגיה",
-        "שרשרת אספקה",
-        "סחורות"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/currencies/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?mod=rss_markets_main",
-      "summary": "פרצות הצפנה שנגרמות על ידי AI מעוררות דאגה אמיתית בקרב אנשי קריפטו ואבטחת סייבר: אם המחשוב הקוונטי בשילוב AI יצליח לשבור את הצפנה שעליה מבוסס ביטקוין, הארנקים הדיגיטליים פגיעים ברמה יסודית.\n\nזה לא תרחיש מחר בבוקר - אבל גם לא מדע בדיוני. הדבר המעניין הוא מי עוד ייפגע: כל מערכת הצפנה של בנקים, ממשלות ותשתיות קריטיות בנויה על אותם עקרונות. קריפטו רק מדגיש את הבעיה כי שם הכסף שקוף לכולם.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "קריפטו",
-        "אבטחה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "ג'נסן הואנג מעיד היום בפני הסנאט האמריקאי על פיקוח ייצוא שבבי AI - ואין כמעט אירוע יותר משמעותי לתעשייה בשנה הזו.\n\nהסנאטורים לוחצים על שתי שאלות מרכזיות: עד כמה המגבלות הנוכחיות על ייצוא שבבים לסין אפקטיביות - ואיפה מתחילה האחריות של NVIDIA. התשובות של הואנג ישפיעו לא רק על המניה, אלא על כל שרשרת האספקה הגלובלית של AI - מ-AMD ועד חברות ענן שתלויות בשבבים האלה.",
-      "importance": 8,
-      "topics": [
-        "נוידיה",
-        "רגולציה",
-        "סינטרול רכיבים"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
-      "summary": "סוכנות הביטחון הלאומי האמריקאית (NSA) הוציאה אזהרה רשמית: הצפנת האינטרנט שעליה כולנו מסתמכים היום - עלולה להיות שבורה בתוך כמה שנים, ברגע שמחשבים קוונטיים יהיו מספיק חזקים.\n\nזה לא תיאוריה - זה גורם לממשלות וחברות גדולות להתחיל להוציא כסף עכשיו על הצפנה \"עמידת קוונטום\". חברות סייבר שכבר עובדות על הפתרון הזה נמצאות בפוזיציה מעניינת מאוד.\n\nההשפעה העקיפה: כל בנק, חברת ביטוח ורשת בריאות שמחזיקה מידע רגיש - גם הם לקוחות ישירים של הגל הזה.",
-      "importance": 8,
-      "topics": [
-        "סייבר",
-        "בטיחות",
-        "השקעות"
-      ],
-      "tag": "ארה\"ב"
+      "published": "Sat, 05 Dec 2026 06:05:38 GMT"
     }
   ],
+  "business": [],
   "tech": [
     {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "importance": 8,
+      "topics": [
+        "TSMC",
+        "שבבים",
+        "אינפרסטרוקטורה"
+      ],
+      "published": "Fri, 04 Dec 2026 22:07:35 +0000"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
       "importance": 8,
       "topics": [
         "NVIDIA",
         "רגולציה",
-        "אנטי-טראסט"
+        "ג'נסן הואנג"
       ],
-      "published": "Fri, 04 Dec 2026 00:14:12 +0000"
+      "published": "Fri, 04 Dec 2026 18:52:15 +0000"
     },
     {
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "סטארטאפ",
-        "הערכה"
-      ],
-      "published": "Thu, 03 Dec 2026 21:43:28 +0000"
-    },
-    {
-      "title": "9 big moments from Jensen Huang’s hearing",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was […]",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
       "importance": 8,
+      "topics": [
+        "TSMC",
+        "שבבים",
+        "אינפרסטרוקטורה"
+      ],
+      "published": "2026-12-04T17:57:28-05:00"
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "importance": 7,
+      "topics": [
+        "NVIDIA",
+        "הנהלה",
+        "רגולציה"
+      ],
+      "published": "Sat, 05 Dec 2026 01:29:08 +0000"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "importance": 7,
+      "topics": [
+        "OpenAI",
+        "AI",
+        "עסקים"
+      ],
+      "published": "Sat, 05 Dec 2026 00:14:47 +0000"
+    },
+    {
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "importance": 7,
+      "topics": [
+        "מרכזי נתונים",
+        "רגולציה",
+        "אינפרסטרוקטורה"
+      ],
+      "published": "Fri, 04 Dec 2026 14:14:01 +0000"
+    },
+    {
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "פרטיות",
+        "נתונים"
+      ],
+      "published": "2026-12-04T18:32:35-05:00"
+    },
+    {
+      "title": "Jensen Huang’s testimony does not compute",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]",
+      "importance": 7,
       "topics": [
         "NVIDIA",
         "רגולציה",
-        "ביטחון"
-      ],
-      "published": "2026-12-03T16:47:18-05:00"
-    },
-    {
-      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
-      "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "הצפנה",
-        "אבטחה"
-      ],
-      "published": "Thu, 03 Dec 2026 12:00:00 +0000"
-    },
-    {
-      "title": "The Jensen Huang Scandal Has Only Gotten Worse",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
-      "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
-      "importance": 8,
-      "topics": [
-        "NVIDIA",
-        "AI",
         "אנטי-טראסט"
       ],
-      "published": "Thu, 03 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "title": "אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/f5-acquires-zenity-ai-agent-security-900-million/",
-      "summary": "ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-900 מיליון דולר בעסקה שכוללת מזומן, מניות, מענקי שימור ורכיבים נוספים. אם אכן זה יהיה הסכום הסופי מדובר יהיה ברכישה הגדולה ביותר שנרשמה אי פעם בתחום אבטחת ה-AI בישראל. זניטי, שהוקמה ב-2021 על ידי בן קליגר ומיכאל ברגורי, מפתחת פלטפורמה לאבטחת סוכני ה-AI […] The post אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר appeared",
-      "importance": 8,
-      "topics": [
-        "M&A",
-        "אבטחת AI",
-        "סייבר"
-      ],
-      "published": "Fri, 04 Dec 2026 00:17:25 +0000"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "רגולציה",
-        "ממשל"
-      ],
-      "published": "Fri, 04 Dec 2026 00:35:52 +0000"
-    },
-    {
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "רגולציה",
-        "ממשל"
-      ],
-      "published": "Thu, 03 Dec 2026 22:46:02 +0000"
+      "published": "2026-12-04T10:03:43-05:00"
     }
   ]
 }
