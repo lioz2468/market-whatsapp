@@ -1,47 +1,191 @@
 {
-  "generated_at": "2026-12-06T06:44:56.577646+00:00",
+  "generated_at": "2026-12-06T11:39:28.012514+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "\"שמענו את הכדורים והמשכנו להסתער\": השקט השברירי בסוריה, וקולות הקשר מהקרב מול המחבלים",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "חמאס",
+        "עזה"
+      ],
+      "published": "Sun, 06 Dec 2026 09:08:08 GMT"
+    },
+    {
+      "title": "צילמו אתרים רגישים ובסיס: 5 ישראלים, אחד מהם חייל, נאשמים בריגול עבור איראן",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14980457",
-      "summary": "האווירה הרגועה במוצבי צה\"ל בסוריה התחלפה בסופ\"ש בזירת קרב, כאשר זוהתה החוליה החמושה. תוך דקות הוזנק לעברם גדוד מילואים, מלווה בטנקים ומסוקי אפאצ'י. כתב ynet ו\"ידיעות אחרונות\" היה עם הכוחות שחיסלו את המחבלים, ושמע מעדות ראשונה על הפגיעה במסוקו של מפקד הטייסת",
+      "url": "https://www.ynet.co.il/news/article/bku8vkzg7g",
+      "summary": "שב\"כ והמשטרה חשפו פרשה נוספת שבה נעצרו שישה תושבי המרכז שלכאורה ביצעו משימות ביטחוניות עבור גורמי מודיעין של המשטר. התמורה הועברה אליהם במטבעות דיגיטליים. נגד חמישה מהם הוגשו כתבי אישום. גם בני משפחותיהם נחקרו",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "ביטחון",
+        "ריגול"
+      ],
+      "published": "Sun, 06 Dec 2026 12:14:41 +0200"
+    },
+    {
+      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
+      "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
       "importance": 7,
       "topics": [
-        "סוריה",
+        "סין",
+        "אסון"
+      ],
+      "published": "Sun, 06 Dec 2026 04:20:25 -0500"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "importance": 7,
+      "topics": [
+        "איראן",
+        "ארה״ב",
+        "גיאופוליטיקה"
+      ],
+      "published": "Sat, 05 Dec 2026 19:04:15 GMT"
+    },
+    {
+      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "importance": 7,
+      "topics": [
+        "לבנון",
+        "חזבאללה",
+        "גיאופוליטיקה"
+      ],
+      "published": "Sat, 05 Dec 2026 18:55:01 GMT"
+    },
+    {
+      "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
+      "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+      "importance": 7,
+      "topics": [
+        "איראן",
+        "ארה״ב",
+        "צבאי"
+      ],
+      "published": "Sun, 06 Dec 2026 10:23:58 +0000"
+    },
+    {
+      "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+      "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "הגדה המערבית",
+        "התנחלויות"
+      ],
+      "published": "Sun, 06 Dec 2026 07:14:50 +0000"
+    },
+    {
+      "title": "המפקד הבכיר שנשאר בצללים: חוסל ראש הזרוע הצבאית של חמאס",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sjshn8geqe",
+      "summary": "מבכירי הארגון שנותרו בעזה: צה\"ל ושב\"כ תקפו מהאוויר דירה שבה שהה נאפז סביח, השישי שמילא את התפקיד במלחמה, ומונה אחרי חיסול סינוואר ומחליפיו. לפי גורמי ביטחון זהותו הוסתרה, ומודיעינית הוא נתפס \"חלש\" מקודמיו, אך ניצי: \"היווה מכשול לפירוק הארגון\". בתקיפה נהרגו בכיר חמאס נוסף וילד בן 6",
+      "importance": 7,
+      "topics": [
+        "עזה",
+        "חמאס",
+        "ישראל"
+      ],
+      "published": "Sun, 06 Dec 2026 07:59:37 +0200"
+    },
+    {
+      "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
+      "importance": 6,
+      "topics": [
+        "פקיסטן",
         "ביטחון",
-        "צה\"ל"
+        "כלכלה"
       ],
-      "published": "Sun, 06 Dec 2026 06:44:33 +0200"
+      "published": "Sun, 06 Dec 2026 03:53:14 -0500"
     },
     {
-      "title": "גדלה בבית שמאלני, מובילה קו לאומני: הכוכבת החדשה של הימין בספרד",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14979847",
-      "summary": "קייטנה אלברז דה טולדו שובצה במקום השני מטעם מפלגת השלטון החדשה: היא מחזיקה בתואר אצולה, מובילה את הקו הלאומני במפלגתה וצפויה להפוך לאחת הפוליטיקאיות המשפיעות באירופה - תחת ר\"מ ספרד הבא אלברטו נונייס פייחו",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
       "importance": 6,
       "topics": [
-        "ספרד",
-        "פוליטיקה אירופית"
+        "אוסטרליה",
+        "ביטחון",
+        "יהודים"
       ],
-      "published": "Sun, 06 Dec 2026 06:24:15 +0200"
-    },
-    {
-      "title": "כלת דאעש התנצלה בבית המשפט בצרפת: \"הייתי טרוריסטית\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14979854",
-      "summary": "4 שנים לאחר הסגרתה, המחבלת אמילי קניג (41), שהייתה הפנים המערביות של ארגון הטרור, נידונה ל-16 שנות מאסר. היא פנתה לקורבנות: \"הבושה חונקת את גרוני\". קניג גייסה נשים רבות נוספות לדאעש. מאות נשים וילדים זרים עדיין מוחזקים בתנאים קשים במחנות במזה\"ת, בזמן שמדינות המערב חוששות להשיבם",
-      "importance": 6,
-      "topics": [
-        "דאעש",
-        "פסיקה משפטית",
-        "צרפת"
-      ],
-      "published": "Sun, 06 Dec 2026 06:13:03 +0200"
+      "published": "Sun, 06 Dec 2026 10:51:18 GMT"
     }
   ],
-  "business": [],
+  "business": [
+    {
+      "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+      "summary": "הבורסות האמריקאיות עוברות לפעול כמעט 24 שעות ביממה - ושינוי הזה הוא הרבה יותר גדול ממה שנשמע במבט ראשון.\n\nעשרות שנים שמשקיעים אסיאתיים רצו להיחשף למניות אמריקאיות אבל נאלצו לעבוד סביב שעות וול סטריט, למצוא עקיפות, או לקנות מניות אסיאתיות שמתנהגות כמו האמריקאיות. עכשיו הקיר הזה נופל.\n\nההשפעה העקיפה: כסף שהיה כלוא בתחליפים - מניות יפניות, קוריאניות, הונג קונגיות שמשמשות כ\"פרוקסי\" למניות אמריקאיות - עשוי לנוע ישירות לבורסות האמריקאיות. וזו שאלה מעניינת לגבי נזילות שוקי ה-pre-market שאנחנו כבר מכירים.",
+      "importance": 8,
+      "topics": [
+        "בורסה",
+        "תשתיות",
+        "סחירות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "הכנסות הנפט של איראן עשויות להגיע לאפס עד סוף השנה - לראשונה מאז 1978. זה מה שאמר מנהל ה-CIA ג'ון ראטקליף בסוף השבוע.\n\nכשמדינה מאבדת את מקור ההכנסה העיקרי שלה, הלחץ על ההנהגה גדל בצורה דרמטית. זה בדיוק מה שוושינגטון מנסה לייצר - להביא את טהראן לשולחן המשא ומתן.\n\nההשפעות העקיפות שפחות מדברים עליהן: מחירי נפט גלובליים שיכולים לרדת אם ההסכמה תחזיר את האיראנים לשוק, ומדינות כמו סין שהיו הקונות העיקריות של הנפט האיראני - יצטרכו למצוא אלטרנטיבות.",
+      "importance": 8,
+      "topics": [
+        "סנקציות",
+        "אנרגיה",
+        "ג'אופוליטיקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "מתקפות סייבר על מערכות בריאות בארה\"ב הפכו לדפוס מדאיג - מיצרני תרופות ועד קליניקות פוריות, נתוני מטופלים רגישים דולפים גם כשהמערכות ממשיכות לפעול. הנקודה המעניינת היא שהנזק כאן לא רק טכני - רשומות רפואיות שוות יותר בשוק השחור מפרטי כרטיסי אשראי. ההשפעה העקיפה כפולה: חברות ביטוח בריאות צפויות ללחץ רגולטורי גובר, וחברות אבטחת סייבר רפואית (סקטור נישתי שצומח בשקט) יכולות להפוך לנהנות הגדולות מהגל הזה.",
+      "importance": 7,
+      "topics": [
+        "סייבר",
+        "בריאות",
+        "רגולציה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "AI משנה את עבודת ההנדסה מהיסוד - ולא רק את החלקים המגניבים. משימות שגרתיות שהיו לוקחות שעות של מהנדס מנוסה - סריקת תשתיות, בדיקות שגרתיות, ניתוח כשלים - עוברות לכלים כמו AI, רחפנים ומודלים דיגיטליים. התוצאה המעניינת: לא פחות מהנדסים, אלא מהנדסים שמסוגלים לעשות יותר עם פחות ניסיון. זה יכול להיות פתרון חלקי למחסור בכוח אדם שמכביד על תשתיות ברחבי העולם - כולל בישראל.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "הנדסה",
+        "שוק עבודה"
+      ],
+      "tag": "גלובלי"
+    }
+  ],
   "tech": [
     {
       "title": "Jensen Huang does not recall",
@@ -50,9 +194,9 @@
       "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "importance": 8,
       "topics": [
-        "אנטי-טראסט",
         "NVIDIA",
-        "רגולציה"
+        "רגולציה",
+        "אנטי-טראסט"
       ],
       "published": "Sat, 05 Dec 2026 16:45:11 +0000"
     },
@@ -63,11 +207,24 @@
       "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
       "importance": 8,
       "topics": [
-        "אבטחת סייבר",
-        "קריפטוגרפיה",
-        "AI"
+        "אבטחה",
+        "AI",
+        "הצפנה"
       ],
       "published": "2026-12-05T14:49:32-05:00"
+    },
+    {
+      "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/anthropic-openai-joined-statement/",
+      "summary": "בשבוע שעבר התפרסמה הודעה משותפת חריגה מאוד, כאשר אנת'רופיק חברה לגוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל, כדי להזהיר את העולם כולו מפני סכנה הנמצאת בדרכה אלינו. עם זאת, ההצהרה הזאת הייתה מאוד מעורפלת. כעת, OpenAI ואנת'רופיק יוצאות בהצהרה משותפת נוספת – חריגה שוב – עם קצת יותר מידע, ובישראל כבר מתחילים להיערך למשבר שעומד […] The post יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-O",
+      "importance": 8,
+      "topics": [
+        "אבטחה סייבר",
+        "הצפנה",
+        "OpenAI"
+      ],
+      "published": "Sun, 06 Dec 2026 07:56:35 +0000"
     },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -76,9 +233,9 @@
       "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "importance": 7,
       "topics": [
-        "אבטחת סייבר",
+        "אבטחה",
         "AI",
-        "OpenAI"
+        "הצפנה"
       ],
       "published": "Sat, 05 Dec 2026 20:22:40 +0000"
     },
@@ -91,9 +248,22 @@
       "topics": [
         "אלגוריתמים",
         "TikTok",
-        "בטיחות"
+        "רגולציה"
       ],
       "published": "Sat, 05 Dec 2026 12:00:40 +0000"
+    },
+    {
+      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "הצפנה",
+        "מדיה"
+      ],
+      "published": "Sat, 05 Dec 2026 13:00:00 +0000"
     }
   ]
 }
