@@ -1,241 +1,99 @@
 {
-  "generated_at": "2026-12-05T11:42:45.606651+00:00",
+  "generated_at": "2026-12-06T06:44:56.577646+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "importance": 8,
-      "topics": [
-        "תעלת הורמוז",
-        "ארה״ב",
-        "ביטחון"
-      ],
-      "published": "Sat, 05 Dec 2026 11:20:56 GMT"
-    },
-    {
-      "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-      "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry spokesperson.",
-      "importance": 7,
-      "topics": [
-        "רוסיה",
-        "ארה״ב",
-        "דיפלומטיה"
-      ],
-      "published": "Fri, 04 Dec 2026 11:21:45 -0500"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "importance": 7,
-      "topics": [
-        "בינה מלאכותית",
-        "סכנות טכנולוגיה"
-      ],
-      "published": "Sat, 05 Dec 2026 10:59:40 GMT"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "importance": 7,
-      "topics": [
-        "רוסיה",
-        "ביטחון גרעיני",
-        "אסון"
-      ],
-      "published": "Fri, 04 Dec 2026 18:19:52 GMT"
-    },
-    {
-      "title": "Gaza families face winter storms in fragile, flooded tents",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-      "summary": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
-      "importance": 7,
-      "topics": [
-        "עזה",
-        "משבר הומניטרי",
-        "חורף"
-      ],
-      "published": "Sat, 05 Dec 2026 10:54:13 +0000"
-    },
-    {
-      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
-      "importance": 7,
-      "topics": [
-        "לבנון",
-        "חזבאללה",
-        "ביטחון"
-      ],
-      "published": "Sat, 05 Dec 2026 10:42:21 +0000"
-    },
-    {
-      "title": "מאות תשובות של \"לא יודע\" ו\"לא זוכר\": הלחץ על מנכ\"ל אנבידיה גובר, טראמפ מגונן עליו",
+      "title": "\"שמענו את הכדורים והמשכנו להסתער\": השקט השברירי בסוריה, וקולות הקשר מהקרב מול המחבלים",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/byyzk5xeqg",
-      "summary": "תמליל בן 253 עמודים חושף את תשובותיו של ג'נסן הואנג בתשאול בקונגרס בפרשת החשד להברחת שבבים לסין. בין היתר, הוא לא זכר אם ידע שהמודיעין הסיני מתעניין בשבבי החברה - ועורר את זעם המחוקקים כשטען כי מכירת שבבים מתקדמים לבייג'ינג תיטיב עם ארה\"ב. גם תומכיו של טראמפ יצאו בחריפות נגד המנכ\"ל - וסיפקו הצצה לשנתיים המאתגרות שצפויות לנשיא בבית הלבן",
+      "url": "https://www.ynet.co.il/news/article/yokra14980457",
+      "summary": "האווירה הרגועה במוצבי צה\"ל בסוריה התחלפה בסופ\"ש בזירת קרב, כאשר זוהתה החוליה החמושה. תוך דקות הוזנק לעברם גדוד מילואים, מלווה בטנקים ומסוקי אפאצ'י. כתב ynet ו\"ידיעות אחרונות\" היה עם הכוחות שחיסלו את המחבלים, ושמע מעדות ראשונה על הפגיעה במסוקו של מפקד הטייסת",
       "importance": 7,
       "topics": [
-        "ארה\"ב",
-        "סין",
-        "טכנולוגיה"
+        "סוריה",
+        "ביטחון",
+        "צה\"ל"
       ],
-      "published": "Sat, 05 Dec 2026 04:36:12 +0200"
+      "published": "Sun, 06 Dec 2026 06:44:33 +0200"
     },
     {
-      "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
-      "summary": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
+      "title": "גדלה בבית שמאלני, מובילה קו לאומני: הכוכבת החדשה של הימין בספרד",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/yokra14979847",
+      "summary": "קייטנה אלברז דה טולדו שובצה במקום השני מטעם מפלגת השלטון החדשה: היא מחזיקה בתואר אצולה, מובילה את הקו הלאומני במפלגתה וצפויה להפוך לאחת הפוליטיקאיות המשפיעות באירופה - תחת ר\"מ ספרד הבא אלברטו נונייס פייחו",
       "importance": 6,
       "topics": [
-        "פקיסטן",
-        "טרור",
-        "בלוצ'יסתן"
+        "ספרד",
+        "פוליטיקה אירופית"
       ],
-      "published": "Sat, 05 Dec 2026 05:43:08 -0500"
+      "published": "Sun, 06 Dec 2026 06:24:15 +0200"
     },
     {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "title": "כלת דאעש התנצלה בבית המשפט בצרפת: \"הייתי טרוריסטית\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/yokra14979854",
+      "summary": "4 שנים לאחר הסגרתה, המחבלת אמילי קניג (41), שהייתה הפנים המערביות של ארגון הטרור, נידונה ל-16 שנות מאסר. היא פנתה לקורבנות: \"הבושה חונקת את גרוני\". קניג גייסה נשים רבות נוספות לדאעש. מאות נשים וילדים זרים עדיין מוחזקים בתנאים קשים במחנות במזה\"ת, בזמן שמדינות המערב חוששות להשיבם",
       "importance": 6,
       "topics": [
-        "ארה״ב",
-        "משפט",
-        "סיווגי"
+        "דאעש",
+        "פסיקה משפטית",
+        "צרפת"
       ],
-      "published": "Sat, 05 Dec 2026 03:48:08 GMT"
-    },
-    {
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "importance": 6,
-      "topics": [
-        "סין",
-        "אסון"
-      ],
-      "published": "Sat, 05 Dec 2026 06:05:38 GMT"
+      "published": "Sun, 06 Dec 2026 06:13:03 +0200"
     }
   ],
   "business": [],
   "tech": [
     {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "title": "Jensen Huang does not recall",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
       "importance": 8,
       "topics": [
-        "TSMC",
-        "שבבים",
-        "אינפרסטרוקטורה"
-      ],
-      "published": "Fri, 04 Dec 2026 22:07:35 +0000"
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "importance": 8,
-      "topics": [
+        "אנטי-טראסט",
         "NVIDIA",
-        "רגולציה",
-        "ג'נסן הואנג"
-      ],
-      "published": "Fri, 04 Dec 2026 18:52:15 +0000"
-    },
-    {
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The […]",
-      "importance": 8,
-      "topics": [
-        "TSMC",
-        "שבבים",
-        "אינפרסטרוקטורה"
-      ],
-      "published": "2026-12-04T17:57:28-05:00"
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "הנהלה",
         "רגולציה"
       ],
-      "published": "Sat, 05 Dec 2026 01:29:08 +0000"
+      "published": "Sat, 05 Dec 2026 16:45:11 +0000"
     },
     {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "importance": 7,
-      "topics": [
-        "OpenAI",
-        "AI",
-        "עסקים"
-      ],
-      "published": "Sat, 05 Dec 2026 00:14:47 +0000"
-    },
-    {
-      "title": "Data centers and startups face big changes with new permitting bill",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
-      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
-      "importance": 7,
-      "topics": [
-        "מרכזי נתונים",
-        "רגולציה",
-        "אינפרסטרוקטורה"
-      ],
-      "published": "Fri, 04 Dec 2026 14:14:01 +0000"
-    },
-    {
-      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]",
-      "importance": 7,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "importance": 8,
       "topics": [
-        "AI",
-        "פרטיות",
-        "נתונים"
+        "אבטחת סייבר",
+        "קריפטוגרפיה",
+        "AI"
       ],
-      "published": "2026-12-04T18:32:35-05:00"
+      "published": "2026-12-05T14:49:32-05:00"
     },
     {
-      "title": "Jensen Huang’s testimony does not compute",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have […]",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
       "importance": 7,
       "topics": [
-        "NVIDIA",
-        "רגולציה",
-        "אנטי-טראסט"
+        "אבטחת סייבר",
+        "AI",
+        "OpenAI"
       ],
-      "published": "2026-12-04T10:03:43-05:00"
+      "published": "Sat, 05 Dec 2026 20:22:40 +0000"
+    },
+    {
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "importance": 7,
+      "topics": [
+        "אלגוריתמים",
+        "TikTok",
+        "בטיחות"
+      ],
+      "published": "Sat, 05 Dec 2026 12:00:40 +0000"
     }
   ]
 }
