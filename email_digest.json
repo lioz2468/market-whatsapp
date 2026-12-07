@@ -1,32 +1,58 @@
 {
-  "generated_at": "2026-12-06T11:39:28.012514+00:00",
+  "generated_at": "2026-12-07T06:45:06.226100+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+      "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "פוליטיקה",
+        "ממשלה"
+      ],
+      "published": "Sun, 06 Dec 2026 17:49:07 -0500"
+    },
+    {
+      "title": "Israeli strike kills Hamas military chief in Gaza",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+      "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
       "importance": 8,
       "topics": [
         "ישראל",
         "חמאס",
         "עזה"
       ],
-      "published": "Sun, 06 Dec 2026 09:08:08 GMT"
+      "published": "Sun, 06 Dec 2026 09:55:35 -0500"
     },
     {
-      "title": "צילמו אתרים רגישים ובסיס: 5 ישראלים, אחד מהם חייל, נאשמים בריגול עבור איראן",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/bku8vkzg7g",
-      "summary": "שב\"כ והמשטרה חשפו פרשה נוספת שבה נעצרו שישה תושבי המרכז שלכאורה ביצעו משימות ביטחוניות עבור גורמי מודיעין של המשטר. התמורה הועברה אליהם במטבעות דיגיטליים. נגד חמישה מהם הוגשו כתבי אישום. גם בני משפחותיהם נחקרו",
+      "title": "Context as Eisenkot says he has formed a new government in Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
       "importance": 8,
       "topics": [
         "ישראל",
-        "ביטחון",
-        "ריגול"
+        "פוליטיקה",
+        "ממשלה"
       ],
-      "published": "Sun, 06 Dec 2026 12:14:41 +0200"
+      "published": "Mon, 07 Dec 2026 01:22:26 +0000"
+    },
+    {
+      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+      "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+      "importance": 7,
+      "topics": [
+        "סעודיה",
+        "הוותיים",
+        "איראן"
+      ],
+      "published": "Sun, 06 Dec 2026 12:13:38 -0500"
     },
     {
       "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
@@ -36,100 +62,73 @@
       "importance": 7,
       "topics": [
         "סין",
-        "אסון"
+        "אסון",
+        "תנועה"
       ],
       "published": "Sun, 06 Dec 2026 04:20:25 -0500"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "title": "'They hate you', Zelensky warns UK about Russia",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
       "importance": 7,
       "topics": [
-        "איראן",
-        "ארה״ב",
-        "גיאופוליטיקה"
+        "אוקראינה",
+        "רוסיה",
+        "בריטניה"
       ],
-      "published": "Sat, 05 Dec 2026 19:04:15 GMT"
+      "published": "Mon, 07 Dec 2026 05:49:18 GMT"
     },
     {
-      "title": "Hezbollah says it is launching political campaign to defend its existence",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "importance": 7,
       "topics": [
-        "לבנון",
-        "חזבאללה",
-        "גיאופוליטיקה"
+        "ארצות הברית",
+        "פוליטיקה"
       ],
-      "published": "Sat, 05 Dec 2026 18:55:01 GMT"
+      "published": "Sun, 06 Dec 2026 18:02:44 GMT"
     },
     {
-      "title": "Iran says it seized US sea drone that rescued downed F-16 pilot",
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
+      "importance": 7,
+      "topics": [
+        "קונגו",
+        "בריאות",
+        "משבר"
+      ],
+      "published": "Sun, 06 Dec 2026 14:08:35 GMT"
+    },
+    {
+      "title": "Death toll in central Nigeria village attacks rises to 98",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-      "summary": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+      "summary": "Community leader says more bodies have been discovered in different locations following the attacks.",
       "importance": 7,
       "topics": [
-        "איראן",
-        "ארה״ב",
-        "צבאי"
+        "ניגריה",
+        "אסון"
       ],
-      "published": "Sun, 06 Dec 2026 10:23:58 +0000"
+      "published": "Mon, 07 Dec 2026 03:04:49 +0000"
     },
     {
-      "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+      "title": "Pakistan says huge car bomb used in mine attack, blames India",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-      "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
+      "summary": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
       "importance": 7,
-      "topics": [
-        "ישראל",
-        "הגדה המערבית",
-        "התנחלויות"
-      ],
-      "published": "Sun, 06 Dec 2026 07:14:50 +0000"
-    },
-    {
-      "title": "המפקד הבכיר שנשאר בצללים: חוסל ראש הזרוע הצבאית של חמאס",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sjshn8geqe",
-      "summary": "מבכירי הארגון שנותרו בעזה: צה\"ל ושב\"כ תקפו מהאוויר דירה שבה שהה נאפז סביח, השישי שמילא את התפקיד במלחמה, ומונה אחרי חיסול סינוואר ומחליפיו. לפי גורמי ביטחון זהותו הוסתרה, ומודיעינית הוא נתפס \"חלש\" מקודמיו, אך ניצי: \"היווה מכשול לפירוק הארגון\". בתקיפה נהרגו בכיר חמאס נוסף וילד בן 6",
-      "importance": 7,
-      "topics": [
-        "עזה",
-        "חמאס",
-        "ישראל"
-      ],
-      "published": "Sun, 06 Dec 2026 07:59:37 +0200"
-    },
-    {
-      "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
-      "summary": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-      "importance": 6,
       "topics": [
         "פקיסטן",
-        "ביטחון",
-        "כלכלה"
+        "הודו",
+        "ביטחון"
       ],
-      "published": "Sun, 06 Dec 2026 03:53:14 -0500"
-    },
-    {
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "importance": 6,
-      "topics": [
-        "אוסטרליה",
-        "ביטחון",
-        "יהודים"
-      ],
-      "published": "Sun, 06 Dec 2026 10:51:18 GMT"
+      "published": "Mon, 07 Dec 2026 02:28:46 +0000"
     }
   ],
   "business": [
@@ -160,6 +159,71 @@
       "tag": "גלובלי"
     },
     {
+      "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
+      "summary": "מכפיל הרווח הצפוי של מניות הטק האמריקאיות גבוה היום ממה שהיה ב-99% מהזמן מאז שנת 2000. זה הממצא המרכזי בניתוח של WSJ, שמעלה טענה חריפה: הכלי הסטנדרטי שבו כולם משתמשים כדי לבדוק אם השוק יקר - פשוט לא מתאים לעידן הנוכחי.\n\nהבעיה היא שהרווחים הצפויים לשנה הקרובה כבר לא מה שמניע את המחירים בטק. המשקיעים מתמחרים תרחישים של 5-10 שנים קדימה. זה לא בהכרח שגוי - אבל זה אומר שהמרחק בין המחיר לכל בסיס הערכה מסורתי גדל. ובפעם האחרונה שזה קרה, זה לא נגמר יפה.",
+      "importance": 8,
+      "topics": [
+        "שוק מניות",
+        "tech",
+        "הערכות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Spanish co MatHolding buys Netafim at $1.2b valuation",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "נטפים נמכרת ב-1.2 מיליארד דולר - כ-37% פחות מהשווי שלה ב-2018. חברת MatHolding הספרדית קונה 70% מהחברה, וקיבוץ חצרים מעלה את חלקו ל-30%.\n\nהפער הזה מעניין: נטפים היא חברת השקיה מתקדמת - טכנולוגיה ירוקה, ביקוש גלובלי, שווקים מתפתחים. בדיוק הסוג של עסק שהיה שווה פרמיה לפני כמה שנים. ההנחה משקפת גם את המצב בישראל וגם את הקירור הכללי בהערכות שווי של חברות תשתית.\n\nשווה לשים לב: זה משפיע גם על האופן שבו מסתכלים על חברות ישראליות דומות שמחפשות קונים.",
+      "importance": 8,
+      "topics": [
+        "מ&א",
+        "הון סיכון",
+        "תעשיית המשקה"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Hapoalim CEO: Sanctions on banks will be catastrophe for Israel",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "מנכ\"ל הפועלים אמר בכנס גלובס שסנקציות על הבנקים הישראלים יהיו \"קטסטרופה\" - והוסיף שהממשלה מזלזלת בסכנה הזו.\n\nכדאי להבין למה זה חשוב: הבנקים הישראלים תלויים בגישה לרשת הפיננסית הגלובלית. סנקציות לא אומרות רק קנסות - הן יכולות לנתק חברות ישראליות ממסחר בינלאומי, להקשות על העברות כספים ולהרתיע משקיעים זרים. זה לא תרחיש ספקולטיבי - זה משהו שקרה כבר למדינות אחרות.",
+      "importance": 8,
+      "topics": [
+        "סנקציות",
+        "בנקאות",
+        "סיכון מערכתי"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
+      "source": "גיקטיים",
+      "url": "",
+      "summary": "OpenAI ואנת'רופיק פרסמו הצהרה משותפת נדירה על חולשות קריטיות בהצפנה - והפעם עם פרטים קונקרטיים יותר. לפני כן כבר הצטרפו לאזהרה דומה עם גוגל, אפל, מיקרוסופט, אמזון, Cloudflare ואורקל - כמעט כל השמות הגדולים ביחד. זה לא קורה סתם.\n\nהסיפור האמיתי הוא מה זה אומר לתשתיות פיננסיות, בנקאות, ורגולציה - כי אם ההצפנה שמגנה על עסקאות ונתונים נמצאת בסיכון, זה לא רק בעיה טכנולוגית. בישראל כבר מתחילים להיערך. שווה לשים לב.",
+      "importance": 8,
+      "topics": [
+        "סייבר",
+        "הצפנה",
+        "אבטחה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+      "summary": "המסחר בוול סטריט עובר שינוי מבני: הבורסות האמריקאיות מאריכות את שעות המסחר כדי לתפוס משקיעים מכל רחבי העולם - כולל אסיה ואירופה - בזמן אמת.\n\nזה לא רק שינוי טכני. כשוול סטריט פתוחה 24 שעות, ההון הגלובלי יכול לזרום ישירות לשוק האמריקאי בכל שעה - ופחות ממנו ילך לבורסות מקומיות כמו תל אביב, לונדון או טוקיו. הלחץ על הבורסות האחרות להגיב יהיה אמיתי מאוד.",
+      "importance": 8,
+      "topics": [
+        "בורסות",
+        "שעות מסחר",
+        "שוקים גלובליים"
+      ],
+      "tag": "גלובלי"
+    },
+    {
       "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
       "source": "CNBC Top News",
       "url": "",
@@ -184,35 +248,22 @@
         "שוק עבודה"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "הפרשה האישית של מנכ\"ל NVIDIA הפכה לבעיה חשבונאית. המשקיעים כרגע מחכים לאישור שהמספרים ההיסטוריים של החברה עדיין מהימנים - ושרואי החשבון עומדים מאחוריהם.\n\nזה מרתק כי זו לא שאלה על הביצועים של NVIDIA, אלא על האמון במספרים עצמם. וכשהאמון בדוחות מתערער - גם חברות שבבים אחרות מתחילות לקבל מבטים חשדניים ממשקיעים. מעניין לראות איך זה יתפתח.",
+      "importance": 7,
+      "topics": [
+        "Nvidia",
+        "אימון מוסדי",
+        "ממשל תאגידי"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
-    {
-      "title": "Jensen Huang does not recall",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "importance": 8,
-      "topics": [
-        "NVIDIA",
-        "רגולציה",
-        "אנטי-טראסט"
-      ],
-      "published": "Sat, 05 Dec 2026 16:45:11 +0000"
-    },
-    {
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
-      "importance": 8,
-      "topics": [
-        "אבטחה",
-        "AI",
-        "הצפנה"
-      ],
-      "published": "2026-12-05T14:49:32-05:00"
-    },
     {
       "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
       "source": "גיקטיים",
@@ -221,49 +272,98 @@
       "importance": 8,
       "topics": [
         "אבטחה סייבר",
-        "הצפנה",
-        "OpenAI"
+        "OpenAI",
+        "הצפנה"
       ],
       "published": "Sun, 06 Dec 2026 07:56:35 +0000"
     },
     {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
       "importance": 7,
       "topics": [
-        "אבטחה",
-        "AI",
-        "הצפנה"
+        "NVIDIA",
+        "רגולציה",
+        "אנטי-טראסט"
       ],
-      "published": "Sat, 05 Dec 2026 20:22:40 +0000"
+      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
     },
     {
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+      "title": "Apple could build an App Store for AI agents",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
       "importance": 7,
       "topics": [
-        "אלגוריתמים",
-        "TikTok",
+        "Apple",
+        "AI",
+        "אפליקציות"
+      ],
+      "published": "2026-12-06T14:11:59-05:00"
+    },
+    {
+      "title": "YouTube is demonetizing AI music",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "importance": 7,
+      "topics": [
+        "YouTube",
+        "AI",
+        "מדיניות תוכן"
+      ],
+      "published": "2026-12-06T11:21:15-05:00"
+    },
+    {
+      "title": "138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\"",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/nvidia-jensen-huang-congress-testimony-122-138/",
+      "summary": "אם חשבתם שהשבוע שלכם בעבודה היה קשוח, כנראה שלא ישבתם בחקירה של חברי הקונגרס האמריקאי. במהלך סוף השבוע התפרסם התמליל הרשמי מעדותו של מנכ\"ל אנבידיה, ג'נסן הואנג, שהעיד בדלתיים סגורות בפני ועדת החוץ של בית הנבחרים (להבדיל מעדותו מול ועדת הבנקאות של הסנאט), והמספרים שם… איך נאמר… לא מחמיאים במיוחד. על פי הודעת הוועדה, במהלך […] The post 138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\" appeared first ",
+      "importance": 7,
+      "topics": [
+        "NVIDIA",
         "רגולציה"
       ],
-      "published": "Sat, 05 Dec 2026 12:00:40 +0000"
+      "published": "Sun, 06 Dec 2026 14:52:06 +0000"
     },
     {
-      "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
+      "importance": 6,
+      "topics": [
+        "TikTok",
+        "רגולציה",
+        "מדיניות"
+      ],
+      "published": "2026-12-06T20:05:21-05:00"
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
       "source": "Wired",
-      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-      "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
       "importance": 6,
       "topics": [
         "AI",
-        "הצפנה",
-        "מדיה"
+        "מדיניות פלטפורמות"
       ],
-      "published": "Sat, 05 Dec 2026 13:00:00 +0000"
+      "published": "Sun, 06 Dec 2026 12:00:00 +0000"
+    },
+    {
+      "title": "\"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\"",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/ai-insider-riskified-sprint-app/",
+      "summary": "בואו נודה על האמת, עד שנסיים לכתוב את השורות האלה, בטח כבר נוציא עוד פוש על מודל שטורף מחדש את הקלפים במחלקות ה-R&D,‏ Product,‏ BizTech,‏ DevOps,‏ Data Science ועוד. קצב העדכונים סביבנו רץ על סטרואידים, ומושגים כמו יעילות וזמן עבודה משתנים ב-180 מעלות. אז איך בכלל מפתחים במציאות כזאת, ומה קריטי לעשות כדי להישאר במשחק? […] The post \"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\" appeared fi",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "פרודוקטיביות"
+      ],
+      "published": "Sun, 06 Dec 2026 15:17:07 +0000"
     }
   ]
 }
