@@ -1,163 +1,139 @@
 {
-  "generated_at": "2026-12-07T06:45:06.226100+00:00",
+  "generated_at": "2026-12-07T12:59:44.260061+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Israel's Gadi Eisenkot announces formation of government",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
-      "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
-      "importance": 8,
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "importance": 7,
+      "topics": [
+        "הודו",
+        "פקיסטן",
+        "ביטחון"
+      ],
+      "published": "Mon, 07 Dec 2026 11:11:22 GMT"
+    },
+    {
+      "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
+      "summary": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "אירן",
+        "ביטחון"
+      ],
+      "published": "Mon, 07 Dec 2026 12:15:33 +0000"
+    },
+    {
+      "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
+      "summary": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
+      "importance": 7,
       "topics": [
         "ישראל",
         "פוליטיקה",
         "ממשלה"
       ],
-      "published": "Sun, 06 Dec 2026 17:49:07 -0500"
+      "published": "Mon, 07 Dec 2026 10:19:08 +0000"
     },
     {
-      "title": "Israeli strike kills Hamas military chief in Gaza",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-      "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-      "importance": 8,
+      "title": "ברית הלאומניות: לה פן ומלוני מתקרבות לקראת שנת הבחירות באירופה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sjuadwegqx",
+      "summary": "אחרי שנים שבהן שמרו מרחק זו מזו, הגיעה המועמדת לנשיאות צרפת לרומא ונפגשה עם ראש ממשלת איטליה. לקול תשואות של אלפים בפסטיבל של מפלגת השלטון של מלוני קראה לה פן לכונן ציר פוליטי בין צרפת, איטליה וספרד - שיפעל לשינוי פניו של האיחוד האירופי: \"המשבר באירופה הוא תחילתו של סיפור חדש\"",
+      "importance": 7,
       "topics": [
-        "ישראל",
-        "חמאס",
-        "עזה"
-      ],
-      "published": "Sun, 06 Dec 2026 09:55:35 -0500"
-    },
-    {
-      "title": "Context as Eisenkot says he has formed a new government in Israel",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
-      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
+        "אירופה",
         "פוליטיקה",
-        "ממשלה"
+        "בחירות"
       ],
-      "published": "Mon, 07 Dec 2026 01:22:26 +0000"
+      "published": "Mon, 07 Dec 2026 13:43:19 +0200"
     },
     {
-      "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-      "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-      "importance": 7,
-      "topics": [
-        "סעודיה",
-        "הוותיים",
-        "איראן"
-      ],
-      "published": "Sun, 06 Dec 2026 12:13:38 -0500"
-    },
-    {
-      "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-      "summary": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
-      "importance": 7,
-      "topics": [
-        "סין",
-        "אסון",
-        "תנועה"
-      ],
-      "published": "Sun, 06 Dec 2026 04:20:25 -0500"
-    },
-    {
-      "title": "'They hate you', Zelensky warns UK about Russia",
+      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks, especially on its financial markets.",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
+      "importance": 6,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "בריטניה"
+        "בריאות ציבורית",
+        "אבולה",
+        "אפריקה"
       ],
-      "published": "Mon, 07 Dec 2026 05:49:18 GMT"
+      "published": "Mon, 07 Dec 2026 11:52:50 GMT"
     },
     {
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "title": "New 23-hour-a-day Wall Street trading kicks off",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "importance": 6,
       "topics": [
-        "ארצות הברית",
-        "פוליטיקה"
+        "כלכלה עולמית",
+        "שוקי הון",
+        "אסיה"
       ],
-      "published": "Sun, 06 Dec 2026 18:02:44 GMT"
+      "published": "Mon, 07 Dec 2026 11:56:44 GMT"
     },
     {
-      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Director-General of the World Health Organization has said armed conflict is \"derailing\" the Ebola response in the outbreak's epicentre.",
-      "importance": 7,
-      "topics": [
-        "קונגו",
-        "בריאות",
-        "משבר"
-      ],
-      "published": "Sun, 06 Dec 2026 14:08:35 GMT"
-    },
-    {
-      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-      "summary": "Community leader says more bodies have been discovered in different locations following the attacks.",
-      "importance": 7,
-      "topics": [
-        "ניגריה",
-        "אסון"
-      ],
-      "published": "Mon, 07 Dec 2026 03:04:49 +0000"
-    },
-    {
-      "title": "Pakistan says huge car bomb used in mine attack, blames India",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss",
-      "summary": "Pakistani interior minister accuses India's intelligence agency of orchestrating the deadly assault.",
-      "importance": 7,
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
+      "summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
+      "importance": 6,
       "topics": [
         "פקיסטן",
         "הודו",
         "ביטחון"
       ],
-      "published": "Mon, 07 Dec 2026 02:28:46 +0000"
+      "published": "Mon, 07 Dec 2026 12:33:25 +0000"
+    },
+    {
+      "title": "North Korea turns to crowdfunding to finance warship construction",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
+      "summary": "State TV shows citizens donating electronically to build warships as Pyongyang accelerates naval expansion.",
+      "importance": 6,
+      "topics": [
+        "צפון קוריאה",
+        "צבא",
+        "אסיה"
+      ],
+      "published": "Mon, 07 Dec 2026 11:53:24 +0000"
+    },
+    {
+      "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
+      "summary": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily.",
+      "importance": 6,
+      "topics": [
+        "אירופה",
+        "אוקראינה",
+        "אמריקה"
+      ],
+      "published": "Mon, 07 Dec 2026 11:02:46 +0000"
+    },
+    {
+      "title": "Israeli air strike in Gaza kills at least two Palestinians",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
+      "summary": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
+      "importance": 6,
+      "topics": [
+        "ישראל",
+        "גזה",
+        "קונפליקט"
+      ],
+      "published": "Mon, 07 Dec 2026 10:02:39 +0000"
     }
   ],
   "business": [
-    {
-      "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-      "summary": "הבורסות האמריקאיות עוברות לפעול כמעט 24 שעות ביממה - ושינוי הזה הוא הרבה יותר גדול ממה שנשמע במבט ראשון.\n\nעשרות שנים שמשקיעים אסיאתיים רצו להיחשף למניות אמריקאיות אבל נאלצו לעבוד סביב שעות וול סטריט, למצוא עקיפות, או לקנות מניות אסיאתיות שמתנהגות כמו האמריקאיות. עכשיו הקיר הזה נופל.\n\nההשפעה העקיפה: כסף שהיה כלוא בתחליפים - מניות יפניות, קוריאניות, הונג קונגיות שמשמשות כ\"פרוקסי\" למניות אמריקאיות - עשוי לנוע ישירות לבורסות האמריקאיות. וזו שאלה מעניינת לגבי נזילות שוקי ה-pre-market שאנחנו כבר מכירים.",
-      "importance": 8,
-      "topics": [
-        "בורסה",
-        "תשתיות",
-        "סחירות"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "הכנסות הנפט של איראן עשויות להגיע לאפס עד סוף השנה - לראשונה מאז 1978. זה מה שאמר מנהל ה-CIA ג'ון ראטקליף בסוף השבוע.\n\nכשמדינה מאבדת את מקור ההכנסה העיקרי שלה, הלחץ על ההנהגה גדל בצורה דרמטית. זה בדיוק מה שוושינגטון מנסה לייצר - להביא את טהראן לשולחן המשא ומתן.\n\nההשפעות העקיפות שפחות מדברים עליהן: מחירי נפט גלובליים שיכולים לרדת אם ההסכמה תחזיר את האיראנים לשוק, ומדינות כמו סין שהיו הקונות העיקריות של הנפט האיראני - יצטרכו למצוא אלטרנטיבות.",
-      "importance": 8,
-      "topics": [
-        "סנקציות",
-        "אנרגיה",
-        "ג'אופוליטיקה"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
       "source": "WSJ Markets",
@@ -224,30 +200,43 @@
       "tag": "גלובלי"
     },
     {
-      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
       "source": "CNBC Top News",
-      "url": "",
-      "summary": "מתקפות סייבר על מערכות בריאות בארה\"ב הפכו לדפוס מדאיג - מיצרני תרופות ועד קליניקות פוריות, נתוני מטופלים רגישים דולפים גם כשהמערכות ממשיכות לפעול. הנקודה המעניינת היא שהנזק כאן לא רק טכני - רשומות רפואיות שוות יותר בשוק השחור מפרטי כרטיסי אשראי. ההשפעה העקיפה כפולה: חברות ביטוח בריאות צפויות ללחץ רגולטורי גובר, וחברות אבטחת סייבר רפואית (סקטור נישתי שצומח בשקט) יכולות להפוך לנהנות הגדולות מהגל הזה.",
-      "importance": 7,
+      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+      "summary": "סין מייצרת יותר פחמן מכל מדינה אחרת בעולם - ובמקביל היא המייצאת הגדולה בעולם של טכנולוגיה ירוקה, ובפער עצום מהמקום השני.\n\nזה לא סתירה - זו אסטרטגיה. סין הבינה שמי ששולט בייצור של פאנלים סולאריים, סוללות ורכבים חשמליים שולט בתשתית האנרגטית של העולם הבא. היא משחקת את שני הצדדים בו זמנית.\n\nההשפעה העקיפה: חברות אנרגיה מתחדשת אירופאיות ואמריקאיות שמייצרות ציוד דומה מרגישות את הלחץ. לא בגלל הטכנולוגיה - בגלל המחיר.",
+      "importance": 8,
       "topics": [
-        "סייבר",
-        "בריאות",
-        "רגולציה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "AI משנה את עבודת ההנדסה מהיסוד - ולא רק את החלקים המגניבים. משימות שגרתיות שהיו לוקחות שעות של מהנדס מנוסה - סריקת תשתיות, בדיקות שגרתיות, ניתוח כשלים - עוברות לכלים כמו AI, רחפנים ומודלים דיגיטליים. התוצאה המעניינת: לא פחות מהנדסים, אלא מהנדסים שמסוגלים לעשות יותר עם פחות ניסיון. זה יכול להיות פתרון חלקי למחסור בכוח אדם שמכביד על תשתיות ברחבי העולם - כולל בישראל.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "הנדסה",
-        "שוק עבודה"
+        "סין",
+        "אנרגיה ירוקה",
+        "מקרו"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "הרגולטור של שוק ההון ההודי מצלצל בפעמון אזעקה: הסיכונים של AI לשווקים הפיננסיים כבר לא תיאורטיים - הם קורים עכשיו.\n\nמה שמעניין פה הוא לא ההודעה עצמה אלא מי שאומר אותה. הודו היא אחד השווקים הצומחים הגדולים בעולם, עם מיליוני משקיעים קמעונאיים חדשים. כשהרגולטור שלה קורא לשיתוף פעולה גלובלי, זה סימן שהבעיה כבר חוצה גבולות.\n\nההשפעה העקיפה: חברות שמוכרות כלי ניטור ואבטחה לשווקים פיננסיים עשויות למצוא עצמן בביקוש גדל.",
+      "importance": 8,
+      "topics": [
+        "בינה מלאכותית",
+        "רגולציה פיננסית",
+        "סיכוני שוק"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
+      "summary": "חוזים על הנאסד\"ק יורדים לפני פתיחת המסחר, כשהשוק ממתין להחלטת הריבית של הפד היום. הפד צפוי להשאיר את הריבית על כנה, אבל מה שהשוק באמת מחפש זה רמזים על מה יקרה ב-2027 - כמה הורדות ריבית, ובאיזה קצב.\n\nזה משפיע על הרבה מעבר למניות טכנולוגיה: שוק האג\"ח, הדולר, ומניות כמו נדל\"ן ותשתיות שרגישות מאוד לריבית - כולן עוקבות אחרי כל מילה שתצא מהפד הערב.",
+      "importance": 8,
+      "topics": [
+        "פד",
+        "ריבית",
+        "אינדקסים"
+      ],
+      "tag": "ארה\"ב"
     },
     {
       "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
@@ -261,21 +250,34 @@
         "ממשל תאגידי"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "פחות מדברים על זה, אבל בעולם הקריפטו יש כרגע מאמץ רציני ושקט: מפתחים של Bitcoin ומטבעות דיגיטליים נוספים עובדים על חיזוק ההצפנה שלהם - כי הפריצות האחרונות בתחום ה-AI מאיימות לשבור את הקוד שעליו הרשתות האלה בנויות. לא מדובר בפרצה שמנצלים היום, אלא בהכנה למלחמה שעלולה להגיע. מעניין שהחשיפה הגדולה ביותר היא לא בהכרח בביטקוין, אלא בפרוטוקולים קטנים יותר שהפחות מוגנים.",
+      "importance": 7,
+      "topics": [
+        "קריפטו",
+        "בטיחות",
+        "AI"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/anthropic-openai-joined-statement/",
-      "summary": "בשבוע שעבר התפרסמה הודעה משותפת חריגה מאוד, כאשר אנת'רופיק חברה לגוגל, OpenAI, אפל, Cloudflare, אמזון, מיקרוסופט ואורקל, כדי להזהיר את העולם כולו מפני סכנה הנמצאת בדרכה אלינו. עם זאת, ההצהרה הזאת הייתה מאוד מעורפלת. כעת, OpenAI ואנת'רופיק יוצאות בהצהרה משותפת נוספת – חריגה שוב – עם קצת יותר מידע, ובישראל כבר מתחילים להיערך למשבר שעומד […] The post יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-O",
+      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+      "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
       "importance": 8,
       "topics": [
-        "אבטחה סייבר",
-        "OpenAI",
-        "הצפנה"
+        "NVIDIA",
+        "אנטי-טראסט",
+        "שבבים"
       ],
-      "published": "Sun, 06 Dec 2026 07:56:35 +0000"
+      "published": "Mon, 07 Dec 2026 11:00:00 +0000"
     },
     {
       "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
@@ -285,36 +287,9 @@
       "importance": 7,
       "topics": [
         "NVIDIA",
-        "רגולציה",
-        "אנטי-טראסט"
+        "רגולציה"
       ],
       "published": "Sun, 06 Dec 2026 20:29:22 +0000"
-    },
-    {
-      "title": "Apple could build an App Store for AI agents",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
-      "importance": 7,
-      "topics": [
-        "Apple",
-        "AI",
-        "אפליקציות"
-      ],
-      "published": "2026-12-06T14:11:59-05:00"
-    },
-    {
-      "title": "YouTube is demonetizing AI music",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-      "importance": 7,
-      "topics": [
-        "YouTube",
-        "AI",
-        "מדיניות תוכן"
-      ],
-      "published": "2026-12-06T11:21:15-05:00"
     },
     {
       "title": "138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\"",
@@ -324,46 +299,36 @@
       "importance": 7,
       "topics": [
         "NVIDIA",
+        "אנטי-טראסט",
         "רגולציה"
       ],
       "published": "Sun, 06 Dec 2026 14:52:06 +0000"
     },
     {
-      "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+      "title": "Apple could build an App Store for AI agents",
       "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
-      "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
-      "importance": 6,
-      "topics": [
-        "TikTok",
-        "רגולציה",
-        "מדיניות"
-      ],
-      "published": "2026-12-06T20:05:21-05:00"
-    },
-    {
-      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
       "importance": 6,
       "topics": [
         "AI",
-        "מדיניות פלטפורמות"
+        "Apple",
+        "סוכנים"
       ],
-      "published": "Sun, 06 Dec 2026 12:00:00 +0000"
+      "published": "2026-12-06T14:11:59-05:00"
     },
     {
-      "title": "\"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\"",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/ai-insider-riskified-sprint-app/",
-      "summary": "בואו נודה על האמת, עד שנסיים לכתוב את השורות האלה, בטח כבר נוציא עוד פוש על מודל שטורף מחדש את הקלפים במחלקות ה-R&D,‏ Product,‏ BizTech,‏ DevOps,‏ Data Science ועוד. קצב העדכונים סביבנו רץ על סטרואידים, ומושגים כמו יעילות וזמן עבודה משתנים ב-180 מעלות. אז איך בכלל מפתחים במציאות כזאת, ומה קריטי לעשות כדי להישאר במשחק? […] The post \"ב-3 ימים בניתי עם קלוד אפליקציית ספרינטים ל-28 צוותים\" appeared fi",
+      "title": "YouTube is demonetizing AI music",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
       "importance": 6,
       "topics": [
         "AI",
-        "פרודוקטיביות"
+        "מדיניות",
+        "פלטפורמות סטרימינג"
       ],
-      "published": "Sun, 06 Dec 2026 15:17:07 +0000"
+      "published": "2026-12-06T11:21:15-05:00"
     }
   ]
 }
