@@ -1,204 +1,139 @@
 {
-  "generated_at": "2026-12-07T12:59:44.260061+00:00",
+  "generated_at": "2026-12-08T06:45:13.063721+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
-      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
-      "importance": 7,
-      "topics": [
-        "הודו",
-        "פקיסטן",
-        "ביטחון"
-      ],
-      "published": "Mon, 07 Dec 2026 11:11:22 GMT"
-    },
-    {
-      "title": "Eisenkot’s party says he is open to new Israeli-US attack on Iran",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/eisenkots-party-says-he-is-open-to-new-israeli-us-attack-on-iran?traffic_source=rss",
-      "summary": "The Yashar party has denied accusations that its leader would oppose a continuation of the war against Iran.",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "אירן",
-        "ביטחון"
-      ],
-      "published": "Mon, 07 Dec 2026 12:15:33 +0000"
-    },
-    {
-      "title": "Behind Eisenkot: The men on whom Israel’s next government depends",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
-      "summary": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
-      "importance": 7,
+      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+      "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+      "importance": 8,
       "topics": [
         "ישראל",
         "פוליטיקה",
         "ממשלה"
       ],
-      "published": "Mon, 07 Dec 2026 10:19:08 +0000"
+      "published": "Mon, 07 Dec 2026 07:09:08 -0500"
     },
     {
-      "title": "ברית הלאומניות: לה פן ומלוני מתקרבות לקראת שנת הבחירות באירופה",
+      "title": "NASA reveals breathtaking first images from Roman Space Telescope",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+      "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
+      "importance": 8,
+      "topics": [
+        "מדע",
+        "חלל",
+        "NASA"
+      ],
+      "published": "Tue, 08 Dec 2026 00:26:24 +0000"
+    },
+    {
+      "title": "מהפכה עם כוכבית: שנתיים לנפילת אסד, מה השתנה בסוריה? | תמונת מצב",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sjuadwegqx",
-      "summary": "אחרי שנים שבהן שמרו מרחק זו מזו, הגיעה המועמדת לנשיאות צרפת לרומא ונפגשה עם ראש ממשלת איטליה. לקול תשואות של אלפים בפסטיבל של מפלגת השלטון של מלוני קראה לה פן לכונן ציר פוליטי בין צרפת, איטליה וספרד - שיפעל לשינוי פניו של האיחוד האירופי: \"המשבר באירופה הוא תחילתו של סיפור חדש\"",
+      "url": "https://www.ynet.co.il/news/article/yokra14981296",
+      "summary": "הרודן נפל, השלטון התחלף - אך רוב הבעיות נשארו. לצד הצלחות המשטר החדש בזירה הבינלאומית, סוריה מבעבעת מבפנים ומוצפת בסכסוכים עדתיים. עדויות הכורדים והדרוזים חושפות את המתיחות - וגם תסכול מישראל: \"הבטחתם לעזור\". תושב סוריה ל-ynet ו\"ידיעות אחרונות\": \"לא נכנסנו בהכרח לעידן של חירות\"",
+      "importance": 8,
+      "topics": [
+        "סוריה",
+        "ישראל",
+        "גיאופוליטיקה"
+      ],
+      "published": "Tue, 08 Dec 2026 08:29:32 +0200"
+    },
+    {
+      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+      "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
       "importance": 7,
       "topics": [
-        "אירופה",
+        "גרמניה",
         "פוליטיקה",
-        "בחירות"
+        "קיצוניות"
       ],
-      "published": "Mon, 07 Dec 2026 13:43:19 +0200"
+      "published": "Mon, 07 Dec 2026 10:38:13 -0500"
     },
     {
-      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-      "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-      "importance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "importance": 7,
       "topics": [
-        "בריאות ציבורית",
-        "אבולה",
-        "אפריקה"
-      ],
-      "published": "Mon, 07 Dec 2026 11:52:50 GMT"
-    },
-    {
-      "title": "New 23-hour-a-day Wall Street trading kicks off",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "importance": 6,
-      "topics": [
-        "כלכלה עולמית",
-        "שוקי הון",
-        "אסיה"
-      ],
-      "published": "Mon, 07 Dec 2026 11:56:44 GMT"
-    },
-    {
-      "title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
-      "summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
-      "importance": 6,
-      "topics": [
-        "פקיסטן",
-        "הודו",
+        "ארה״ב",
+        "אוקראינה",
         "ביטחון"
       ],
-      "published": "Mon, 07 Dec 2026 12:33:25 +0000"
+      "published": "Tue, 08 Dec 2026 03:23:34 GMT"
     },
     {
-      "title": "North Korea turns to crowdfunding to finance warship construction",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/north-korea-turns-to-crowdfunding-to-finance-warship-construction?traffic_source=rss",
-      "summary": "State TV shows citizens donating electronically to build warships as Pyongyang accelerates naval expansion.",
-      "importance": 6,
+      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+      "importance": 7,
       "topics": [
-        "צפון קוריאה",
-        "צבא",
-        "אסיה"
+        "בינה מלאכותית",
+        "ביטחון",
+        "ארצות הברית"
       ],
-      "published": "Mon, 07 Dec 2026 11:53:24 +0000"
+      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
     },
     {
-      "title": "European arms firms grow faster than US peers after Trump’s Ukraine shift",
+      "title": "UK to enforce under-16 social media ban from May 2027",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/european-arms-firms-grow-faster-than-us-peers-amid-trumps-ukraine-shift?traffic_source=rss",
-      "summary": "A report from SIPRI suggests Europe is becoming more weapons-autonomous, but not necessarily more capable militarily.",
-      "importance": 6,
+      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
+      "importance": 7,
       "topics": [
-        "אירופה",
-        "אוקראינה",
-        "אמריקה"
+        "דיגיטל וטכנולוגיה",
+        "רגולציה",
+        "בריטניה"
       ],
-      "published": "Mon, 07 Dec 2026 11:02:46 +0000"
+      "published": "Tue, 08 Dec 2026 03:26:32 +0000"
     },
     {
-      "title": "Israeli air strike in Gaza kills at least two Palestinians",
+      "title": "Australian police arrest citizen accused of spying for China",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians?traffic_source=rss",
-      "summary": "Gaza Civil Defence recovers two bodies after latest Israeli air strike, despite an ongoing 'ceasefire' agreement.",
-      "importance": 6,
+      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+      "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
+      "importance": 7,
       "topics": [
-        "ישראל",
-        "גזה",
+        "ביטחון",
+        "ריגול",
+        "סין"
+      ],
+      "published": "Tue, 08 Dec 2026 02:29:42 +0000"
+    },
+    {
+      "title": "Reports of up to 100 killed in southern Somalia",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
+      "importance": 7,
+      "topics": [
+        "סומליה",
+        "ביטחון",
         "קונפליקט"
       ],
-      "published": "Mon, 07 Dec 2026 10:02:39 +0000"
+      "published": "Tue, 08 Dec 2026 02:14:29 +0000"
+    },
+    {
+      "title": "German parties back unified candidate in state vote to block far-right AfD",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
+      "summary": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power.",
+      "importance": 7,
+      "topics": [
+        "פוליטיקה אירופאית",
+        "גרמניה",
+        "בחירות"
+      ],
+      "published": "Tue, 08 Dec 2026 01:27:35 +0000"
     }
   ],
   "business": [
-    {
-      "title": "The Market’s Favorite Barometer Is Wrong—and Stocks Are Still Too Expensive",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/the-markets-favorite-barometer-is-wrongand-stocks-are-still-too-expensive-5937e9c4?mod=rss_markets_main",
-      "summary": "מכפיל הרווח הצפוי של מניות הטק האמריקאיות גבוה היום ממה שהיה ב-99% מהזמן מאז שנת 2000. זה הממצא המרכזי בניתוח של WSJ, שמעלה טענה חריפה: הכלי הסטנדרטי שבו כולם משתמשים כדי לבדוק אם השוק יקר - פשוט לא מתאים לעידן הנוכחי.\n\nהבעיה היא שהרווחים הצפויים לשנה הקרובה כבר לא מה שמניע את המחירים בטק. המשקיעים מתמחרים תרחישים של 5-10 שנים קדימה. זה לא בהכרח שגוי - אבל זה אומר שהמרחק בין המחיר לכל בסיס הערכה מסורתי גדל. ובפעם האחרונה שזה קרה, זה לא נגמר יפה.",
-      "importance": 8,
-      "topics": [
-        "שוק מניות",
-        "tech",
-        "הערכות"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Spanish co MatHolding buys Netafim at $1.2b valuation",
-      "source": "גלובס כללי",
-      "url": "",
-      "summary": "נטפים נמכרת ב-1.2 מיליארד דולר - כ-37% פחות מהשווי שלה ב-2018. חברת MatHolding הספרדית קונה 70% מהחברה, וקיבוץ חצרים מעלה את חלקו ל-30%.\n\nהפער הזה מעניין: נטפים היא חברת השקיה מתקדמת - טכנולוגיה ירוקה, ביקוש גלובלי, שווקים מתפתחים. בדיוק הסוג של עסק שהיה שווה פרמיה לפני כמה שנים. ההנחה משקפת גם את המצב בישראל וגם את הקירור הכללי בהערכות שווי של חברות תשתית.\n\nשווה לשים לב: זה משפיע גם על האופן שבו מסתכלים על חברות ישראליות דומות שמחפשות קונים.",
-      "importance": 8,
-      "topics": [
-        "מ&א",
-        "הון סיכון",
-        "תעשיית המשקה"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Hapoalim CEO: Sanctions on banks will be catastrophe for Israel",
-      "source": "גלובס שוק ההון",
-      "url": "",
-      "summary": "מנכ\"ל הפועלים אמר בכנס גלובס שסנקציות על הבנקים הישראלים יהיו \"קטסטרופה\" - והוסיף שהממשלה מזלזלת בסכנה הזו.\n\nכדאי להבין למה זה חשוב: הבנקים הישראלים תלויים בגישה לרשת הפיננסית הגלובלית. סנקציות לא אומרות רק קנסות - הן יכולות לנתק חברות ישראליות ממסחר בינלאומי, להקשות על העברות כספים ולהרתיע משקיעים זרים. זה לא תרחיש ספקולטיבי - זה משהו שקרה כבר למדינות אחרות.",
-      "importance": 8,
-      "topics": [
-        "סנקציות",
-        "בנקאות",
-        "סיכון מערכתי"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "יום הדין של ההצפנה: המצב כל-כך חמור שאנת'רופיק ו-OpenAI מתריעות ביחד שגילו חולשות קריטיות",
-      "source": "גיקטיים",
-      "url": "",
-      "summary": "OpenAI ואנת'רופיק פרסמו הצהרה משותפת נדירה על חולשות קריטיות בהצפנה - והפעם עם פרטים קונקרטיים יותר. לפני כן כבר הצטרפו לאזהרה דומה עם גוגל, אפל, מיקרוסופט, אמזון, Cloudflare ואורקל - כמעט כל השמות הגדולים ביחד. זה לא קורה סתם.\n\nהסיפור האמיתי הוא מה זה אומר לתשתיות פיננסיות, בנקאות, ורגולציה - כי אם ההצפנה שמגנה על עסקאות ונתונים נמצאת בסיכון, זה לא רק בעיה טכנולוגית. בישראל כבר מתחילים להיערך. שווה לשים לב.",
-      "importance": 8,
-      "topics": [
-        "סייבר",
-        "הצפנה",
-        "אבטחה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-      "summary": "המסחר בוול סטריט עובר שינוי מבני: הבורסות האמריקאיות מאריכות את שעות המסחר כדי לתפוס משקיעים מכל רחבי העולם - כולל אסיה ואירופה - בזמן אמת.\n\nזה לא רק שינוי טכני. כשוול סטריט פתוחה 24 שעות, ההון הגלובלי יכול לזרום ישירות לשוק האמריקאי בכל שעה - ופחות ממנו ילך לבורסות מקומיות כמו תל אביב, לונדון או טוקיו. הלחץ על הבורסות האחרות להגיב יהיה אמיתי מאוד.",
-      "importance": 8,
-      "topics": [
-        "בורסות",
-        "שעות מסחר",
-        "שוקים גלובליים"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
       "source": "CNBC Top News",
@@ -239,15 +174,54 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "Why Jensen Huang’s Affair Is Now an Accounting Nightmare for Nvidia",
-      "source": "WSJ Markets",
+      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "source": "CNBC World",
       "url": "",
-      "summary": "הפרשה האישית של מנכ\"ל NVIDIA הפכה לבעיה חשבונאית. המשקיעים כרגע מחכים לאישור שהמספרים ההיסטוריים של החברה עדיין מהימנים - ושרואי החשבון עומדים מאחוריהם.\n\nזה מרתק כי זו לא שאלה על הביצועים של NVIDIA, אלא על האמון במספרים עצמם. וכשהאמון בדוחות מתערער - גם חברות שבבים אחרות מתחילות לקבל מבטים חשדניים ממשקיעים. מעניין לראות איך זה יתפתח.",
-      "importance": 7,
+      "summary": "מיליארדים על מיליארדים - כך שר האנרגיה של קטאר מתאר את הנזק ממה שקורה במיצר הורמוז. הציוד לא מגיע, הרחבות של תשתיות הגז נדחות, וקטאר - שהיא אחת מיצואניות הגז הטבעי המנוזל הגדולות בעולם - פשוט לא יכולה לספק כמו שהיא רוצה. זה לא רק כאב ראש קטארי. אירופה שמסתמכת על הגז הזה, חברות הספנות שמעבירות אותו, ומדינות שמתחרות על קיבולת - כולן מרגישות את זה. מיצרי ים הם לעתים נדירות בחדשות, אבל הם ה-chokepoints האמיתיים של הכלכלה הגלובלית.",
+      "importance": 8,
       "topics": [
-        "Nvidia",
-        "אימון מוסדי",
-        "ממשל תאגידי"
+        "אנרגיה",
+        "שרשרת אספקה",
+        "ג׳יאופוליטיקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "הנפקת Tata Sons בבורסה ההודית עשויה להיות אחת הגדולות בהיסטוריה של המדינה. הקונצרן מתכנן שילוב של מניות חדשות ומכירת חלק מהאחזקות של חברות הקבוצה - כלומר כסף שייכנס ישירות לכיס בעלי המניות הקיימים.\n\nTata היא לא עוד חברה - היא מחזיקה בכל דבר: רכבים, תוכנה, פלדה, מלונות. ההנפקה תאלץ את כל הקונצרן להיפתח לשקיפות ציבורית, וזה ישפיע על האופן שבו משקיעים גלובליים מסתכלים על הודו כיעד השקעה.",
+      "importance": 8,
+      "topics": [
+        "הנפקות",
+        "הודו",
+        "הון קונצרני"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Glencore Raises Marketing Profit Goal as Traders Cash In",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "Glencore מעדכנת כלפי מעלה את תחזית הרווח שלה מסחר בחומרי גלם - מעל 5.5 מיליארד דולר השנה, אחד מהתוצאות הטובות בתולדות החברה.\n\nמה שמעניין פה: זה לא רווח מכרייה או ייצור - זה רווח מהמסחר עצמו. Glencore היא אחת מחמש חברות ששולטות על תנועת חומרי גלם בעולם, ומה שהן מרוויחות כל כך טוב מרמז על תנודתיות גבוהה בשוק - שהיא הסביבה שבה סוחרים גדולים מכסים כסף. כשהמסחר רווחי כל כך, זה בדרך כלל אומר שיש הרבה אי-ודאות בצד של ההיצע או הביקוש לאנרגיה ומתכות.",
+      "importance": 8,
+      "topics": [
+        "סחורות",
+        "סחר",
+        "משקיעים מוסדיים"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
+      "summary": "התנודתיות הקיצונית בשוק האמריקאי בשבועות האחרונים לא רק תוצאה של חדשות כלכליות - יש לה מנגנון.\n\nשלושה דברים פועלים ביחד ומגבירים כל מהלך: אסטרטגיות מסחר אוטומטיות שמוכרות כשהשוק יורד ומזינות את הירידה, מינוף גבוה במיוחד שמכריח משקיעים לצאת מפוזיציות מהר, ושוק אופציות ענק שיוצר לחץ על עושי שוק לגדר את עצמם - וגם זה מזיז מחירים.\n\nהתוצאה: תנועות שנראות גדולות מהסיבה שהובילה אליהן.",
+      "importance": 8,
+      "topics": [
+        "שוקי מניות",
+        "אפקט מעגלי",
+        "סכנות מערכתיות"
       ],
       "tag": "ארה\"ב"
     },
@@ -267,68 +241,106 @@
   ],
   "tech": [
     {
-      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
-      "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
       "importance": 8,
       "topics": [
-        "NVIDIA",
-        "אנטי-טראסט",
-        "שבבים"
+        "Nvidia",
+        "AI",
+        "Chip"
       ],
-      "published": "Mon, 07 Dec 2026 11:00:00 +0000"
+      "published": "Mon, 07 Dec 2026 21:23:35 +0000"
     },
     {
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "importance": 7,
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "importance": 8,
       "topics": [
-        "NVIDIA",
-        "רגולציה"
+        "Blue Origin",
+        "גיוס הון",
+        "שחקנים גדולים"
       ],
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000"
+      "published": "Mon, 07 Dec 2026 18:37:57 +0000"
     },
     {
-      "title": "138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\"",
+      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
+      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "importance": 7,
+      "topics": [
+        "טכנולוגיה קוונטית",
+        "חדשנות"
+      ],
+      "published": "Mon, 07 Dec 2026 19:56:22 +0000"
+    },
+    {
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+      "importance": 7,
+      "topics": [
+        "אבטחה סייבר",
+        "DoorDash",
+        "פרצת נתונים"
+      ],
+      "published": "Mon, 07 Dec 2026 14:33:53 +0000"
+    },
+    {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "ערכאות",
+        "משחקים"
+      ],
+      "published": "Mon, 07 Dec 2026 17:52:54 +0000"
+    },
+    {
+      "title": "האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?",
       "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/nvidia-jensen-huang-congress-testimony-122-138/",
-      "summary": "אם חשבתם שהשבוע שלכם בעבודה היה קשוח, כנראה שלא ישבתם בחקירה של חברי הקונגרס האמריקאי. במהלך סוף השבוע התפרסם התמליל הרשמי מעדותו של מנכ\"ל אנבידיה, ג'נסן הואנג, שהעיד בדלתיים סגורות בפני ועדת החוץ של בית הנבחרים (להבדיל מעדותו מול ועדת הבנקאות של הסנאט), והמספרים שם… איך נאמר… לא מחמיאים במיוחד. על פי הודעת הוועדה, במהלך […] The post 138 פעמים \"אני לא זוכר\", 122 פעמים \"אני לא יודע\" appeared first ",
+      "url": "https://www.geektime.co.il/qiz-security-raises-19m-series-a/",
+      "summary": "האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע הבהירו דבר אחד: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר – ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו. […] The post האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם? ",
       "importance": 7,
       "topics": [
-        "NVIDIA",
-        "אנטי-טראסט",
-        "רגולציה"
+        "סייבר",
+        "הצפנה",
+        "סטארטאפ ישראלי"
       ],
-      "published": "Sun, 06 Dec 2026 14:52:06 +0000"
+      "published": "Mon, 07 Dec 2026 13:05:34 +0000"
     },
     {
-      "title": "Apple could build an App Store for AI agents",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
-      "importance": 6,
+      "title": "גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/",
+      "summary": "להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי Kora Security, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד […] The post גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק app",
+      "importance": 7,
       "topics": [
         "AI",
-        "Apple",
-        "סוכנים"
+        "סייבר",
+        "גיוס הון"
       ],
-      "published": "2026-12-06T14:11:59-05:00"
+      "published": "Mon, 07 Dec 2026 13:00:00 +0000"
     },
     {
-      "title": "YouTube is demonetizing AI music",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
       "importance": 6,
       "topics": [
-        "AI",
-        "מדיניות",
-        "פלטפורמות סטרימינג"
+        "אבטחה סייבר",
+        "Allstate"
       ],
-      "published": "2026-12-06T11:21:15-05:00"
+      "published": "Mon, 07 Dec 2026 21:52:18 +0000"
     }
   ]
 }
