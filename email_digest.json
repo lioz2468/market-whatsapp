@@ -1,188 +1,149 @@
 {
-  "generated_at": "2026-12-08T06:45:13.063721+00:00",
+  "generated_at": "2026-12-08T14:08:57.558127+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "title": "A far-right party will lead a German state for the first time since the Nazi era",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-      "summary": "Gadi Eisenkot says he has secured enough support to form a governing coalition and oust Benjamin Netanyahu. And, after securing the Senate Majority Leader position, Schumer says he'll retire in 2028.",
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
+      "summary": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
       "importance": 8,
-      "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "ממשלה"
-      ],
-      "published": "Mon, 07 Dec 2026 07:09:08 -0500"
-    },
-    {
-      "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
-      "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
-      "importance": 8,
-      "topics": [
-        "מדע",
-        "חלל",
-        "NASA"
-      ],
-      "published": "Tue, 08 Dec 2026 00:26:24 +0000"
-    },
-    {
-      "title": "מהפכה עם כוכבית: שנתיים לנפילת אסד, מה השתנה בסוריה? | תמונת מצב",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14981296",
-      "summary": "הרודן נפל, השלטון התחלף - אך רוב הבעיות נשארו. לצד הצלחות המשטר החדש בזירה הבינלאומית, סוריה מבעבעת מבפנים ומוצפת בסכסוכים עדתיים. עדויות הכורדים והדרוזים חושפות את המתיחות - וגם תסכול מישראל: \"הבטחתם לעזור\". תושב סוריה ל-ynet ו\"ידיעות אחרונות\": \"לא נכנסנו בהכרח לעידן של חירות\"",
-      "importance": 8,
-      "topics": [
-        "סוריה",
-        "ישראל",
-        "גיאופוליטיקה"
-      ],
-      "published": "Tue, 08 Dec 2026 08:29:32 +0200"
-    },
-    {
-      "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-      "summary": "With the far-right Alternative for Germany's Ulrich Siegmund poised to become the first AfD state leader this week, immigrants, churches and others are mobilizing in opposition.",
-      "importance": 7,
       "topics": [
         "גרמניה",
         "פוליטיקה",
-        "קיצוניות"
+        "AfD"
       ],
-      "published": "Mon, 07 Dec 2026 10:38:13 -0500"
+      "published": "Tue, 08 Dec 2026 07:29:28 -0500"
     },
     {
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "importance": 7,
+      "importance": 8,
       "topics": [
         "ארה״ב",
         "אוקראינה",
-        "ביטחון"
+        "תקציב"
       ],
-      "published": "Tue, 08 Dec 2026 03:23:34 GMT"
+      "published": "Tue, 08 Dec 2026 12:18:11 GMT"
     },
     {
-      "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-      "summary": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-      "importance": 7,
+      "title": "היסטוריה בגרמניה: הימין הקיצוני עולה לשלטון במדינת מחוז - לראשונה ממלחמת העולם השנייה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/hkxewrsxxx",
+      "summary": "\"חומת האש\" נפרצה: אולריך זיגמונד (36), שבעבר התפרנס ממכירת מטהרי אוויר, נבחר לראש ממשלת סקסוניה-אנהלט - והפך לנציג הראשון של מפלגת \"אלטרנטיבה לגרמניה\" (AfD) שעומד בראש אחת מ-16 מדינות המחוז. בין הבטחות הבחירות שלו: \"מתקפת גירושים\" של מהגרים ואיסור על הנפת דגלי גאווה בבתי הספר. מכה נוספת לקנצלר מרץ, שכבר נחל שורת הפסדים: \"נקודת מפנה לארצנו\"",
+      "importance": 8,
       "topics": [
-        "בינה מלאכותית",
-        "ביטחון",
-        "ארצות הברית"
-      ],
-      "published": "Mon, 07 Dec 2026 10:47:52 GMT"
-    },
-    {
-      "title": "UK to enforce under-16 social media ban from May 2027",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
-      "importance": 7,
-      "topics": [
-        "דיגיטל וטכנולוגיה",
-        "רגולציה",
-        "בריטניה"
-      ],
-      "published": "Tue, 08 Dec 2026 03:26:32 +0000"
-    },
-    {
-      "title": "Australian police arrest citizen accused of spying for China",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-      "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
-      "importance": 7,
-      "topics": [
-        "ביטחון",
-        "ריגול",
-        "סין"
-      ],
-      "published": "Tue, 08 Dec 2026 02:29:42 +0000"
-    },
-    {
-      "title": "Reports of up to 100 killed in southern Somalia",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
-      "importance": 7,
-      "topics": [
-        "סומליה",
-        "ביטחון",
-        "קונפליקט"
-      ],
-      "published": "Tue, 08 Dec 2026 02:14:29 +0000"
-    },
-    {
-      "title": "German parties back unified candidate in state vote to block far-right AfD",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss",
-      "summary": "Germany's mainstream parties have long maintained a political 'firewall' to keep the far right out of power.",
-      "importance": 7,
-      "topics": [
-        "פוליטיקה אירופאית",
         "גרמניה",
-        "בחירות"
+        "פוליטיקה",
+        "ימין קיצוני"
       ],
-      "published": "Tue, 08 Dec 2026 01:27:35 +0000"
+      "published": "Tue, 08 Dec 2026 14:10:10 +0200"
+    },
+    {
+      "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6068163/uae-trained-colombian-mercenaries-to-fight-sudans-rsf-militia-report-finds",
+      "summary": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
+      "importance": 7,
+      "topics": [
+        "סודאן",
+        "איחוד האמירויות",
+        "דיפלומטיה"
+      ],
+      "published": "Tue, 08 Dec 2026 04:43:55 -0500"
+    },
+    {
+      "title": "12 שנה אחרי שנעלם עם 239 בני אדם: חודשו החיפושים אחר המטוס המלזי",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/skmypurgml",
+      "summary": "ניסיון נוסף לפתור את אחת התעלומות הגדולות בתולדות התעופה: ספינת חיפוש מתקדמת ורובוטים תת-ימיים יסרקו את קרקעית האוקיינוס ההודי במשך 60 ימי פעילות. החברה שתבצע את החיפושים תקבל 70 מיליון דולר - רק אם תמצא את שרידי המטוס. משפחות הנוסעים ואנשי הצוות, שממתינות לתשובות מאז מרץ 2014, שוב תולות תקוות במבצע: \"מקווים שימצאו את התשובות שאנו מחכים להן\"",
+      "importance": 7,
+      "topics": [
+        "מלזיה",
+        "תעופה",
+        "אוקיינוס הודי"
+      ],
+      "published": "Tue, 08 Dec 2026 15:19:51 +0200"
+    },
+    {
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "importance": 6,
+      "topics": [
+        "סוריה",
+        "כלכלה",
+        "חברה"
+      ],
+      "published": "Tue, 08 Dec 2026 05:53:15 GMT"
+    },
+    {
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "importance": 6,
+      "topics": [
+        "Nvidia",
+        "סין",
+        "סחר"
+      ],
+      "published": "Tue, 08 Dec 2026 10:17:17 GMT"
+    },
+    {
+      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+      "importance": 6,
+      "topics": [
+        "NASA",
+        "חלל",
+        "מדע"
+      ],
+      "published": "Mon, 07 Dec 2026 21:42:06 GMT"
+    },
+    {
+      "title": "שגריר ארה\"ב במתקפה חריפה: \"הממשלה החדשה תצטרך לאכוף את החוק ביו\"ש\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/byvkzdrgmg",
+      "summary": "\"ההיגיון אומר שאם ממשלת ישראל טובה כ\"כ בלמצוא מישהו במנהרה בעזה, היא יכולה גם למצוא את מי שמסתתר ביו\"ש\". כך אמר מייק האקבי, שמתח ביקורת על ממשלת נתניהו ורשויות האכיפה. הוא הסביר שהטרור היהודי פוגע במעמד ישראל בארה\"ב אפילו יותר מהמלחמה בעזה, והדגיש: \"אנו עדיין מחכים לראות מי נעצר\"",
+      "importance": 6,
+      "topics": [
+        "ישראל",
+        "ארה\"ב",
+        "דיפלומטיה"
+      ],
+      "published": "Tue, 08 Dec 2026 14:51:57 +0200"
+    },
+    {
+      "title": "North Koreans told to use app to donate for warships",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "importance": 5,
+      "topics": [
+        "קוריאה הצפונית",
+        "כלכלה",
+        "דכתטטורה"
+      ],
+      "published": "Tue, 08 Dec 2026 04:19:33 GMT"
     }
   ],
   "business": [
     {
-      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-      "summary": "סין מייצרת יותר פחמן מכל מדינה אחרת בעולם - ובמקביל היא המייצאת הגדולה בעולם של טכנולוגיה ירוקה, ובפער עצום מהמקום השני.\n\nזה לא סתירה - זו אסטרטגיה. סין הבינה שמי ששולט בייצור של פאנלים סולאריים, סוללות ורכבים חשמליים שולט בתשתית האנרגטית של העולם הבא. היא משחקת את שני הצדדים בו זמנית.\n\nההשפעה העקיפה: חברות אנרגיה מתחדשת אירופאיות ואמריקאיות שמייצרות ציוד דומה מרגישות את הלחץ. לא בגלל הטכנולוגיה - בגלל המחיר.",
-      "importance": 8,
-      "topics": [
-        "סין",
-        "אנרגיה ירוקה",
-        "מקרו"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "AI Threats to Markets Are Becoming Real, Indian Regulator Says",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "הרגולטור של שוק ההון ההודי מצלצל בפעמון אזעקה: הסיכונים של AI לשווקים הפיננסיים כבר לא תיאורטיים - הם קורים עכשיו.\n\nמה שמעניין פה הוא לא ההודעה עצמה אלא מי שאומר אותה. הודו היא אחד השווקים הצומחים הגדולים בעולם, עם מיליוני משקיעים קמעונאיים חדשים. כשהרגולטור שלה קורא לשיתוף פעולה גלובלי, זה סימן שהבעיה כבר חוצה גבולות.\n\nההשפעה העקיפה: חברות שמוכרות כלי ניטור ואבטחה לשווקים פיננסיים עשויות למצוא עצמן בביקוש גדל.",
-      "importance": 8,
-      "topics": [
-        "בינה מלאכותית",
-        "רגולציה פיננסית",
-        "סיכוני שוק"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-      "summary": "חוזים על הנאסד\"ק יורדים לפני פתיחת המסחר, כשהשוק ממתין להחלטת הריבית של הפד היום. הפד צפוי להשאיר את הריבית על כנה, אבל מה שהשוק באמת מחפש זה רמזים על מה יקרה ב-2027 - כמה הורדות ריבית, ובאיזה קצב.\n\nזה משפיע על הרבה מעבר למניות טכנולוגיה: שוק האג\"ח, הדולר, ומניות כמו נדל\"ן ותשתיות שרגישות מאוד לריבית - כולן עוקבות אחרי כל מילה שתצא מהפד הערב.",
-      "importance": 8,
-      "topics": [
-        "פד",
-        "ריבית",
-        "אינדקסים"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+      "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
       "source": "CNBC World",
-      "url": "",
-      "summary": "מיליארדים על מיליארדים - כך שר האנרגיה של קטאר מתאר את הנזק ממה שקורה במיצר הורמוז. הציוד לא מגיע, הרחבות של תשתיות הגז נדחות, וקטאר - שהיא אחת מיצואניות הגז הטבעי המנוזל הגדולות בעולם - פשוט לא יכולה לספק כמו שהיא רוצה. זה לא רק כאב ראש קטארי. אירופה שמסתמכת על הגז הזה, חברות הספנות שמעבירות אותו, ומדינות שמתחרות על קיבולת - כולן מרגישות את זה. מיצרי ים הם לעתים נדירות בחדשות, אבל הם ה-chokepoints האמיתיים של הכלכלה הגלובלית.",
-      "importance": 8,
+      "url": "https://www.cnbc.com/2026/12/08/amazon-microsoft-eu-tech-gatekeeper-rules.html",
+      "summary": "האיחוד האירופי הכריז רשמית על שירותי הענן של Amazon ו-Microsoft כ\"שומרי סף\" - מה שאומר שמעכשיו הם כפופים לכללי הרגולציה הנוקשים של ה-DMA.\n\nבפועל, זה אומר שהם יצטרכו לפתוח את המערכות שלהם למתחרים ולא יוכלו להעדיף את השירותים שלהם על פני אחרים.\n\nמה שפחות ברור: זה עלול להשפיע ישירות על חברות ענן קטנות יותר שרצו להיכנס לאירופה - הכללים החדשים פותחים דלת שהייתה סגורה.",
+      "importance": 9,
       "topics": [
-        "אנרגיה",
-        "שרשרת אספקה",
-        "ג׳יאופוליטיקה"
+        "רגולציה",
+        "ענקי טכנולוגיה",
+        "תחרות"
       ],
       "tag": "גלובלי"
     },
@@ -226,17 +187,57 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "Bitcoin’s Backers Race to Shore Up Defenses Amid Fears of AI-Powered Attack",
-      "source": "WSJ Markets",
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+      "source": "CNBC Top News",
       "url": "",
-      "summary": "פחות מדברים על זה, אבל בעולם הקריפטו יש כרגע מאמץ רציני ושקט: מפתחים של Bitcoin ומטבעות דיגיטליים נוספים עובדים על חיזוק ההצפנה שלהם - כי הפריצות האחרונות בתחום ה-AI מאיימות לשבור את הקוד שעליו הרשתות האלה בנויות. לא מדובר בפרצה שמנצלים היום, אלא בהכנה למלחמה שעלולה להגיע. מעניין שהחשיפה הגדולה ביותר היא לא בהכרח בביטקוין, אלא בפרוטוקולים קטנים יותר שהפחות מוגנים.",
-      "importance": 7,
+      "summary": "הייבוא של סין קפץ בנובמבר בקצב הגבוה ביותר מאז מאי 2021, בזמן שהייצוא האט יותר מהצפוי. זו הפעם השנייה ברציפות שהייבוא עוקף את הייצוא - ומי שמכיר את הנתונים הסיניים יודע שזה לא קורה סתם.\n\nהמשמעות: הביקוש הפנימי בסין מתעורר. זה טוב לחברות שמוכרות לסין - חומרי גלם, מוצרי צריכה, סמיקונדקטורים. אבל גם אות שהתמריצים הממשלתיים שם מתחילים לעבוד, מה שמשנה את התמונה לגבי הכלכלה הגלובלית ב-2025.",
+      "importance": 8,
       "topics": [
-        "קריפטו",
-        "בטיחות",
-        "AI"
+        "סין",
+        "סחר",
+        "מאקרו"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "source": "CNBC World",
+      "url": "",
+      "summary": "ג'יי די ואנס אמר השבוע שהדיון בקונגרס עם ג'נסן הואנג מוכיח שארה\"ב צריכה להחמיר את פיקוח הייצוא על שבבים. זה לא אמירה סתמית - הקונגרס מרחיב את החקירה סביב Nvidia, ורגולציה מחמירה יותר תשפיע על כל הסקטור: AMD, Arm, וחברות ענן שתלויות בשבבים מתקדמים. מה שמעניין פה הוא שההחלטות האלה לא רק מגבילות את Nvidia - הן מעצבות מחדש את שרשרת האספקה הגלובלית של AI.",
+      "importance": 8,
+      "topics": [
+        "רגולציה",
+        "טכנולוגיה",
+        "ניווידיה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "שוק המניות שהיה הכי חם בעולם איבד כמעט מחצית מערכו - וכעת JPMorgan הוריד את יעד המחיר שלו.\n\nמדובר בשוק ההייטק הגלובלי, שסבל הכי קשה מהחששות סביב האטה בהשקעות תשתית של AI. JPMorgan עדיין אופטימיים על המגמה הכללית, אבל מכירים בכך שהסיכונים אמיתיים - וזה משנה את האופן שבו משקיעים מתמחרים הכל.\n\nמה שמעניין: זה לא רק ענייני הטק. כשהשקעות תשתית AI מאטות, זה פוגע גם בחברות אנרגיה, בנייה וסמיקונדקטורים שבנו את תוכניות הצמיחה שלהן על הגל הזה.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "שווקים",
+        "הון כלכלי",
+        "טכנולוגיה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "קווין וורש, שצפוי לרשת את ג'רום פאוול בראשות הפד, רוצה לפתוח את הדיונים הפנימיים - פחות קונצנזוס מאולץ, יותר ויכוח אמיתי על מדיניות הריבית. זה נשמע טכני, אבל זה לא.\n\nכשהפד מחליט אחרת - או מתקשר אחרת - שוקי האג\"ח, הדולר ובעקיפין גם השקל מגיבים. הסגנון של היו\"ר החדש ישפיע לא רק על הריבית, אלא על כל השוק הגלובלי.",
+      "importance": 8,
+      "topics": [
+        "פד",
+        "מדיניות מוניטרית",
+        "שווקים"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
@@ -249,7 +250,7 @@
       "topics": [
         "Nvidia",
         "AI",
-        "Chip"
+        "גיאופוליטיקה"
       ],
       "published": "Mon, 07 Dec 2026 21:23:35 +0000"
     },
@@ -258,89 +259,89 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
       "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-      "importance": 8,
+      "importance": 7,
       "topics": [
+        "SpaceX",
         "Blue Origin",
-        "גיוס הון",
-        "שחקנים גדולים"
+        "גיוס הון"
       ],
       "published": "Mon, 07 Dec 2026 18:37:57 +0000"
     },
     {
-      "title": "Meet the quantum diamond microscope — it could soon peer inside your brain",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/",
-      "summary": "Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed.",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
       "importance": 7,
       "topics": [
-        "טכנולוגיה קוונטית",
-        "חדשנות"
+        "AI",
+        "משפט",
+        "Grok"
       ],
-      "published": "Mon, 07 Dec 2026 19:56:22 +0000"
+      "published": "2026-12-08T06:35:34-05:00"
     },
     {
-      "title": "DoorDash data breach leaks over 273M users’ addresses",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "summary": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
-      "importance": 7,
-      "topics": [
-        "אבטחה סייבר",
-        "DoorDash",
-        "פרצת נתונים"
-      ],
-      "published": "Mon, 07 Dec 2026 14:33:53 +0000"
-    },
-    {
-      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
-      "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
       "importance": 7,
       "topics": [
         "AI",
-        "ערכאות",
-        "משחקים"
+        "מוזיקה"
       ],
-      "published": "Mon, 07 Dec 2026 17:52:54 +0000"
+      "published": "Mon, 07 Dec 2026 14:27:44 +0000"
     },
     {
-      "title": "האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם?",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/qiz-security-raises-19m-series-a/",
-      "summary": "האזהרות של ה-NSA, OpenAI ומערך הסייבר הלאומי השבוע הבהירו דבר אחד: שיטות ההצפנה שמגינות על האינטרנט נמצאות על זמן שאול. אבל בזמן שארגונים נכנסים לפאניקה ומנסים להבין מאיפה בכלל מתחילים לעדכן מערכות, סטארטאפ ישראלי שהוקם על ידי יזמים סדרתיים חושף גיוס של 19 מיליון דולר – ומסביר כיצד ניתן להיערך לתקופה המאתגרת הזו כבר עכשיו. […] The post האם הסטארטאפ הישראלי הזה ירוויח ממשבר ההצפנה שמפחיד את העולם? ",
-      "importance": 7,
-      "topics": [
-        "סייבר",
-        "הצפנה",
-        "סטארטאפ ישראלי"
-      ],
-      "published": "Mon, 07 Dec 2026 13:05:34 +0000"
-    },
-    {
-      "title": "גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/kora-security-raises-20m-seed-ai-cybersecurity-agents/",
-      "summary": "להרים היום דמו לא רע בכלל של אייג'נט AI לסקיוריטי לוקח כמה שעות וקצת קפה. הבעיה מתחילה כשצריך להכניס אותו לפרודקשן בארגון גדול, לחבר אותו למערכות הקיימות ולוודא שהוא לא קורס בעדכון הראשון. על הפער הזה רוצה לענות הסטארטאפ הישראלי Kora Security, שנחשף היום (ב') עם גיוס Seed של 20 מיליון דולר, ארבעה חודשים בלבד […] The post גיוס ענק 4 חודשים מההקמה: Kora גורמת לקרנות ולבכירי הסייבר לפתוח את הארנק app",
+      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
       "importance": 7,
       "topics": [
         "AI",
-        "סייבר",
-        "גיוס הון"
+        "בטיחות"
       ],
-      "published": "Mon, 07 Dec 2026 13:00:00 +0000"
+      "published": "Tue, 08 Dec 2026 08:53:06 +0000"
     },
     {
-      "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
+      "title": "בואו לפגוש את הישראלים שאחראים על הפיתוחים החשובים ביותר של מיקרוסופט",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/after-ignite-il-2026/",
+      "summary": "הנה משהו שלא ידעתם: כמה מההכרזות המרכזיות בכנס Ignite האחרון של מיקרוסופט נבנו בישראל: Microsoft IQ, שמעניקה לסוכני AI את ההקשר הארגוני; Perception, מערכת אבטחת סייבר מבוססת סוכני AI; והיכולות החדשות בענן הריבוני, שמאפשרות להריץ מודלי AI וסוכנים גם בלי חיבור לאינטרנט. כולן פותחו במרכז המחקר והפיתוח של מיקרוסופט בישראל, יחד עם צוותי החברה בעולם. […] The post בואו לפגוש את הישראלים שאחראים על הפיתוח",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Microsoft",
+        "אבטחה"
+      ],
+      "published": "Tue, 08 Dec 2026 12:59:02 +0000"
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-      "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
       "importance": 6,
       "topics": [
-        "אבטחה סייבר",
-        "Allstate"
+        "AI",
+        "Inference",
+        "סטארטאפים"
       ],
-      "published": "Mon, 07 Dec 2026 21:52:18 +0000"
+      "published": "Tue, 08 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "OpenAI",
+        "משפט"
+      ],
+      "published": "Mon, 07 Dec 2026 15:47:33 +0000"
     }
   ]
 }
