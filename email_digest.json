@@ -1,17 +1,30 @@
 {
-  "generated_at": "2026-12-08T14:08:57.558127+00:00",
+  "generated_at": "2026-12-09T06:45:06.810956+00:00",
   "lookback_hours": 24,
   "world": [
+    {
+      "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+      "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
+      "importance": 8,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
+        "מלחמה"
+      ],
+      "published": "Tue, 08 Dec 2026 18:15:44 -0500"
+    },
     {
       "title": "A far-right party will lead a German state for the first time since the Nazi era",
       "source": "NPR World",
       "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-      "summary": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
+      "summary": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
       "importance": 8,
       "topics": [
         "גרמניה",
-        "פוליטיקה",
-        "AfD"
+        "פוליטיקה אירופית",
+        "פשיזם"
       ],
       "published": "Tue, 08 Dec 2026 07:29:28 -0500"
     },
@@ -22,24 +35,37 @@
       "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
       "importance": 8,
       "topics": [
-        "ארה״ב",
         "אוקראינה",
-        "תקציב"
+        "ארה״ב",
+        "גיאופוליטיקה"
       ],
       "published": "Tue, 08 Dec 2026 12:18:11 GMT"
     },
     {
-      "title": "היסטוריה בגרמניה: הימין הקיצוני עולה לשלטון במדינת מחוז - לראשונה ממלחמת העולם השנייה",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hkxewrsxxx",
-      "summary": "\"חומת האש\" נפרצה: אולריך זיגמונד (36), שבעבר התפרנס ממכירת מטהרי אוויר, נבחר לראש ממשלת סקסוניה-אנהלט - והפך לנציג הראשון של מפלגת \"אלטרנטיבה לגרמניה\" (AfD) שעומד בראש אחת מ-16 מדינות המחוז. בין הבטחות הבחירות שלו: \"מתקפת גירושים\" של מהגרים ואיסור על הנפת דגלי גאווה בבתי הספר. מכה נוספת לקנצלר מרץ, שכבר נחל שורת הפסדים: \"נקודת מפנה לארצנו\"",
+      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+      "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
       "importance": 8,
       "topics": [
-        "גרמניה",
-        "פוליטיקה",
-        "ימין קיצוני"
+        "איחוד אירופי",
+        "סין",
+        "מלחמת סחר"
       ],
-      "published": "Tue, 08 Dec 2026 14:10:10 +0200"
+      "published": "Wed, 09 Dec 2026 04:45:03 +0000"
+    },
+    {
+      "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
+      "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "עזה",
+        "זכויות אדם"
+      ],
+      "published": "Tue, 08 Dec 2026 15:34:56 -0500"
     },
     {
       "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
@@ -48,89 +74,63 @@
       "summary": "A new report finds the United Arab Emirates armed and trained Colombian mercenaries to fight with Sudan's RSF militia, putting its bid for the UN's top job back under scrutiny.",
       "importance": 7,
       "topics": [
-        "סודאן",
-        "איחוד האמירויות",
-        "דיפלומטיה"
+        "סודן",
+        "איחוד אמירויות",
+        "גיאופוליטיקה"
       ],
       "published": "Tue, 08 Dec 2026 04:43:55 -0500"
     },
     {
-      "title": "12 שנה אחרי שנעלם עם 239 בני אדם: חודשו החיפושים אחר המטוס המלזי",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/skmypurgml",
-      "summary": "ניסיון נוסף לפתור את אחת התעלומות הגדולות בתולדות התעופה: ספינת חיפוש מתקדמת ורובוטים תת-ימיים יסרקו את קרקעית האוקיינוס ההודי במשך 60 ימי פעילות. החברה שתבצע את החיפושים תקבל 70 מיליון דולר - רק אם תמצא את שרידי המטוס. משפחות הנוסעים ואנשי הצוות, שממתינות לתשובות מאז מרץ 2014, שוב תולות תקוות במבצע: \"מקווים שימצאו את התשובות שאנו מחכים להן\"",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
       "importance": 7,
       "topics": [
-        "מלזיה",
-        "תעופה",
-        "אוקיינוס הודי"
-      ],
-      "published": "Tue, 08 Dec 2026 15:19:51 +0200"
-    },
-    {
-      "title": "Two years after Assad, optimism gives way to realism in Syria",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-      "importance": 6,
-      "topics": [
-        "סוריה",
-        "כלכלה",
-        "חברה"
-      ],
-      "published": "Tue, 08 Dec 2026 05:53:15 GMT"
-    },
-    {
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "importance": 6,
-      "topics": [
-        "Nvidia",
         "סין",
-        "סחר"
+        "טכנולוגיה",
+        "סנקציות"
       ],
-      "published": "Tue, 08 Dec 2026 10:17:17 GMT"
+      "published": "Tue, 08 Dec 2026 18:58:15 GMT"
     },
     {
-      "title": "Nasa publishes first images of the Universe from new space telescope",
+      "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-      "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-      "importance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "importance": 7,
       "topics": [
-        "NASA",
-        "חלל",
-        "מדע"
+        "נאטו",
+        "רוסיה",
+        "אירופה"
       ],
-      "published": "Mon, 07 Dec 2026 21:42:06 GMT"
+      "published": "Tue, 08 Dec 2026 17:18:43 GMT"
     },
     {
-      "title": "שגריר ארה\"ב במתקפה חריפה: \"הממשלה החדשה תצטרך לאכוף את החוק ביו\"ש\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/byvkzdrgmg",
-      "summary": "\"ההיגיון אומר שאם ממשלת ישראל טובה כ\"כ בלמצוא מישהו במנהרה בעזה, היא יכולה גם למצוא את מי שמסתתר ביו\"ש\". כך אמר מייק האקבי, שמתח ביקורת על ממשלת נתניהו ורשויות האכיפה. הוא הסביר שהטרור היהודי פוגע במעמד ישראל בארה\"ב אפילו יותר מהמלחמה בעזה, והדגיש: \"אנו עדיין מחכים לראות מי נעצר\"",
-      "importance": 6,
+      "title": "Lebanon live: Pro-Hezbollah protesters block roads after calls for shutdown",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/lebanon-live-pro-hezbollah-protesters-block-roads-after-calls-for-shutdown?traffic_source=rss",
+      "summary": "Security forces and protesters face off in Beirut after government doubles down on explosives case against Hezbollah.",
+      "importance": 7,
       "topics": [
-        "ישראל",
-        "ארה\"ב",
-        "דיפלומטיה"
+        "לבנון",
+        "חיזבאללה",
+        "ביטחון"
       ],
-      "published": "Tue, 08 Dec 2026 14:51:57 +0200"
+      "published": "Wed, 09 Dec 2026 06:20:25 +0000"
     },
     {
-      "title": "North Koreans told to use app to donate for warships",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-      "importance": 5,
+      "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+      "summary": "Microsoft's second-ranking executive calls for ‘bolder approach’ to AI regulation, ‘comprehensive’ federal legislation.",
+      "importance": 7,
       "topics": [
-        "קוריאה הצפונית",
-        "כלכלה",
-        "דכתטטורה"
+        "בינה מלאכותית",
+        "טכנולוגיה",
+        "רגולציה"
       ],
-      "published": "Tue, 08 Dec 2026 04:19:33 GMT"
+      "published": "Wed, 09 Dec 2026 03:01:04 +0000"
     }
   ],
   "business": [
@@ -148,43 +148,17 @@
       "tag": "גלובלי"
     },
     {
-      "title": "Tata Sons Said to Seek Stake Sale by Group Firms in IPO Plan",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "הנפקת Tata Sons בבורסה ההודית עשויה להיות אחת הגדולות בהיסטוריה של המדינה. הקונצרן מתכנן שילוב של מניות חדשות ומכירת חלק מהאחזקות של חברות הקבוצה - כלומר כסף שייכנס ישירות לכיס בעלי המניות הקיימים.\n\nTata היא לא עוד חברה - היא מחזיקה בכל דבר: רכבים, תוכנה, פלדה, מלונות. ההנפקה תאלץ את כל הקונצרן להיפתח לשקיפות ציבורית, וזה ישפיע על האופן שבו משקיעים גלובליים מסתכלים על הודו כיעד השקעה.",
-      "importance": 8,
+      "title": "Finance Ministry, Tax Authority unveil sweeping tax reform",
+      "source": "גלובס כללי",
+      "url": "https://en.globes.co.il/en/article-1001566753#utm_source=RSS",
+      "summary": "רפורמה המס הגדולה ביותר בישראל מאז 2012 הוצגה אתמול - ביטול פטורים של 30 מיליארד שקל ממס הכנסה ומע\"מ, בתמורה להורדת שיעורי מס הכנסה, בעיקר לבעלי הכנסות גבוהות.\n\nלמה זה משנה: כסף שעד היום לא הגיע לקופת המדינה יתחיל להגיע - וכסף שנשאר בכיס של שכירים בהכנסה גבוהה עשוי ללכת לצריכה. זה משנה את המשוואה לענפים כמו נדל\"ן, קמעונאות ושוק ההון המקומי. שווה לעקוב איך זה מתגלגל לחקיקה.",
+      "importance": 9,
       "topics": [
-        "הנפקות",
-        "הודו",
-        "הון קונצרני"
+        "מס",
+        "פיסקל",
+        "צריכה"
       ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Glencore Raises Marketing Profit Goal as Traders Cash In",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "Glencore מעדכנת כלפי מעלה את תחזית הרווח שלה מסחר בחומרי גלם - מעל 5.5 מיליארד דולר השנה, אחד מהתוצאות הטובות בתולדות החברה.\n\nמה שמעניין פה: זה לא רווח מכרייה או ייצור - זה רווח מהמסחר עצמו. Glencore היא אחת מחמש חברות ששולטות על תנועת חומרי גלם בעולם, ומה שהן מרוויחות כל כך טוב מרמז על תנודתיות גבוהה בשוק - שהיא הסביבה שבה סוחרים גדולים מכסים כסף. כשהמסחר רווחי כל כך, זה בדרך כלל אומר שיש הרבה אי-ודאות בצד של ההיצע או הביקוש לאנרגיה ומתכות.",
-      "importance": 8,
-      "topics": [
-        "סחורות",
-        "סחר",
-        "משקיעים מוסדיים"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "The Feedback Loops and Risky Bets Driving the Stock Market’s Wild Swings",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
-      "summary": "התנודתיות הקיצונית בשוק האמריקאי בשבועות האחרונים לא רק תוצאה של חדשות כלכליות - יש לה מנגנון.\n\nשלושה דברים פועלים ביחד ומגבירים כל מהלך: אסטרטגיות מסחר אוטומטיות שמוכרות כשהשוק יורד ומזינות את הירידה, מינוף גבוה במיוחד שמכריח משקיעים לצאת מפוזיציות מהר, ושוק אופציות ענק שיוצר לחץ על עושי שוק לגדר את עצמם - וגם זה מזיז מחירים.\n\nהתוצאה: תנועות שנראות גדולות מהסיבה שהובילה אליהן.",
-      "importance": 8,
-      "topics": [
-        "שוקי מניות",
-        "אפקט מעגלי",
-        "סכנות מערכתיות"
-      ],
-      "tag": "ארה\"ב"
+      "tag": "ישראל"
     },
     {
       "title": "China’s November import growth hit five-year high, outpacing exports for second month",
@@ -238,110 +212,164 @@
         "שווקים"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "חברת Principal Financial Group - אחד מספקי חסכונות הפנסיה הגדולים בארה\"ב - הורידה מערכות מרכזיות לאחר שזיהתה \"פעילות חשודה\" ברשתותיה. ההשבתה נמשכת מספר ימים ומשפיעה על גישת לקוחות לחסכונות שלהם.\n\nזה לא סתם אירוע טכני. כשתוקפים מכוונים לתשתיות פנסיה, הם יודעים שיש שם כסף אמיתי - ושהחברות יעדיפו לשלם על פני חשיפה ציבורית. ההשפעה העקיפה: חברות ביטוח וניהול פנסיה בכל העולם יקבלו בקרוב דרישות רגולטוריות חדשות, וספקיות אבטחת סייבר פיננסית נמצאות בדיוק בנקודה שבה הביקוש להן עולה.",
+      "importance": 8,
+      "topics": [
+        "סייבר",
+        "פנסיות",
+        "רגולציה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "35% מהגמלאים בארה\"ב מדווחים שחסכו פחות ממה שהיה להם צריך לפנסיה - ועלויות המחיה ממשיכות לכרסם.\n\nזה לא רק מספר - זה סימן לבעיה מבנית. דור שלם של אמריקאים שהניח שהחיסכון שלו יספיק, ומגלה עכשיו שהמחיר של הכל עלה מהר יותר מהחישובים.\n\nההשפעה העקיפה: פחות הוצאות של גמלאים פירושה לחץ על ענפים שלמים - קמעונאות, בריאות, ונדל\"ן לגיל הזהב. וזה טרנד שבועות להאט.",
+      "importance": 8,
+      "topics": [
+        "דמוגרפיה",
+        "חיסכון",
+        "פנסיה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "שר האוצר האמריקאי בסנט אמר שאיראן נמצאת במיתון עמוק - והאיום ברור: אם איראן תתקוף כוחות אמריקאים, התגובה תהיה כבדה.\n\nמה שמעניין פה הוא הלחץ הכפול: צד אחד לחץ כלכלי דרך סנקציות, צד שני לחץ צבאי מילולי. זו אסטרטגיה שמטרתה לשחוק את המשטר מבפנים.\n\nלמשקיעים שווה לעקוב - לחץ כזה על איראן משפיע ישירות על מחירי הנפט, ובעקיפין על מדינות כמו ערב הסעודית ועיראק שמתחרות על אותם שווקים.",
+      "importance": 8,
+      "topics": [
+        "סנקציות",
+        "אנרגיה",
+        "ניירות חוב"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "נשיא מיקרוסופט, בראד סמית', אמר השבוע שה-AI \"מתחיל לחמוק מהשליטה שלנו\" - וקרא לממשלות לחוקק רגולציה. זה לא נשמע כמו מה שחברת טק בדרך כלל אומרת על הטכנולוגיה שלה.\n\nהסיבה שזה מעניין: כשמי שבפנים מבקש פיקוח, זה בדרך כלל אומר שהם רואים משהו שאנחנו עדיין לא רואים. רגולציה שתבוא תשפיע לא רק על חברות ה-AI הגדולות - אלא על כל חברה שבנתה מוצר על גבי המודלים שלהן.",
+      "importance": 8,
+      "topics": [
+        "בינה מלאכותית",
+        "רגולציה",
+        "מיקרוסופט"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "title": "משתמשים ב-TeamViewer? לכו לעדכן את התוכנה ורק אז תקראו את הכתבה הזו",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/update-teamviewer-now/",
+      "summary": "אם אתם משתמשים ב-TeamViewer כדי להתחבר מרחוק למחשבים של לקוחות, הורים או לשרתים בעבודה, קודם כל, לפני שאתם ממשיכים לקרוא – לכו לעדכן את הגרסה שמותקנת אצלכם. החברה שחררה התראת אבטחה דחופה בעקבות גילוי חולשת אבטחה קריטית, שזכתה ל-CVE משלה – CVE-2026-125690 עם ציון חומרה מקסימלי של 10 מתוך 10. החומר שממנו עשויים הסיוטים שלכם […] The post משתמשים ב-TeamViewer? לכו לעדכן את התוכנה ורק אז תקראו את הכתבה",
+      "importance": 9,
+      "topics": [
+        "אבטחת סייבר",
+        "TeamViewer",
+        "פריצה"
+      ],
+      "published": "Tue, 08 Dec 2026 15:21:31 +0000"
+    },
+    {
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
       "importance": 8,
       "topics": [
-        "Nvidia",
         "AI",
-        "גיאופוליטיקה"
-      ],
-      "published": "Mon, 07 Dec 2026 21:23:35 +0000"
-    },
-    {
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-      "importance": 7,
-      "topics": [
-        "SpaceX",
-        "Blue Origin",
-        "גיוס הון"
-      ],
-      "published": "Mon, 07 Dec 2026 18:37:57 +0000"
-    },
-    {
-      "title": "New York Times sues SpaceX over Grok copyright infringement",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "משפט",
-        "Grok"
-      ],
-      "published": "2026-12-08T06:35:34-05:00"
-    },
-    {
-      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
-      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "מוזיקה"
-      ],
-      "published": "Mon, 07 Dec 2026 14:27:44 +0000"
-    },
-    {
-      "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "בטיחות"
-      ],
-      "published": "Tue, 08 Dec 2026 08:53:06 +0000"
-    },
-    {
-      "title": "בואו לפגוש את הישראלים שאחראים על הפיתוחים החשובים ביותר של מיקרוסופט",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/after-ignite-il-2026/",
-      "summary": "הנה משהו שלא ידעתם: כמה מההכרזות המרכזיות בכנס Ignite האחרון של מיקרוסופט נבנו בישראל: Microsoft IQ, שמעניקה לסוכני AI את ההקשר הארגוני; Perception, מערכת אבטחת סייבר מבוססת סוכני AI; והיכולות החדשות בענן הריבוני, שמאפשרות להריץ מודלי AI וסוכנים גם בלי חיבור לאינטרנט. כולן פותחו במרכז המחקר והפיתוח של מיקרוסופט בישראל, יחד עם צוותי החברה בעולם. […] The post בואו לפגוש את הישראלים שאחראים על הפיתוח",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "Microsoft",
+        "סייבר",
         "אבטחה"
       ],
-      "published": "Tue, 08 Dec 2026 12:59:02 +0000"
+      "published": "2026-12-08T16:31:00-05:00"
     },
     {
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-      "importance": 6,
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+      "importance": 8,
       "topics": [
-        "AI",
-        "Inference",
-        "סטארטאפים"
+        "שבבים",
+        "אבטחה לאומית",
+        "סין"
       ],
-      "published": "Tue, 08 Dec 2026 11:00:00 +0000"
+      "published": "2026-12-08T14:40:46-05:00"
     },
     {
-      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
-      "importance": 6,
+      "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+      "summary": "NYT wants all Grok models trained on its articles destroyed.",
+      "importance": 8,
       "topics": [
         "AI",
-        "OpenAI",
-        "משפט"
+        "SpaceX",
+        "קניין רוחני"
       ],
-      "published": "Mon, 07 Dec 2026 15:47:33 +0000"
+      "published": "Tue, 08 Dec 2026 19:22:29 +0000"
+    },
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "רגולציה",
+        "אבטחה"
+      ],
+      "published": "Tue, 08 Dec 2026 23:06:51 +0000"
+    },
+    {
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
+      "importance": 7,
+      "topics": [
+        "NVIDIA",
+        "שבבים",
+        "אנפורסמנט"
+      ],
+      "published": "Tue, 08 Dec 2026 17:00:38 +0000"
+    },
+    {
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "סייבר",
+        "גיוסי הון"
+      ],
+      "published": "Tue, 08 Dec 2026 16:41:00 +0000"
+    },
+    {
+      "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "רגולציה",
+        "Microsoft"
+      ],
+      "published": "2026-12-08T13:21:20-05:00"
     }
   ]
 }
