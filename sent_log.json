@@ -1390,7 +1390,8 @@
     "ec0f57cf0d812beb": "2026-12-10T06:00:44.839051+00:00",
     "5975493d841ddde7": "2026-12-10T07:30:37.716580+00:00",
     "f9466504ba0a4899": "2026-12-10T09:01:54.904793+00:00",
-    "eabfdfe5e5b2079b": "2026-12-10T10:30:47.381562+00:00"
+    "eabfdfe5e5b2079b": "2026-12-10T10:30:47.381562+00:00",
+    "4790624f169a5fac": "2026-12-10T12:01:27.519841+00:00"
   },
   "messages": [
     {
@@ -20374,7 +20375,21 @@
         "סמיקונדוקטור",
         "שוק טכנולוגיה"
       ]
+    },
+    {
+      "sent_at": "2026-12-10T12:01:27.519841+00:00",
+      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+      "message": "פרויקט מרכז נתונים של Nscale בוירג'יניה המערבית - שעליו מבוסס חוזה AI של 44.6 מיליארד דולר עם Anthropic - נעצר. החברה, שגובתה על ידי Nvidia, הודיעה על דחיית הבנייה.\n\nזה לא רק בעיה של Nscale. כשפרויקטי תשתית בסקייל הזה נתקעים, זה משפיע על כל שרשרת האספקה - מחברות הציוד ועד לאנרגיה. Anthropic מצדה עלולה להיאלץ לחפש קיבולת ענן חלופית, מה שיכניס את AWS ו-Google Cloud לתמונה.",
+      "importance": 9,
+      "tag": "ארה\"ב",
+      "topics": [
+        "AI",
+        "תשתיות",
+        "מימון"
+      ]
     }
   ],
-  "last_auto_run": "2026-12-10T10:30:40.914814+00:00"
+  "last_auto_run": "2026-12-10T12:00:48.646580+00:00"
 }
