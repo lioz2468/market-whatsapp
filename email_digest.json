@@ -1,152 +1,139 @@
 {
-  "generated_at": "2026-12-10T06:45:06.452957+00:00",
+  "generated_at": "2026-12-10T17:55:50.337127+00:00",
   "lookback_hours": 24,
   "world": [
-    {
-      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "ברית הקואליציה"
-      ],
-      "published": "Wed, 09 Dec 2026 21:41:34 GMT"
-    },
-    {
-      "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-      "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-      "importance": 7,
-      "topics": [
-        "סעודיה",
-        "איראן",
-        "הותי"
-      ],
-      "published": "Wed, 09 Dec 2026 03:40:12 -0500"
-    },
     {
       "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
       "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-      "importance": 7,
+      "importance": 8,
       "topics": [
         "אוקראינה",
-        "ארה\"ב",
-        "דיפלומטיה"
+        "רוסיה",
+        "ארה״ב"
       ],
       "published": "Wed, 09 Dec 2026 19:25:51 GMT"
     },
     {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "importance": 8,
       "topics": [
-        "תימן",
-        "ערב הסעודית",
-        "חות'ים"
+        "כלכלה",
+        "ארה״ב",
+        "מדיניות מונטארית"
       ],
-      "published": "Wed, 09 Dec 2026 10:33:42 GMT"
+      "published": "Wed, 09 Dec 2026 21:02:37 GMT"
     },
     {
-      "title": "Is Lebanon’s political system reaching breaking point?",
+      "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-      "summary": "The confrontation over Hezbollah’s weapons is testing a decades-old formula for resolving crises.",
-      "importance": 7,
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
+      "summary": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
+      "importance": 8,
       "topics": [
-        "לבנון",
-        "חזבאללה",
-        "משבר מדיני"
+        "ישראל",
+        "פוליטיקה",
+        "כוח"
       ],
-      "published": "Thu, 10 Dec 2026 05:24:44 +0000"
+      "published": "Thu, 10 Dec 2026 17:09:07 +0000"
     },
     {
-      "title": "Colombia’s president says drone missed him but killed a woman",
+      "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-      "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
+      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
+      "summary": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure.",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "ארה״ב",
+        "פוליטיקה"
+      ],
+      "published": "Thu, 10 Dec 2026 16:52:20 +0000"
+    },
+    {
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
       "importance": 7,
       "topics": [
+        "ביטחון",
+        "אפריקה",
+        "נוער"
+      ],
+      "published": "Thu, 10 Dec 2026 07:27:46 GMT"
+    },
+    {
+      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
+      "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "importance": 7,
+      "topics": [
+        "בטחון",
         "קולומביה",
-        "אלימות",
-        "משבר ביטחוני"
+        "טרור"
       ],
-      "published": "Thu, 10 Dec 2026 04:08:43 +0000"
+      "published": "Thu, 10 Dec 2026 06:07:39 GMT"
     },
     {
-      "title": "Syrians celebrate the anniversary of the fall of a dictator",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-      "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
-      "importance": 6,
+      "title": "AfD leader joins talks with state premiers for first time",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
+      "summary": "German chancellor Friedrich Merz welcomed state premiers, including Ulrich Siegmund of the far-right AfD.",
+      "importance": 7,
       "topics": [
-        "סוריה",
-        "דיקטטורה",
-        "אירוע חברתי"
+        "גרמניה",
+        "פוליטיקה",
+        "אירופה"
       ],
-      "published": "Wed, 09 Dec 2026 05:00:00 -0500"
+      "published": "Thu, 10 Dec 2026 17:08:57 +0000"
     },
     {
-      "title": "Why this super El Niño is raising new questions about our changing climate",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
-      "importance": 6,
-      "topics": [
-        "אקלים",
-        "El Niño",
-        "סביבה"
-      ],
-      "published": "Thu, 10 Dec 2026 00:27:23 GMT"
-    },
-    {
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-      "importance": 6,
+      "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
+      "summary": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
+      "importance": 7,
       "topics": [
         "איראן",
-        "אנרגיה",
-        "סנקציות"
+        "ארה״ב",
+        "ביטחון"
       ],
-      "published": "Wed, 09 Dec 2026 12:49:43 GMT"
+      "published": "Thu, 10 Dec 2026 16:34:04 +0000"
     },
     {
-      "title": "Elephant grave offers rare glimpse into life of early humans",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-      "importance": 6,
+      "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
+      "summary": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
+      "importance": 7,
       "topics": [
-        "ארכיאולוגיה",
-        "מדע",
-        "היסטוריה"
+        "USA",
+        "איראן",
+        "ביטחון"
       ],
-      "published": "Wed, 09 Dec 2026 16:15:16 GMT"
+      "published": "Thu, 10 Dec 2026 15:43:29 +0000"
+    },
+    {
+      "title": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
+      "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
+      "importance": 7,
+      "topics": [
+        "האיחוד האירופי",
+        "אוקראינה",
+        "דיפלומטיה"
+      ],
+      "published": "Thu, 10 Dec 2026 15:00:26 +0000"
     }
   ],
   "business": [
-    {
-      "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-      "summary": "החוזים העתידיים על המדדים האמריקאיים יורדים הלילה - השוק עצבני לקראת ההחלטה של הפד מחר בלילה.\n\nזה אחד הרגעים שבהם כולם עוצרים ומחכים. השאלה היא לא רק מה הפד יעשה עם הריבית - בשלב הזה כולם מצפים שלא יזוז - אלא מה פאואל יגיד אחרי זה. כל מילה בתדרוך תקבע איך השוק מפרש את המחצית השנייה של השנה. גם אג\"ח, גם דולר, גם זהב - הכל עכשיו ממתין.",
-      "importance": 9,
-      "topics": [
-        "פד",
-        "ריבית",
-        "שווקים"
-      ],
-      "tag": "ארה\"ב"
-    },
     {
       "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
       "source": "CNBC World",
@@ -161,80 +148,29 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main",
-      "summary": "מניות ה-AI הכי חמות איבדו כמעט חצי מהשווי שלהן - תוך כמה חודשים בלבד.\n\nזה לא סתם תיקון. מה שקורה פה הוא שהשוק מתחיל להפריד בין חברות שמייצרות כסף אמיתי מ-AI לבין אלה שנסעו על הגל. ה-multiple הגבוה שהצדיק ציפיות עתידיות ענקיות - מתכווץ.\n\nמי שפחות ברור שיושפע: קרנות שמשווקות את עצמן כ\"לא חשופות ל-AI\" - יתכן שהן חשופות יותר ממה שנראה, דרך פוזיציות עקיפות.",
-      "importance": 8,
-      "topics": [
-        "בינה מלאכותית",
-        "שווקים",
-        "הערכות"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
       "source": "MarketWatch",
-      "url": "",
-      "summary": "שלושה אנשים הואשמו בארה\"ב בהברחת שבבי Nvidia לסין - בלי שאחד מהם עובד בחברה עצמה.\n\nזה מעניין כי זה מראה עד כמה הביקוש לשבבים האמריקאיים גדול מספיק שאנשים מסתכנים בעבירות פליליות כדי להשיגם. ה-DOJ שלח מסר ברור: מי שמנסה לעקוף את מגבלות הייצוא - יואשם. ההשפעה העקיפה כאן היא על ספקי ענן ומפיצי חומרה באסיה, שעכשיו יעברו ביקורת הרבה יותר קפדנית על מקור הציוד שלהם.",
-      "importance": 8,
-      "topics": [
-        "סנקציות",
-        "טכנולוגיה",
-        "ניוידיה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "הבוקר נחשף שמנהלת בכירה בצוות טראמפ שלחה מייל ישירות לחברי מועצת הפד ודרשה מהם להוריד ריבית. לא פנייה דרך ערוצים רשמיים - מייל ישיר לגורנרים.\n\nזה לא רק ענין של כבוד מוסדי. עצמאות הפד היא אחת הסיבות שמשקיעים סומכים על הדולר ועל שוק האג\"ח האמריקאי. כל פגיעה בתפיסה הזו יכולה להשפיע על פרמיית הסיכון שמשקיעים זרים דורשים - ולחלחל לכל מחיר נכס.",
-      "importance": 8,
+      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
+      "summary": "הפד העלה ריבית בפעם השנייה תוך ארבעה חודשים, וכבר מדברים על עוד שלוש העלאות לפחות עד סוף השנה. המסר ברור: הם לא עוצרים עד שהאינפלציה מתרסקת.\n\nמה שמעניין פה מעבר לכותרת - העלאות ריבית כאלה מייקרות אשראי לכולם. חברות שהתרגלו ללוות בזול יצטרכו לשלם יותר, וזה יכול להכביד על הרווחים. גם שוק הנדל\"ן האמריקאי, שרץ חזק בשנים האחרונות, מרגיש את זה כבר עכשיו במשכנתאות.",
+      "importance": 9,
       "topics": [
         "פד",
         "ריביות",
-        "פוליטיקה כלכלית"
+        "אינפלציה",
+        "שווקים"
       ],
       "tag": "ארה\"ב"
     },
     {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "סין השקיעה מעל 5 טריליון דולר במדיניות תעשייתית בין 2019 ל-2024 - פי חמישה מהשקעות ארה\"ב באותה תקופה, לפי מכון CSIS.\n\nכשכולם מסתכלים על ג'נסן הואנג ועל מלחמת השבבים, הנתון הזה עובר מתחת לרדאר. סין לא רק מתחרה על שבבים - היא בונה תשתית תעשייתית בקנה מידה שלם אחר: אנרגיה, רובוטיקה, ייצור, חומרי גלם. ההשפעה הרחבה יותר היא על חברות שמסתמכות על שרשראות ייצור גלובליות - מרכב ועד תרופות.",
-      "importance": 8,
-      "topics": [
-        "תחרות ארה\"ב-סין",
-        "השקעה מדינתית",
-        "טכנולוגיה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
+      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
       "source": "MarketWatch",
-      "url": "",
-      "summary": "Nvidia אמורה להגיש היום את הדוח הרבעוני שלה (10-Q) לרגולטור - ואם היא תפספס את המועד, החברה תיכנס לאי-תאימות רגולטורית רשמית. זה לא רק נייר - חברות שנמצאות ב-noncompliance עלולות להיתקל בבעיות עם הבורסה, עד להשהיית המסחר במניה. הסיפור האמיתי פה: Nvidia כל כך גדולה עכשיו שמה שקורה איתה משפיע על כל מדד ה-S&P 500 - וגם על קרנות הסל שמחזיקות אותה.",
-      "importance": 8,
-      "topics": [
-        "ניידיה",
-        "רגולציה",
-        "דיווחים"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "10 שבועות. זה כל הזמן שלקח לאקלים הרגולטורי של תעשיית ה-AI בארה\"ב להתהפך לחלוטין.\n\nמאז שטראמפ ארח את מנהיגי ה-AI לארוחת צהריים בינואר, מה שנראה כמו עידן של \"תעשייה שמסדירה את עצמה\" - נגמר. הממשל מתחיל לנסח כללים ברורים, ומה שהיה גמיש הופך לקשיח.\n\nההשפעה העקיפה: חברות קטנות וסטארטאפים ב-AI יסבלו יותר מהגיגנטיות - ציות לרגולציה עולה כסף, וזה יתרון ל-Microsoft, Google ו-Meta שיש להן מחלקות משפטיות שלמות לזה.",
-      "importance": 8,
+      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+      "summary": "פרויקט מרכז נתונים של Nscale בוירג'יניה המערבית - שעליו מבוסס חוזה AI של 44.6 מיליארד דולר עם Anthropic - נעצר. החברה, שגובתה על ידי Nvidia, הודיעה על דחיית הבנייה.\n\nזה לא רק בעיה של Nscale. כשפרויקטי תשתית בסקייל הזה נתקעים, זה משפיע על כל שרשרת האספקה - מחברות הציוד ועד לאנרגיה. Anthropic מצדה עלולה להיאלץ לחפש קיבולת ענן חלופית, מה שיכניס את AWS ו-Google Cloud לתמונה.",
+      "importance": 9,
       "topics": [
         "AI",
-        "רגולציה",
-        "טכנולוגיה"
+        "תשתיות",
+        "מימון"
       ],
       "tag": "ארה\"ב"
     },
@@ -263,9 +199,100 @@
         "גיאופוליטיקה"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Tax Loophole at Center of US ETF Industry to Cost $240 Billion",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "פרצת מס לא מכוונת שמשרתת את תעשיית ה-ETF האמריקאית עומדת לעלות לממשלה 240 מיליארד דולר בחמש שנים - כך לפי הערכה חדשה של גוף דו-פרתי בקונגרס.\n\nהפרצה מאפשרת למשקיעי ETF לדחות מס על רווחי הון בצורה שמשקיעים בקרנות נאמנות רגילות פשוט לא יכולים. זה אחד הסיבות שהכסף זורם לשם. אם הקונגרס יחליט לסגור את זה - זה משנה את המשוואה לתעשייה שמנהלת טריליוני דולרים, ועשוי לשפיע על כל מי שמחזיק ETF בחשבון ההשקעות שלו.",
+      "importance": 8,
+      "topics": [
+        "ETF",
+        "מדיניות מס",
+        "בור כרסומים"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "Broadcom דיווחה על צמיחה של 245% בהכנסות מצ'יפי AI ברבעון האחרון, והחברה צופה שההכנסות הכוללות שלה יכפילו את עצמן. זה לא מספר רגיל - זה אומר שהביקוש לתשתיות AI עדיין בעלייה חדה, וש-NVIDIA לא לבד במשחק הזה.\n\nמה שמעניין פה: Broadcom מתמחה בחיבוריות ורשתות בתוך מרכזי נתונים - כלומר, כשמישהו בונה תשתית AI ענקית, הם כמעט בטוח קונים גם מ-Broadcom. זה הופך אותה לברומטר טוב של כמה רציני ההשקעה בתשתיות AI בפועל.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "סמיקונדוקטור",
+        "שוק טכנולוגיה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "הפד נמצא במצב לא נוח: הכלכלה האמריקאית עדיין חזקה מדי בשביל להוריד ריבית, אבל הידוק נוסף עלול להוביל למיתון. זה הדילמה הקלאסית של \"soft landing\" - לצנן את הצמיחה מבלי לשבור אותה לגמרי.\n\nמה שמעניין פה הוא לא רק הריבית עצמה. כשהפד מתלבט בפומבי, זה משפיע ישירות על שוק האג\"ח, על הדולר, ועל כל חברה שנושאת חוב - כולל הרבה מחברות הטכנולוגיה שנסחרות לפי ציפיות ריבית עתידיות. תשמרו על העיניים בהחלטות הבאות.",
+      "importance": 8,
+      "topics": [
+        "פד",
+        "ריבית",
+        "כלכלה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
+      "summary": "הפד אישר הקלה משמעותית בדרישות ההון מהבנקים הגדולים בארה\"ב - הבנקים יצטרכו להחזיק פחות כסף בצד כרזרבה למקרי משבר. שלושה נגידים דמוקרטים התנגדו, מה שהפך את זה להצבעה יוצאת דופן.\n\nלמה זה חשוב: כסף שלא יושב כרזרבה אפשר להלוות, להשקיע, לחלק כדיבידנד. זה טוב לרווחיות הבנקים בטווח הקצר. השאלה האמיתית היא מה קורה בירידה הבאה - פחות כרית בולמת.",
+      "importance": 8,
+      "topics": [
+        "בנקים",
+        "רגולציה",
+        "קפיטל"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "Adobe ירדה בחדות אחרי שהציגה תחזית הכנסות מאכזבת לשנת 2027. המספרים לא שקרו: קצב הצמיחה מאט, והמשקיעים מפרשים את זה כסימן שהאיום של כלי ה-AI הגנריים על המוצרים שלה - Photoshop, Illustrator ודומיהם - הוא אמיתי.\n\nמה שמעניין פה הוא לא רק Adobe. חברות תוכנה שמוכרות מנויים יקרים על כלים יצירתיים נמצאות כולן באותה נקודת לחץ: המתחרים החדשים לא עולים כמעט כלום למשתמש הקצה. מי שיושב עם מנוי Creative Cloud כדאי שישאל את עצמו למה.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "תוכנה",
+        "תעשייה"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
+    {
+      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
+      "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
+      "importance": 8,
+      "topics": [
+        "אבטחת סייבר",
+        "הפרת נתונים",
+        "ממשל"
+      ],
+      "published": "Thu, 10 Dec 2026 13:00:08 +0000"
+    },
+    {
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "importance": 8,
+      "topics": [
+        "Nvidia",
+        "חברות גדולות",
+        "רגולציה"
+      ],
+      "published": "Thu, 10 Dec 2026 00:38:14 +0000"
+    },
     {
       "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
       "source": "Ars Technica",
@@ -274,49 +301,62 @@
       "importance": 8,
       "topics": [
         "Nvidia",
-        "אבטחה",
-        "שבבים"
+        "חומרה",
+        "רגולציה"
       ],
       "published": "Wed, 09 Dec 2026 21:15:28 +0000"
     },
     {
-      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
       "source": "Wired",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+      "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
+      "summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
       "importance": 8,
       "topics": [
-        "NVIDIA",
+        "אבטחה",
+        "פרטיות",
+        "דליפת נתונים"
+      ],
+      "published": "Thu, 10 Dec 2026 08:00:00 +0000"
+    },
+    {
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
+      "importance": 7,
+      "topics": [
+        "Nvidia",
+        "AI Infrastructure",
+        "Anthropic"
+      ],
+      "published": "Thu, 10 Dec 2026 14:58:02 +0000"
+    },
+    {
+      "title": "Cryptography for normies",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+      "importance": 7,
+      "topics": [
+        "אבטחה",
+        "הצפנה",
+        "AI"
+      ],
+      "published": "2026-12-10T12:37:01-05:00"
+    },
+    {
+      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
+      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise Institute event on Wednesday, Carr said \"I'm confident there will be more added to the Covered List\" and […]",
+      "importance": 7,
+      "topics": [
         "רגולציה",
-        "ממשל"
+        "סין",
+        "טכנולוגיה"
       ],
-      "published": "Wed, 09 Dec 2026 22:45:59 +0000"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "שבבים",
-        "רגולציה"
-      ],
-      "published": "Thu, 10 Dec 2026 00:38:14 +0000"
-    },
-    {
-      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
-      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "סיבוב מימון",
-        "חיפוש"
-      ],
-      "published": "Wed, 09 Dec 2026 19:11:23 +0000"
+      "published": "2026-12-10T12:01:08-05:00"
     },
     {
       "title": "Google will spin up quantum computer at MIT in 2028",
@@ -325,50 +365,11 @@
       "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
       "importance": 7,
       "topics": [
-        "AI",
+        "Google",
         "קוונטום",
-        "Google"
+        "מחקר"
       ],
       "published": "Wed, 09 Dec 2026 20:36:12 +0000"
-    },
-    {
-      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
-      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "importance": 7,
-      "topics": [
-        "אבטחה",
-        "פרטיות",
-        "Backblaze"
-      ],
-      "published": "Wed, 09 Dec 2026 19:24:38 +0000"
-    },
-    {
-      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
-      "summary": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information.",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "רגולציה",
-        "ממשל"
-      ],
-      "published": "Wed, 09 Dec 2026 22:00:00 +0000"
-    },
-    {
-      "title": "נשיא מיקרוסופט מזהיר: \"איבדנו שליטה על ה-AI שיצרנו\"",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/microsoft-brad-smith-ai-lost-control/",
-      "summary": "אם עד עכשיו אזהרות ה-AI נשמעו כמו תסריט הוליוודי או למתנגדי טכנולוגיה חובבי קונספירציות, הפעם הן מגיעות ישירות מצמרת מיקרוסופט. נשיא החברה, בראד סמית', מודה שאיבדנו שליטה ומבקש מהקונגרס להתערב לפני שיהיה מאוחר מדי – רגע אחרי שדיווח חדש חושף מה בדיוק הצליחו המודלים של אנת'רופיק ו-OpenAI לשבור מאחורי הקלעים. האנושות צריכה להחזיר שליטה \"כאנושות, […] The post נשיא מיקרוסופט מזהיר: \"איבדנו שליטה על ה-A",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "מיקרוסופט",
-        "ביטחון"
-      ],
-      "published": "Wed, 09 Dec 2026 07:50:58 +0000"
     }
   ]
 }
