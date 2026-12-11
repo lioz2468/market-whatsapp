@@ -1,152 +1,136 @@
 {
-  "generated_at": "2026-12-10T17:55:50.337127+00:00",
+  "generated_at": "2026-12-11T06:45:04.509190+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+      "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+      "importance": 8,
+      "topics": [
+        "רוסיה",
+        "אוקראינה",
+        "נשקים גרעיניים"
+      ],
+      "published": "Thu, 10 Dec 2026 08:18:59 -0500"
+    },
+    {
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "פוליטיקה",
+        "ממשלה"
+      ],
+      "published": "Fri, 11 Dec 2026 04:22:31 GMT"
+    },
+    {
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
       "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "ארה״ב"
+        "ביטחון"
       ],
-      "published": "Wed, 09 Dec 2026 19:25:51 GMT"
+      "published": "Thu, 10 Dec 2026 19:23:11 GMT"
     },
     {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "importance": 8,
-      "topics": [
-        "כלכלה",
-        "ארה״ב",
-        "מדיניות מונטארית"
-      ],
-      "published": "Wed, 09 Dec 2026 21:02:37 GMT"
-    },
-    {
-      "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+      "title": "Netanyahu is out. So what’s next for Palestinians?",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss",
-      "summary": "Opposition leader and former military chief Gadi Eisenkot addressed the Israeli Knesset ahead of a confidence vote.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
       "importance": 8,
       "topics": [
         "ישראל",
-        "פוליטיקה",
-        "כוח"
+        "פלסטינים",
+        "שינוי ממשלתי"
       ],
-      "published": "Thu, 10 Dec 2026 17:09:07 +0000"
+      "published": "Fri, 11 Dec 2026 02:45:56 +0000"
     },
     {
-      "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss",
-      "summary": "Statement came as Knesset set to hold confidence vote on Eisenkot coalition that could end Netanyahu's tenure.",
-      "importance": 8,
+      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+      "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+      "importance": 7,
       "topics": [
         "ישראל",
-        "ארה״ב",
         "פוליטיקה"
       ],
-      "published": "Thu, 10 Dec 2026 16:52:20 +0000"
+      "published": "Thu, 10 Dec 2026 07:19:15 -0500"
     },
     {
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "title": "What to know about Israel's new government",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+      "summary": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "פוליטיקה"
+      ],
+      "published": "Thu, 10 Dec 2026 04:44:44 -0500"
+    },
+    {
+      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
       "importance": 7,
       "topics": [
-        "ביטחון",
-        "אפריקה",
-        "נוער"
+        "ישראל",
+        "פוליטיקה"
       ],
-      "published": "Thu, 10 Dec 2026 07:27:46 GMT"
+      "published": "Fri, 11 Dec 2026 00:12:22 GMT"
     },
     {
-      "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
       "importance": 7,
       "topics": [
-        "בטחון",
-        "קולומביה",
-        "טרור"
-      ],
-      "published": "Thu, 10 Dec 2026 06:07:39 GMT"
-    },
-    {
-      "title": "AfD leader joins talks with state premiers for first time",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss",
-      "summary": "German chancellor Friedrich Merz welcomed state premiers, including Ulrich Siegmund of the far-right AfD.",
-      "importance": 7,
-      "topics": [
-        "גרמניה",
-        "פוליטיקה",
-        "אירופה"
-      ],
-      "published": "Thu, 10 Dec 2026 17:08:57 +0000"
-    },
-    {
-      "title": "Iran closes some schools to save energy as Rubio defends US pressure",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure?traffic_source=rss",
-      "summary": "US says Tehran is ‘hurting’ as schools, universities shut in at least five provinces amid energy shortages.",
-      "importance": 7,
-      "topics": [
-        "איראן",
-        "ארה״ב",
+        "טכנולוגיה",
+        "סין",
         "ביטחון"
       ],
-      "published": "Thu, 10 Dec 2026 16:34:04 +0000"
+      "published": "Fri, 11 Dec 2026 02:42:20 GMT"
     },
     {
-      "title": "CENTCOM chief’s secret note shows how badly US got Iran war planning wrong",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/10/centcom-chiefs-secret-note-reveals-how-us-got-iran-war-planning-all-wrong?traffic_source=rss",
-      "summary": "Memo reveals that sheer military superiority does not always lead to victory, nor can it predict political outcomes.",
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
       "importance": 7,
       "topics": [
-        "USA",
-        "איראן",
-        "ביטחון"
-      ],
-      "published": "Thu, 10 Dec 2026 15:43:29 +0000"
-    },
-    {
-      "title": "EU delays budget and Ukraine funding talks as Spain unable to negotiate",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss",
-      "summary": "⁠Discussions on EU long-term budget and 2027 Ukraine financing were expected at a summit planned for December 17-18.",
-      "importance": 7,
-      "topics": [
-        "האיחוד האירופי",
-        "אוקראינה",
+        "הודו",
+        "בנגלדש",
         "דיפלומטיה"
       ],
-      "published": "Thu, 10 Dec 2026 15:00:26 +0000"
+      "published": "Fri, 11 Dec 2026 00:42:04 GMT"
+    },
+    {
+      "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+      "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
+      "importance": 7,
+      "topics": [
+        "סודאן",
+        "צ'אד",
+        "משכנות פליטים"
+      ],
+      "published": "Fri, 11 Dec 2026 05:02:53 +0000"
     }
   ],
   "business": [
-    {
-      "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-      "source": "CNBC World",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-      "summary": "הפד הוריד את הריבית ב-0.25% - כצפוי - אבל מה שמעניין יותר הוא מה שקרה אחר כך. התחזיות החדשות מצביעות על קצב הורדות איטי יותר ב-2025, ואולי רק שתי הורדות במקום ארבע. זה אומר שהריבית תישאר גבוהה יותר לאורך זמן - מה שמשפיע על הלוואות, שוק הנדל\"ן ועלויות מימון של חברות. גם השקל צפוי להרגיש את זה, כי פער הריביות בין ישראל לארה\"ב משתנה.",
-      "importance": 9,
-      "topics": [
-        "פד",
-        "ריבית",
-        "מדיניות מוניטרית"
-      ],
-      "tag": "ארה\"ב"
-    },
     {
       "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
       "source": "MarketWatch",
@@ -175,28 +159,29 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "Broadcom מדווחת היום על רווחים ברבעון האחרון, ברגע לא פשוט - וול סטריט מתחילה לשאול שאלות רציניות על קצב ההשקעות ב-AI.\n\nBroadcom היא אחת הספקיות הגדולות של שבבי רשת ותשתיות ל-data centers, אז כשהיא מדווחת - מקשיבים לא רק לה אלא לכל הסקטור. אם ה-guidance שלה יהיה זהיר, זה יכול ללחוץ גם על ספקים אחרים שחיים מהבנייה הזו - מחברות אחסון ועד ספקי כבלים וציוד רשת.",
-      "importance": 8,
+      "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+      "summary": "עקומת התשואות האמריקאית מתיישרת שוב - והאזהרה המוכרת מתחילה לחזור לשיח.\n\nכשהפד מעלה ריבית, הוא מייקר את הכסף לטווח קצר. אם ריבית לטווח קצר עולה מעל זו לטווח ארוך, מקבלים היפוך עקומה - וזה היסטורית אחד הסימנים האמינים ביותר למיתון מתקרב. עוד לא שם, אבל הפער מצטמצם.\n\nמי שכדאי לשים אליו לב עכשיו: מניות הבנקים. כשהעקומה שטוחה, הרווחיות שלהם נפגעת - והם לרוב הראשונים לשקף את זה.",
+      "importance": 9,
       "topics": [
-        "AI",
-        "השקעות",
-        "בעיות שוק"
+        "עקומת תשואות",
+        "ריבית",
+        "בנקים",
+        "מיתון"
       ],
-      "tag": "גלובלי"
+      "tag": "ארה\"ב"
     },
     {
-      "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+      "title": "Nvidia’s China problem: A map through the indictments",
       "source": "CNBC Top News",
       "url": "",
-      "summary": "ג'נסן הואנג מתייצב היום בוועדת המודיעין של הקונגרס לדיון חסוי על ריגול סיני.\n\nזה לא שגרתי. ה-CEO של Nvidia לא מוזמן לשיחה כזו סתם כי - זה אומר שחברי הקונגרס רואים סיכון ממשי בקשרים בין השבבים שלה לסין. הדיון סגור לציבור, אז לא נדע מה נאמר שם, אבל התוצאה עשויה לעצב מחדש את גבולות הייצוא של טכנולוגיית AI - וזה ישפיע גם על AMD ו-Intel, גם על ספקיות ענן שמוכרות כוח חישוב, וגם על כל חברה שמרכיבה שרתי AI מחוץ לארה\"ב.",
-      "importance": 8,
+      "summary": "ה-AI chips של Nvidia הפכו לנושא של חקירה פלילית ממשית. מה שהתחיל כשאלה על לאן הציוד מגיע, הוביל לרוכש שבטים בסינגפור, לרומן עם מרגלת סינית לכאורה, ולסערה פוליטית בוושינגטון ובבייג'ינג שהרעידה את השווקים.\n\nזה לא רק סיפור של Nvidia - זה מה שקורה כשהטכנולוגיה הכי חשובה בעולם כרגע נמצאת בלב של מלחמת ריגול. חברות ציוד שמוכרות לאסיה, ומשתתפות בשרשרת האספקה של AI - שווה לשים לב לאיך הן מתנהלות עם בקרות היצוא.",
+      "importance": 9,
       "topics": [
-        "רגולציה",
-        "טכנולוגיה",
-        "גיאופוליטיקה"
+        "בינה מלאכותית",
+        "שבבים",
+        "סחר בין-לאומי"
       ],
       "tag": "גלובלי"
     },
@@ -264,112 +249,126 @@
         "תעשייה"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "האינפלציה בארה\"ב ירדה בנובמבר ב-0.1%, אבל בחישוב שנתי היא עדיין עומדת על 3.7% - כלומר יקר יותר ממה שהיה לפני שנה. הנתון הזה חשוב כי הפד (הבנק המרכזי האמריקאי) מחכה לראות ירידה משמעותית לפני שיוריד ריבית. כל עוד האינפלציה תקועה מעל 3%, הריבית נשארת גבוהה - מה שמשפיע על שוק המניות, על הדולר, ועל עלות המימון של כל עסק שלווה כסף.",
+      "importance": 8,
+      "topics": [
+        "אינפלציה",
+        "פד",
+        "CPI",
+        "ריבית"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "Government immigration systems around the world exposed millions of people’s passports and travel data",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/government-immigration-systems-around-the-world-exposed-millions-of-peoples-passports-and-travel-data/",
-      "summary": "A security researcher found several countries' immigration systems exposed to the web. The bugs, now fixed, spilled millions of people's records online.",
-      "importance": 8,
-      "topics": [
-        "אבטחת סייבר",
-        "הפרת נתונים",
-        "ממשל"
-      ],
-      "published": "Thu, 10 Dec 2026 13:00:08 +0000"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "importance": 8,
-      "topics": [
-        "Nvidia",
-        "חברות גדולות",
-        "רגולציה"
-      ],
-      "published": "Thu, 10 Dec 2026 00:38:14 +0000"
-    },
-    {
-      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
-      "importance": 8,
-      "topics": [
-        "Nvidia",
-        "חומרה",
-        "רגולציה"
-      ],
-      "published": "Wed, 09 Dec 2026 21:15:28 +0000"
-    },
-    {
-      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-      "summary": "The vulnerabilities exposed highly sensitive data of millions of travelers, including government officials, top executives, and celebrities—and in some cases could have allowed attackers to alter information.",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
       "importance": 8,
       "topics": [
         "אבטחה",
-        "פרטיות",
-        "דליפת נתונים"
+        "Windows",
+        "NemesIIS"
       ],
-      "published": "Thu, 10 Dec 2026 08:00:00 +0000"
+      "published": "Thu, 10 Dec 2026 21:02:53 +0000"
     },
     {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
-      "importance": 7,
+      "title": "אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בשנה; מזהירה לראשונה מהקנסות שבדרך",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/nvidia-jensen-huang-one-dollar-salary/",
+      "summary": "ג'נסן הואנג אמנם חזר לכיסא המנכ\"ל של אנבידיה אחרי סאגת ההתפטרות שהרעידה את עמק הסיליקון, אבל הדוח הרבעוני החדש של החברה מראה שהסיפור רחוק מלהיגמר. בין שכר בסיס מפתיע, חקירות פדרליות שממשיכות להתגלגל וליקויים פנימיים שנחשפו – המספרים שמאחורי הקאמבק מציירים תמונה מורכבת הרבה יותר מהדוחות המרשימים. המחליפה שתקבל עד 20 מיליון דולר NVIDIA פרסמה […] The post אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בש",
+      "importance": 8,
       "topics": [
-        "Nvidia",
-        "AI Infrastructure",
-        "Anthropic"
+        "NVIDIA",
+        "הנהלה",
+        "רגולציה"
       ],
-      "published": "Thu, 10 Dec 2026 14:58:02 +0000"
+      "published": "Thu, 10 Dec 2026 08:26:28 +0000"
     },
     {
-      "title": "Cryptography for normies",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
-      "importance": 7,
+      "title": "גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/google-announces-gemini-mini/",
+      "summary": "מהפכת ה-AI תופסת את גוגל שוב ושוב לא מוכנה, כאשר המתחרות שלה קובעות את כיוון השוק, וגוגל מוצאת את עצמה נאלצת להגיב באיחור. זה קרה עם ChatGPT, זה קרה עם שילוב של AI בדפדפנים, ב-Vibe Coding, ועכשיו גם בתחום האייג'נטים. גם הפעם היא מגיבה באיחור עם הטייק שלה על התחום. הכירו את ה-Minis החדשים שלכם. […] The post גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט appeared first on גיקטיים .",
+      "importance": 8,
       "topics": [
-        "אבטחה",
-        "הצפנה",
-        "AI"
-      ],
-      "published": "2026-12-10T12:37:01-05:00"
-    },
-    {
-      "title": "FCC Chair Brendan Carr indicates more China tech bans are coming",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1053752/fcc-brendan-carr-china-bans",
-      "summary": "Federal Communications Commission Chair Brendan Carr is planning to block the import of even more tech products from China and other countries \"into next year and next year,\" as reported earlier by Reuters. During an American Enterprise Institute event on Wednesday, Carr said \"I'm confident there will be more added to the Covered List\" and […]",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
-        "סין",
-        "טכנולוגיה"
-      ],
-      "published": "2026-12-10T12:01:08-05:00"
-    },
-    {
-      "title": "Google will spin up quantum computer at MIT in 2028",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
-      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
-      "importance": 7,
-      "topics": [
+        "AI",
         "Google",
-        "קוונטום",
-        "מחקר"
+        "אייג'נטים"
       ],
-      "published": "Wed, 09 Dec 2026 20:36:12 +0000"
+      "published": "Thu, 10 Dec 2026 07:47:10 +0000"
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "אתיקה",
+        "Google"
+      ],
+      "published": "Thu, 10 Dec 2026 21:14:59 +0000"
+    },
+    {
+      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
+      "importance": 7,
+      "topics": [
+        "אבטחה",
+        "פריצה",
+        "פרטיות"
+      ],
+      "published": "Thu, 10 Dec 2026 21:09:39 +0000"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "importance": 7,
+      "topics": [
+        "Nvidia",
+        "שבבים",
+        "רגולציה"
+      ],
+      "published": "2026-12-10T16:28:16-05:00"
+    },
+    {
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Amazon",
+        "חומרה"
+      ],
+      "published": "Thu, 10 Dec 2026 19:48:22 +0000"
+    },
+    {
+      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+      "importance": 7,
+      "topics": [
+        "SpaceX",
+        "חלל",
+        "השקעות"
+      ],
+      "published": "Thu, 10 Dec 2026 15:00:00 +0000"
     }
   ]
 }
