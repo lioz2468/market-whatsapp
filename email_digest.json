@@ -1,107 +1,93 @@
 {
-  "generated_at": "2026-12-11T06:45:04.509190+00:00",
+  "generated_at": "2026-12-11T19:15:24.453303+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-      "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
-      "importance": 8,
+      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
+      "importance": 9,
       "topics": [
-        "רוסיה",
         "אוקראינה",
-        "נשקים גרעיניים"
+        "רוסיה",
+        "ביטחון"
       ],
-      "published": "Thu, 10 Dec 2026 08:18:59 -0500"
+      "published": "Fri, 11 Dec 2026 18:47:24 GMT"
     },
     {
-      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "פוליטיקה"
+      ],
+      "published": "Fri, 11 Dec 2026 07:14:30 -0500"
+    },
+    {
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister, and was congratulated by Trump.",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
       "importance": 8,
       "topics": [
         "ישראל",
-        "פוליטיקה",
-        "ממשלה"
+        "ארה״ב",
+        "דיפלומטיה"
       ],
-      "published": "Fri, 11 Dec 2026 04:22:31 GMT"
+      "published": "Fri, 11 Dec 2026 11:40:39 GMT"
     },
     {
-      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
       "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
         "ביטחון"
       ],
-      "published": "Thu, 10 Dec 2026 19:23:11 GMT"
+      "published": "Fri, 11 Dec 2026 16:43:48 GMT"
     },
     {
-      "title": "Netanyahu is out. So what’s next for Palestinians?",
+      "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
-      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
+      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
       "importance": 8,
       "topics": [
         "ישראל",
-        "פלסטינים",
-        "שינוי ממשלתי"
+        "פוליטיקה"
       ],
-      "published": "Fri, 11 Dec 2026 02:45:56 +0000"
+      "published": "Fri, 11 Dec 2026 16:54:56 +0000"
     },
     {
-      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "title": "Indonesia elects new vice president as authorities probe alleged plot",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
-      "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+      "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
       "importance": 7,
       "topics": [
-        "ישראל",
+        "אינדונזיה",
         "פוליטיקה"
       ],
-      "published": "Thu, 10 Dec 2026 07:19:15 -0500"
+      "published": "Fri, 11 Dec 2026 08:55:39 -0500"
     },
     {
-      "title": "What to know about Israel's new government",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
-      "summary": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "פוליטיקה"
-      ],
-      "published": "Thu, 10 Dec 2026 04:44:44 -0500"
-    },
-    {
-      "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "פוליטיקה"
+        "מונסון",
+        "אסון טבע"
       ],
-      "published": "Fri, 11 Dec 2026 00:12:22 GMT"
-    },
-    {
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "importance": 7,
-      "topics": [
-        "טכנולוגיה",
-        "סין",
-        "ביטחון"
-      ],
-      "published": "Fri, 11 Dec 2026 02:42:20 GMT"
+      "published": "Fri, 11 Dec 2026 17:03:26 GMT"
     },
     {
       "title": "India-Bangladesh water treaty set to expire with no deal in sight",
@@ -117,47 +103,33 @@
       "published": "Fri, 11 Dec 2026 00:42:04 GMT"
     },
     {
-      "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-      "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
       "importance": 7,
       "topics": [
-        "סודאן",
-        "צ'אד",
-        "משכנות פליטים"
+        "טכנולוגיה",
+        "ביטחון לאומי",
+        "ארה״ב"
       ],
-      "published": "Fri, 11 Dec 2026 05:02:53 +0000"
+      "published": "Fri, 11 Dec 2026 11:15:53 GMT"
+    },
+    {
+      "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
+      "summary": "Rights group says Ethiopian army's shelling of Alamata and Maichew killed and wounded at least 62 civilians.",
+      "importance": 7,
+      "topics": [
+        "אתיופיה",
+        "זכויות אדם",
+        "קונפליקט"
+      ],
+      "published": "Fri, 11 Dec 2026 17:20:13 +0000"
     }
   ],
   "business": [
-    {
-      "title": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87?mod=mw_rss_topstories",
-      "summary": "הפד העלה ריבית בפעם השנייה תוך ארבעה חודשים, וכבר מדברים על עוד שלוש העלאות לפחות עד סוף השנה. המסר ברור: הם לא עוצרים עד שהאינפלציה מתרסקת.\n\nמה שמעניין פה מעבר לכותרת - העלאות ריבית כאלה מייקרות אשראי לכולם. חברות שהתרגלו ללוות בזול יצטרכו לשלם יותר, וזה יכול להכביד על הרווחים. גם שוק הנדל\"ן האמריקאי, שרץ חזק בשנים האחרונות, מרגיש את זה כבר עכשיו במשכנתאות.",
-      "importance": 9,
-      "topics": [
-        "פד",
-        "ריביות",
-        "אינפלציה",
-        "שווקים"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-      "summary": "פרויקט מרכז נתונים של Nscale בוירג'יניה המערבית - שעליו מבוסס חוזה AI של 44.6 מיליארד דולר עם Anthropic - נעצר. החברה, שגובתה על ידי Nvidia, הודיעה על דחיית הבנייה.\n\nזה לא רק בעיה של Nscale. כשפרויקטי תשתית בסקייל הזה נתקעים, זה משפיע על כל שרשרת האספקה - מחברות הציוד ועד לאנרגיה. Anthropic מצדה עלולה להיאלץ לחפש קיבולת ענן חלופית, מה שיכניס את AWS ו-Google Cloud לתמונה.",
-      "importance": 9,
-      "topics": [
-        "AI",
-        "תשתיות",
-        "מימון"
-      ],
-      "tag": "ארה\"ב"
-    },
     {
       "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
       "source": "MarketWatch",
@@ -186,189 +158,175 @@
       "tag": "גלובלי"
     },
     {
-      "title": "Tax Loophole at Center of US ETF Industry to Cost $240 Billion",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "פרצת מס לא מכוונת שמשרתת את תעשיית ה-ETF האמריקאית עומדת לעלות לממשלה 240 מיליארד דולר בחמש שנים - כך לפי הערכה חדשה של גוף דו-פרתי בקונגרס.\n\nהפרצה מאפשרת למשקיעי ETF לדחות מס על רווחי הון בצורה שמשקיעים בקרנות נאמנות רגילות פשוט לא יכולים. זה אחד הסיבות שהכסף זורם לשם. אם הקונגרס יחליט לסגור את זה - זה משנה את המשוואה לתעשייה שמנהלת טריליוני דולרים, ועשוי לשפיע על כל מי שמחזיק ETF בחשבון ההשקעות שלו.",
-      "importance": 8,
-      "topics": [
-        "ETF",
-        "מדיניות מס",
-        "בור כרסומים"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "Broadcom דיווחה על צמיחה של 245% בהכנסות מצ'יפי AI ברבעון האחרון, והחברה צופה שההכנסות הכוללות שלה יכפילו את עצמן. זה לא מספר רגיל - זה אומר שהביקוש לתשתיות AI עדיין בעלייה חדה, וש-NVIDIA לא לבד במשחק הזה.\n\nמה שמעניין פה: Broadcom מתמחה בחיבוריות ורשתות בתוך מרכזי נתונים - כלומר, כשמישהו בונה תשתית AI ענקית, הם כמעט בטוח קונים גם מ-Broadcom. זה הופך אותה לברומטר טוב של כמה רציני ההשקעה בתשתיות AI בפועל.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "סמיקונדוקטור",
-        "שוק טכנולוגיה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
+      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
       "source": "WSJ Markets",
-      "url": "",
-      "summary": "הפד נמצא במצב לא נוח: הכלכלה האמריקאית עדיין חזקה מדי בשביל להוריד ריבית, אבל הידוק נוסף עלול להוביל למיתון. זה הדילמה הקלאסית של \"soft landing\" - לצנן את הצמיחה מבלי לשבור אותה לגמרי.\n\nמה שמעניין פה הוא לא רק הריבית עצמה. כשהפד מתלבט בפומבי, זה משפיע ישירות על שוק האג\"ח, על הדולר, ועל כל חברה שנושאת חוב - כולל הרבה מחברות הטכנולוגיה שנסחרות לפי ציפיות ריבית עתידיות. תשמרו על העיניים בהחלטות הבאות.",
-      "importance": 8,
+      "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
+      "summary": "נתוני האינפלציה שפורסמו אתמול הפתיעו כלפי מעלה - והשוק לא אהב את זה. ה-S&P 500 ירד בחדות כשהמשקיעים עיכלו את המשמעות: הפד כנראה ימשיך להעלות ריביות, אולי יותר ממה שחשבנו.\n\nהפחד האמיתי פה הוא לא האינפלציה עצמה - אלא שהפד ימשיך להדק עד שמשהו יישבר. זה משפיע על כל מי שמחזיק אג\"ח, מניות צמיחה, או נדל\"ן - כי עלות הכסף עולה לכולם.",
+      "importance": 9,
       "topics": [
         "פד",
         "ריבית",
-        "כלכלה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "The Fed Is Set to Finalize Bank Capital Rules Over Rare Dissent",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/the-fed-is-set-to-finalize-bank-capital-rules-over-rare-dissent-3f1e6108?mod=rss_markets_main",
-      "summary": "הפד אישר הקלה משמעותית בדרישות ההון מהבנקים הגדולים בארה\"ב - הבנקים יצטרכו להחזיק פחות כסף בצד כרזרבה למקרי משבר. שלושה נגידים דמוקרטים התנגדו, מה שהפך את זה להצבעה יוצאת דופן.\n\nלמה זה חשוב: כסף שלא יושב כרזרבה אפשר להלוות, להשקיע, לחלק כדיבידנד. זה טוב לרווחיות הבנקים בטווח הקצר. השאלה האמיתית היא מה קורה בירידה הבאה - פחות כרית בולמת.",
-      "importance": 8,
-      "topics": [
-        "בנקים",
-        "רגולציה",
-        "קפיטל"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Is AI finally catching up to Photoshop? Adobe’s weak 2027 revenue outlook sends the stock lower.",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "Adobe ירדה בחדות אחרי שהציגה תחזית הכנסות מאכזבת לשנת 2027. המספרים לא שקרו: קצב הצמיחה מאט, והמשקיעים מפרשים את זה כסימן שהאיום של כלי ה-AI הגנריים על המוצרים שלה - Photoshop, Illustrator ודומיהם - הוא אמיתי.\n\nמה שמעניין פה הוא לא רק Adobe. חברות תוכנה שמוכרות מנויים יקרים על כלים יצירתיים נמצאות כולן באותה נקודת לחץ: המתחרים החדשים לא עולים כמעט כלום למשתמש הקצה. מי שיושב עם מנוי Creative Cloud כדאי שישאל את עצמו למה.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "תוכנה",
-        "תעשייה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "האינפלציה בארה\"ב ירדה בנובמבר ב-0.1%, אבל בחישוב שנתי היא עדיין עומדת על 3.7% - כלומר יקר יותר ממה שהיה לפני שנה. הנתון הזה חשוב כי הפד (הבנק המרכזי האמריקאי) מחכה לראות ירידה משמעותית לפני שיוריד ריבית. כל עוד האינפלציה תקועה מעל 3%, הריבית נשארת גבוהה - מה שמשפיע על שוק המניות, על הדולר, ועל עלות המימון של כל עסק שלווה כסף.",
-      "importance": 8,
-      "topics": [
-        "אינפלציה",
-        "פד",
-        "CPI",
-        "ריבית"
+        "אינפלציה"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "summary": "וול סטריט סגרה את היום הגרוע ביותר שלה מזה יותר מחודש, והסיבה האמיתית מעניינת: הפד מתחיל לחנוק את מימון ה-AI.\n\nחברות טכנולוגיה שגייסו חוב כדי לממן פרויקטי AI מתחילות להרגיש את הלחץ - ריבית גבוהה לאורך זמן הופכת את ה-business case של הרבה פרויקטים לבעייתי. מי שיושפע מזה מעבר לטכנולוגיה: ספקי תשתיות ענן, חברות שבבים וכל מי שבנה תחזיות צמיחה על גל ההשקעות ב-AI.",
+      "importance": 9,
+      "topics": [
+        "פד",
+        "ריבית",
+        "AI",
+        "מימון"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "מאז שהמניה של NVIDIA הגיעה לשיא בינואר, היא מחקה כמעט טריליון דולר משווי השוק שלה - כמעט כל הרווחים שצברה מאז חזרתו של ג'נסן הואנג לתפקיד.\n\nזה לא סתם תיקון טכני. NVIDIA נסחרה לפי מכפילים שמניחים צמיחה מושלמת לנצח, ושוק כזה לא סולח על שום אכזבה. הסנטימנט השתנה - משקיעים מתחילים לשאול שאלות על מתי ה-AI הופך מהשקעה לרווחים אמיתיים.\n\nומי שאולי לא חשבתם עליו: חברות ענן כמו Microsoft, Google ו-Amazon - שהן הלקוחות הכי גדולות של NVIDIA - גם הן ירדו. כשהמנוע מאבד קצת אוויר, כל הרכבת מרגישה את זה.",
+      "importance": 8,
+      "topics": [
+        "מניות",
+        "טק"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Novatek in Talks With China as Europe’s Russian LNG Ban Looms",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "נובאטק, יצואנית הגז הטבעי המנוזל הגדולה של רוסיה, נמצאת במגעים עם קונים סינים על חוזים ארוכי טווח - בדיוק כשאירופה מתכננת לאסור על ייבוא הגז הרוסי בשנה הבאה.\n\nזה לא סתם שינוי לקוח. מדובר בהסטה מסיבית של זרימת אנרגיה גלובלית: גז שנועד לאירופה ימצא את דרכו לאסיה, מה שישפיע על מחירי האנרגיה בשני האזורים. תשתיות LNG אירופאיות, ספינות הובלה וחוזי אנרגיה ארוכי טווח - כולם ירגישו את זה.",
+      "importance": 8,
+      "topics": [
+        "אנרגיה",
+        "סנקציות",
+        "גיאופוליטיקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "המניה של Principal Financial צנחה אחרי שהחברה חשפה מתקפת סייבר שחוסמת אלפי עובדים מגישה לחסכונות הפנסיוניים שלהם (401k).\n\nזה לא סתם פריצה לחברת טכנולוגיה - Principal מנהלת תוכניות פנסיה עבור מאות חברות גדולות, כך שהנזק מתפשט הרבה מעבר אליה. ומה שמדאיג יותר: זה מוכיח שהתשתיות הפיננסיות שמנהלות את כספי הפנסיה האמריקאית הן יעד מועדף - ורגיש מאוד.",
+      "importance": 8,
+      "topics": [
+        "סייבר",
+        "פנסיה",
+        "סיכון"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+      "importance": 9,
+      "topics": [
+        "AI",
+        "OpenAI",
+        "מודלים"
+      ],
+      "published": "2026-12-11T14:00:00-05:00"
+    },
     {
       "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "source": "Ars Technica",
       "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "importance": 8,
+      "importance": 9,
       "topics": [
         "אבטחה",
         "Windows",
-        "NemesIIS"
+        "סייבר"
       ],
       "published": "Thu, 10 Dec 2026 21:02:53 +0000"
     },
     {
-      "title": "אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בשנה; מזהירה לראשונה מהקנסות שבדרך",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/nvidia-jensen-huang-one-dollar-salary/",
-      "summary": "ג'נסן הואנג אמנם חזר לכיסא המנכ\"ל של אנבידיה אחרי סאגת ההתפטרות שהרעידה את עמק הסיליקון, אבל הדוח הרבעוני החדש של החברה מראה שהסיפור רחוק מלהיגמר. בין שכר בסיס מפתיע, חקירות פדרליות שממשיכות להתגלגל וליקויים פנימיים שנחשפו – המספרים שמאחורי הקאמבק מציירים תמונה מורכבת הרבה יותר מהדוחות המרשימים. המחליפה שתקבל עד 20 מיליון דולר NVIDIA פרסמה […] The post אנבידיה מקצצת את השכר של ג'נסן הואנג לדולר בש",
+      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+      "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control systems, as reported earlier by the Associated Press and CNBC. In a post on his blog, researcher Eaton Zveare writes that […]",
       "importance": 8,
       "topics": [
-        "NVIDIA",
-        "הנהלה",
-        "רגולציה"
+        "אבטחה סייבר",
+        "פרטיות",
+        "OpenAI"
       ],
-      "published": "Thu, 10 Dec 2026 08:26:28 +0000"
+      "published": "2026-12-11T11:40:45-05:00"
     },
     {
-      "title": "גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/google-announces-gemini-mini/",
-      "summary": "מהפכת ה-AI תופסת את גוגל שוב ושוב לא מוכנה, כאשר המתחרות שלה קובעות את כיוון השוק, וגוגל מוצאת את עצמה נאלצת להגיב באיחור. זה קרה עם ChatGPT, זה קרה עם שילוב של AI בדפדפנים, ב-Vibe Coding, ועכשיו גם בתחום האייג'נטים. גם הפעם היא מגיבה באיחור עם הטייק שלה על התחום. הכירו את ה-Minis החדשים שלכם. […] The post גוגל חושפת את Mini, האייג'נט המתחרה שלה ל-Muse, Dots ואינסטינקט appeared first on גיקטיים .",
+      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
+      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
       "importance": 8,
-      "topics": [
-        "AI",
-        "Google",
-        "אייג'נטים"
-      ],
-      "published": "Thu, 10 Dec 2026 07:47:10 +0000"
-    },
-    {
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "אתיקה",
-        "Google"
-      ],
-      "published": "Thu, 10 Dec 2026 21:14:59 +0000"
-    },
-    {
-      "title": "FBI data breach exposed personal information of 100,000 people, lawmaker says",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
-      "summary": "Rep. Jamie Raskin accused the FBI director of attempting to cover up a second data breach at the FBI this year.",
-      "importance": 7,
       "topics": [
         "אבטחה",
-        "פריצה",
-        "פרטיות"
+        "פרטיות",
+        "פריצה"
       ],
-      "published": "Thu, 10 Dec 2026 21:09:39 +0000"
+      "published": "Fri, 11 Dec 2026 11:00:59 +0000"
     },
     {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
       "importance": 7,
       "topics": [
-        "Nvidia",
+        "AI",
+        "רגולציה",
+        "אבטחה לאומית"
+      ],
+      "published": "Fri, 11 Dec 2026 16:05:06 +0000"
+    },
+    {
+      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
+      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
+      "importance": 7,
+      "topics": [
+        "רגולציה",
+        "FTC",
+        "צרכנים"
+      ],
+      "published": "Thu, 10 Dec 2026 21:58:08 +0000"
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "importance": 7,
+      "topics": [
+        "NVIDIA",
         "שבבים",
         "רגולציה"
       ],
-      "published": "2026-12-10T16:28:16-05:00"
+      "published": "Thu, 10 Dec 2026 21:20:03 +0000"
     },
     {
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
+      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
       "importance": 7,
       "topics": [
         "AI",
-        "Amazon",
-        "חומרה"
+        "פרטיות",
+        "אבטחה"
       ],
-      "published": "Thu, 10 Dec 2026 19:48:22 +0000"
-    },
-    {
-      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
-      "summary": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
-      "importance": 7,
-      "topics": [
-        "SpaceX",
-        "חלל",
-        "השקעות"
-      ],
-      "published": "Thu, 10 Dec 2026 15:00:00 +0000"
+      "published": "Fri, 11 Dec 2026 18:41:06 +0000"
     }
   ]
 }
