@@ -1,319 +1,99 @@
 {
-  "generated_at": "2026-12-11T19:15:24.453303+00:00",
+  "generated_at": "2026-12-12T17:56:24.226160+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Deadly attacks on Ukraine kill at least 25 including senior military figures",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine's President Volodymyr Zelensky condemns Russia's actions as \"absolutely insane, savage\".",
-      "importance": 9,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "ביטחון"
-      ],
-      "published": "Fri, 11 Dec 2026 18:47:24 GMT"
-    },
-    {
-      "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+      "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
-      "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her remaining time.",
+      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+      "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
       "importance": 8,
       "topics": [
-        "ישראל",
-        "פוליטיקה"
+        "סרביה",
+        "אסון",
+        "פיצוצים"
       ],
-      "published": "Fri, 11 Dec 2026 07:14:30 -0500"
+      "published": "Sat, 12 Dec 2026 04:18:01 -0500"
     },
     {
-      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "ארה״ב",
-        "דיפלומטיה"
-      ],
-      "published": "Fri, 11 Dec 2026 11:40:39 GMT"
-    },
-    {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "ביטחון"
-      ],
-      "published": "Fri, 11 Dec 2026 16:43:48 GMT"
-    },
-    {
-      "title": "Palestinians in Gaza sceptical of change under new PM Eisenkot",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss",
-      "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "פוליטיקה"
-      ],
-      "published": "Fri, 11 Dec 2026 16:54:56 +0000"
-    },
-    {
-      "title": "Indonesia elects new vice president as authorities probe alleged plot",
+      "title": "Will the UN enter the new year without a secretary-general?",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-      "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
+      "summary": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days",
       "importance": 7,
       "topics": [
-        "אינדונזיה",
+        "האו״ם",
+        "דיפלומטיה",
+        "משבר"
+      ],
+      "published": "Sat, 12 Dec 2026 07:40:41 -0500"
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "importance": 7,
+      "topics": [
+        "עזה",
+        "ישראל",
+        "התקפות"
+      ],
+      "published": "Sat, 12 Dec 2026 12:44:39 GMT"
+    },
+    {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "importance": 6,
+      "topics": [
+        "ספרד",
+        "קטלוניה",
         "פוליטיקה"
       ],
-      "published": "Fri, 11 Dec 2026 08:55:39 -0500"
+      "published": "Sat, 12 Dec 2026 09:05:15 -0500"
     },
     {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "importance": 6,
       "topics": [
-        "מונסון",
-        "אסון טבע"
+        "בלגיה",
+        "פוליטיקה",
+        "ממשלה"
       ],
-      "published": "Fri, 11 Dec 2026 17:03:26 GMT"
-    },
-    {
-      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
-      "importance": 7,
-      "topics": [
-        "הודו",
-        "בנגלדש",
-        "דיפלומטיה"
-      ],
-      "published": "Fri, 11 Dec 2026 00:42:04 GMT"
-    },
-    {
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "importance": 7,
-      "topics": [
-        "טכנולוגיה",
-        "ביטחון לאומי",
-        "ארה״ב"
-      ],
-      "published": "Fri, 11 Dec 2026 11:15:53 GMT"
-    },
-    {
-      "title": "Human Rights Watch urges probe into alleged war crimes in Ethiopia’s Tigray",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/11/human-rights-watch-urges-probe-into-alleged-war-crimes-in-ethiopias-tigray?traffic_source=rss",
-      "summary": "Rights group says Ethiopian army's shelling of Alamata and Maichew killed and wounded at least 62 civilians.",
-      "importance": 7,
-      "topics": [
-        "אתיופיה",
-        "זכויות אדם",
-        "קונפליקט"
-      ],
-      "published": "Fri, 11 Dec 2026 17:20:13 +0000"
+      "published": "Sat, 12 Dec 2026 17:15:24 GMT"
     }
   ],
-  "business": [
-    {
-      "title": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-      "summary": "עקומת התשואות האמריקאית מתיישרת שוב - והאזהרה המוכרת מתחילה לחזור לשיח.\n\nכשהפד מעלה ריבית, הוא מייקר את הכסף לטווח קצר. אם ריבית לטווח קצר עולה מעל זו לטווח ארוך, מקבלים היפוך עקומה - וזה היסטורית אחד הסימנים האמינים ביותר למיתון מתקרב. עוד לא שם, אבל הפער מצטמצם.\n\nמי שכדאי לשים אליו לב עכשיו: מניות הבנקים. כשהעקומה שטוחה, הרווחיות שלהם נפגעת - והם לרוב הראשונים לשקף את זה.",
-      "importance": 9,
-      "topics": [
-        "עקומת תשואות",
-        "ריבית",
-        "בנקים",
-        "מיתון"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Nvidia’s China problem: A map through the indictments",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "ה-AI chips של Nvidia הפכו לנושא של חקירה פלילית ממשית. מה שהתחיל כשאלה על לאן הציוד מגיע, הוביל לרוכש שבטים בסינגפור, לרומן עם מרגלת סינית לכאורה, ולסערה פוליטית בוושינגטון ובבייג'ינג שהרעידה את השווקים.\n\nזה לא רק סיפור של Nvidia - זה מה שקורה כשהטכנולוגיה הכי חשובה בעולם כרגע נמצאת בלב של מלחמת ריגול. חברות ציוד שמוכרות לאסיה, ומשתתפות בשרשרת האספקה של AI - שווה לשים לב לאיך הן מתנהלות עם בקרות היצוא.",
-      "importance": 9,
-      "topics": [
-        "בינה מלאכותית",
-        "שבבים",
-        "סחר בין-לאומי"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/wall-street-fears-markets-rally-will-be-collateral-damage-in-fed-inflation-fight-d75e5e31?mod=rss_markets_main",
-      "summary": "נתוני האינפלציה שפורסמו אתמול הפתיעו כלפי מעלה - והשוק לא אהב את זה. ה-S&P 500 ירד בחדות כשהמשקיעים עיכלו את המשמעות: הפד כנראה ימשיך להעלות ריביות, אולי יותר ממה שחשבנו.\n\nהפחד האמיתי פה הוא לא האינפלציה עצמה - אלא שהפד ימשיך להדק עד שמשהו יישבר. זה משפיע על כל מי שמחזיק אג\"ח, מניות צמיחה, או נדל\"ן - כי עלות הכסף עולה לכולם.",
-      "importance": 9,
-      "topics": [
-        "פד",
-        "ריבית",
-        "אינפלציה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-      "summary": "וול סטריט סגרה את היום הגרוע ביותר שלה מזה יותר מחודש, והסיבה האמיתית מעניינת: הפד מתחיל לחנוק את מימון ה-AI.\n\nחברות טכנולוגיה שגייסו חוב כדי לממן פרויקטי AI מתחילות להרגיש את הלחץ - ריבית גבוהה לאורך זמן הופכת את ה-business case של הרבה פרויקטים לבעייתי. מי שיושפע מזה מעבר לטכנולוגיה: ספקי תשתיות ענן, חברות שבבים וכל מי שבנה תחזיות צמיחה על גל ההשקעות ב-AI.",
-      "importance": 9,
-      "topics": [
-        "פד",
-        "ריבית",
-        "AI",
-        "מימון"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "מאז שהמניה של NVIDIA הגיעה לשיא בינואר, היא מחקה כמעט טריליון דולר משווי השוק שלה - כמעט כל הרווחים שצברה מאז חזרתו של ג'נסן הואנג לתפקיד.\n\nזה לא סתם תיקון טכני. NVIDIA נסחרה לפי מכפילים שמניחים צמיחה מושלמת לנצח, ושוק כזה לא סולח על שום אכזבה. הסנטימנט השתנה - משקיעים מתחילים לשאול שאלות על מתי ה-AI הופך מהשקעה לרווחים אמיתיים.\n\nומי שאולי לא חשבתם עליו: חברות ענן כמו Microsoft, Google ו-Amazon - שהן הלקוחות הכי גדולות של NVIDIA - גם הן ירדו. כשהמנוע מאבד קצת אוויר, כל הרכבת מרגישה את זה.",
-      "importance": 8,
-      "topics": [
-        "מניות",
-        "טק"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Novatek in Talks With China as Europe’s Russian LNG Ban Looms",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "נובאטק, יצואנית הגז הטבעי המנוזל הגדולה של רוסיה, נמצאת במגעים עם קונים סינים על חוזים ארוכי טווח - בדיוק כשאירופה מתכננת לאסור על ייבוא הגז הרוסי בשנה הבאה.\n\nזה לא סתם שינוי לקוח. מדובר בהסטה מסיבית של זרימת אנרגיה גלובלית: גז שנועד לאירופה ימצא את דרכו לאסיה, מה שישפיע על מחירי האנרגיה בשני האזורים. תשתיות LNG אירופאיות, ספינות הובלה וחוזי אנרגיה ארוכי טווח - כולם ירגישו את זה.",
-      "importance": 8,
-      "topics": [
-        "אנרגיה",
-        "סנקציות",
-        "גיאופוליטיקה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Principal Financial stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "המניה של Principal Financial צנחה אחרי שהחברה חשפה מתקפת סייבר שחוסמת אלפי עובדים מגישה לחסכונות הפנסיוניים שלהם (401k).\n\nזה לא סתם פריצה לחברת טכנולוגיה - Principal מנהלת תוכניות פנסיה עבור מאות חברות גדולות, כך שהנזק מתפשט הרבה מעבר אליה. ומה שמדאיג יותר: זה מוכיח שהתשתיות הפיננסיות שמנהלות את כספי הפנסיה האמריקאית הן יעד מועדף - ורגיש מאוד.",
-      "importance": 8,
-      "topics": [
-        "סייבר",
-        "פנסיה",
-        "סיכון"
-      ],
-      "tag": "ארה\"ב"
-    }
-  ],
+  "business": [],
   "tech": [
     {
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "title": "Ledger tells Taproot users to move funds",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
-      "importance": 9,
-      "topics": [
-        "AI",
-        "OpenAI",
-        "מודלים"
-      ],
-      "published": "2026-12-11T14:00:00-05:00"
-    },
-    {
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "importance": 9,
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account […]",
+      "importance": 7,
       "topics": [
         "אבטחה",
-        "Windows",
-        "סייבר"
+        "קריפטו"
       ],
-      "published": "Thu, 10 Dec 2026 21:02:53 +0000"
+      "published": "2026-12-12T12:20:14-05:00"
     },
     {
-      "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
-      "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control systems, as reported earlier by the Associated Press and CNBC. In a post on his blog, researcher Eaton Zveare writes that […]",
-      "importance": 8,
-      "topics": [
-        "אבטחה סייבר",
-        "פרטיות",
-        "OpenAI"
-      ],
-      "published": "2026-12-11T11:40:45-05:00"
-    },
-    {
-      "title": "The passport data of world leaders was exposed by flaws in border systems",
+      "title": "Discord is ditching Electron for a new Rust-based client",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-      "summary": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
-      "importance": 8,
-      "topics": [
-        "אבטחה",
-        "פרטיות",
-        "פריצה"
-      ],
-      "published": "Fri, 11 Dec 2026 11:00:59 +0000"
-    },
-    {
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
       "importance": 7,
       "topics": [
-        "AI",
-        "רגולציה",
-        "אבטחה לאומית"
+        "Discord",
+        "Rust",
+        "פיתוח תוכנה"
       ],
-      "published": "Fri, 11 Dec 2026 16:05:06 +0000"
-    },
-    {
-      "title": "Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-      "summary": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
-        "FTC",
-        "צרכנים"
-      ],
-      "published": "Thu, 10 Dec 2026 21:58:08 +0000"
-    },
-    {
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "שבבים",
-        "רגולציה"
-      ],
-      "published": "Thu, 10 Dec 2026 21:20:03 +0000"
+      "published": "Fri, 11 Dec 2026 22:24:07 +0000"
     },
     {
       "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
@@ -324,9 +104,61 @@
       "topics": [
         "AI",
         "פרטיות",
-        "אבטחה"
+        "myQ"
       ],
       "published": "Fri, 11 Dec 2026 18:41:06 +0000"
+    },
+    {
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "אבטחה",
+        "סייבר"
+      ],
+      "published": "Sat, 12 Dec 2026 13:00:00 +0000"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "OpenAI",
+        "סביבה"
+      ],
+      "published": "2026-12-12T12:24:57-05:00"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "Google",
+        "זיהוי תוכן"
+      ],
+      "published": "2026-12-11T18:13:05-05:00"
+    },
+    {
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "אבטחה",
+        "WhatsApp"
+      ],
+      "published": "Sat, 12 Dec 2026 10:30:00 +0000"
     }
   ]
 }
