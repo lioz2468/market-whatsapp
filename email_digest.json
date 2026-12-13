@@ -1,152 +1,258 @@
 {
-  "generated_at": "2026-12-13T06:45:03.552872+00:00",
+  "generated_at": "2026-12-13T17:18:44.162748+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "title": "As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril",
+      "summary": "Russia's escalating missile and jet-powered drone strikes on central Kyiv have made life dangerously unpredictable for residents of the Ukrainian capital, including diplomats whose embassies were damaged by attacks.",
+      "importance": 8,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
+        "מלחמה"
+      ],
+      "published": "Sat, 12 Dec 2026 17:35:46 -0500"
+    },
+    {
+      "title": "Protest against Israel's new government leads to arrests",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+      "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's departure.",
       "importance": 7,
       "topics": [
+        "ישראל",
+        "פוליטיקה",
+        "מחאה"
+      ],
+      "published": "Sun, 13 Dec 2026 06:52:27 -0500"
+    },
+    {
+      "title": "Massive explosion rips through Serbian sky early Saturday morning",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+      "summary": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+      "importance": 7,
+      "topics": [
+        "סרביה",
+        "בטחון",
+        "פיצוץ"
+      ],
+      "published": "Sat, 12 Dec 2026 18:15:10 -0500"
+    },
+    {
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "importance": 7,
+      "topics": [
+        "סרביה",
+        "אסון",
+        "פיצוץ"
+      ],
+      "published": "Sun, 13 Dec 2026 10:38:08 GMT"
+    },
+    {
+      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza?traffic_source=rss",
+      "summary": "Three Palestinians killed in a strike on a tent as Israeli attacks continue despite a year-old 'ceasefire'.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
         "עזה",
-        "ישראל",
-        "סכסוך"
+        "קונפליקט"
       ],
-      "published": "Sat, 12 Dec 2026 12:44:39 GMT"
+      "published": "Sun, 13 Dec 2026 16:07:42 +0000"
     },
     {
-      "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+      "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
-      "summary": "It is now clear that whatever concessions Palestinians make they will not be allowed access to power in Israel.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+      "summary": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
       "importance": 7,
       "topics": [
         "ישראל",
-        "פלסטינים",
-        "פוליטיקה"
+        "עזה",
+        "גיאופוליטיקה"
       ],
-      "published": "Sun, 13 Dec 2026 06:24:40 +0000"
+      "published": "Sun, 13 Dec 2026 15:35:31 +0000"
     },
     {
-      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
-      "summary": "The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.",
-      "importance": 7,
-      "topics": [
-        "האיטי",
-        "ביטחון",
-        "אל סלוודור"
-      ],
-      "published": "Sun, 13 Dec 2026 04:18:59 +0000"
-    },
-    {
-      "title": "נשק, חשמל ומזון לשנים: מנהרת חיזבאללה שנחשפה בסלוקי - והאו\"ם ש\"עצם עיניים\"",
+      "title": "שליח טראמפ מקווה לשינוי תחת איזנקוט: \"הזדמנות לפיוס עם טורקיה וסוריה\"",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14987920",
-      "summary": "בעומק השטח הלבנוני, בסבך ההררי של ואדי סלוקי, חשפו לוחמי כפיר מנהרה באורך 70 מטר שנועדה לשהייה ממושכת של מחבלים - והייתה לפי ההערכות פעילה גם ב-2025. בשיחות עם ynet משחזרים המפקדים את הגילוי המפתיע ואת המבצע המורכב להשמדת התוואי, ומגיבים לדוח האו\"ם: \"נתנו פרס לחיזבאללה\"",
+      "url": "https://www.ynet.co.il/news/article/rjoflmnx7x",
+      "summary": "בשיחה עם ynet מספר השליח המיוחד של טראמפ למזה\"ת, טום ברק, כי בכוונת הבית הלבן \"ליזום מהלכים\" - על אף הגינויים מאנקרה שלא פסקו חרף הקמת ממשלה חדשה בישראל. \"זה עשוי להיות הזמן הנכון להוריד את הטמפרטורות\", אמר ברק, שמשמש כשגריר בטורקיה וכשליח לדמשק ובגדד: \"נדפוק על כל דלת\"",
       "importance": 7,
       "topics": [
-        "לבנון",
-        "חיזבאללה",
-        "ביטחון"
+        "מזה\"ע",
+        "דיפלומטיה",
+        "ישראל"
       ],
-      "published": "Sun, 13 Dec 2026 06:25:33 +0200"
+      "published": "Sun, 13 Dec 2026 18:39:57 +0200"
     },
     {
-      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "title": "UNRWA's interim chief fights to keep the agency alive",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+      "summary": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
+      "importance": 6,
+      "topics": [
+        "פלסטינים",
+        "אומ\"ם",
+        "מזרח תיכון"
+      ],
+      "published": "Sun, 13 Dec 2026 07:15:46 -0500"
+    },
+    {
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
       "importance": 6,
       "topics": [
-        "ספרד",
-        "קטלוניה",
-        "פוליטיקה"
+        "סחר",
+        "קנדה",
+        "הודו"
       ],
-      "published": "Sat, 12 Dec 2026 13:56:31 GMT"
+      "published": "Sun, 13 Dec 2026 03:36:30 GMT"
     },
     {
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
       "importance": 6,
       "topics": [
-        "ארה\"ב",
-        "אלימות",
-        "הפליה דתית"
+        "הגירה",
+        "ארצות-הברית",
+        "זכויות אדם"
       ],
-      "published": "Sat, 12 Dec 2026 14:21:38 GMT"
-    },
-    {
-      "title": "Senate passes funding bill to avert US government shutdown",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-      "importance": 6,
-      "topics": [
-        "ארה\"ב",
-        "פוליטיקה",
-        "תקציב"
-      ],
-      "published": "Sat, 12 Dec 2026 18:35:31 GMT"
-    },
-    {
-      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-      "summary": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
-      "importance": 6,
-      "topics": [
-        "לבנון",
-        "חזבאללה",
-        "הפגנות"
-      ],
-      "published": "Sun, 13 Dec 2026 06:25:30 +0000"
-    },
-    {
-      "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
-      "summary": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
-      "importance": 6,
-      "topics": [
-        "ארה\"ב",
-        "ישראל",
-        "פלסטינים"
-      ],
-      "published": "Sun, 13 Dec 2026 06:06:10 +0000"
-    },
-    {
-      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
-      "summary": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.",
-      "importance": 6,
-      "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "נתניהו"
-      ],
-      "published": "Sun, 13 Dec 2026 02:51:10 +0000"
+      "published": "Sun, 13 Dec 2026 04:13:21 GMT"
     }
   ],
-  "business": [],
+  "business": [
+    {
+      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "מחירי הנפט צנחו כמעט 4% ביום שישי - הירידה החדה ביותר מזה כמה שבועות. הסיבה: התפתחויות פוליטיות בארה\"ב ובישראל שמעלות תקוות להרגעה מול איראן.\n\nכשהנפט יורד בחדות כזו על רקע גיאופוליטי, זה משפיע הרבה מעבר לתחנות הדלק. חברות שילוח, חברות תעופה וכל מי שעלויות האנרגיה הן חלק גדול מהוצאותיו - כולם נושמים לרווחה. מנגד, מניות של חברות אנרגיה ומדינות מייצאות נפט ספגו היום מכה.",
+      "importance": 8,
+      "topics": [
+        "אנרגיה",
+        "ראי עגום",
+        "גיאופוליטיקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "מחשבים קוונטיים יכולים לשבור את ההצפנה שמגינה על כמעט כל דבר דיגיטלי היום - בנקאות, תקשורת, תשתיות. זה לא מחר, אבל מספיק קרוב שחברות גדולות כבר משדרגות את ההגנות שלהן עכשיו.\n\nמה שמעניין פה: הגל הבא בסייבר לא יהיה על אנטי-וירוס משופר - הוא יהיה על הצפנה עמידה לקוונטום. תחום שלם נמצא בראשית הדרך, עם כסף מוסדי שמתחיל לזרום לחברות שעובדות על הפתרונות האלה.",
+      "importance": 8,
+      "topics": [
+        "קוונטום",
+        "אבטחה דיגיטלית",
+        "טכנולוגיה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
+      "summary": "הפער בין מניות ה\"ערך\" הקלאסיות למניות הצמיחה הגבוהה הוא הגדול ביותר מאז שנת 2000. לא עדכון שגרתי - זו תזוזה של ממש בתיאבון הסיכון של המשקיעים.\n\nכשהכסף יוצא מהטכנולוגיה ונכנס לחברות \"משעממות\" - בנקים, אנרגיה, תעשייה - זה בדרך כלל מסמן שינוי מחשבה רחב יותר לגבי הכלכלה. מה שמעניין: חברות שסבלו שנים מהצל של הטכנולוגיה עשויות להיות הנהנות העיקריות - ולא רק בארה\"ב.",
+      "importance": 8,
+      "topics": [
+        "שוק מניות",
+        "בינה מלאכותית",
+        "זרימת הון",
+        "value stocks"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "שבוע סוער בשווקי החשמל האירופאי - ותחזית האנרגיה מתחדשת פשוט לא התאימה למציאות. הפערים בין תחזיות הרוח והסולארי לביצוע בפועל היו גדולים בצורה חריגה, ובחורף זה לא עניין טכני - זה עניין של מחירים שיכולים להזנק תוך שעות.\n\nמה שחשוב להבין: כשהתחזיות מחטיאות, הרשתות צריכות להסתמך על ייצור גז מהיר - ומחירי הגז מגיבים בהתאם. זה משפיע ישירות על חשמל, חימום ועלויות ייצור תעשייתי - הרחק מעבר לשוק האנרגיה עצמו.",
+      "importance": 8,
+      "topics": [
+        "אנרגיה",
+        "שינוי אקלים",
+        "אירופה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Elbit in line for slice of €8b German munitions orders",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "גרמניה מכינה חבילת רכש ביטחוני של 8 מיליארד אירו, וחלק ממנה אמור להגיע לאלביט סיסטמס - על רקשות EXTRA-S שהחברה מייצרת.\n\nזה לא מקרי. מאז תחילת המלחמה באוקראינה, הצבא הגרמני (Bundeswehr) בנייד מחדש את עצמו ברצינות, ומחפש ספקים שיכולים לספק כמויות גדולות. אלביט נמצאת ברשימה.\n\nההשפעה העקיפה: חברות ביטחון אירופאיות שמתחרות על אותם תקציבים, וגם תעשיות ישראליות נוספות שנסחרות בתל אביב - כולן עלולות לראות בזה טריגר לתמחור מחדש של הסקטור.",
+      "importance": 8,
+      "topics": [
+        "הגנה",
+        "גרמניה",
+        "אלביט"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Treasury stunned by coalition military spending pact",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "תקציב הביטחון עומד לקפוץ ל-185 מיליארד שקל בשנה - נתון שהפיל את הלסת של אנשי האוצר. ההסכם שחתמו ראש הממשלה והשר לימן מייצר בעיה פיסקלית אמיתית: כשההוצאה הביטחונית גדלה בקפיצה כזו, משהו אחר צריך לסגת - רפורמות, השקעות, או יעדי הגירעון. זה לא רק תקציב ביטחון, זה סיגנל למשקיעים לגבי יציבות פיסקלית, ומכאן - גם לריבית ולשקל.",
+      "importance": 8,
+      "topics": [
+        "תקציב",
+        "הוצאות הגנה",
+        "מדיניות פיסקלית"
+      ],
+      "tag": "ישראל"
+    }
+  ],
   "tech": [
     {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "importance": 7,
+      "importance": 8,
       "topics": [
         "AI",
-        "בטיחות",
-        "רגולציה"
+        "OpenAI",
+        "Anthropic"
       ],
       "published": "Sat, 12 Dec 2026 18:00:00 +0000"
+    },
+    {
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "importance": 8,
+      "topics": [
+        "Google",
+        "AI",
+        "ראיית מחשב"
+      ],
+      "published": "Sun, 13 Dec 2026 11:30:00 +0000"
+    },
+    {
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "importance": 7,
+      "topics": [
+        "OpenAI",
+        "AI",
+        "סביבה"
+      ],
+      "published": "2026-12-12T12:24:57-05:00"
     },
     {
       "title": "Ledger tells Taproot users to move funds",
@@ -157,9 +263,35 @@
       "topics": [
         "אבטחה",
         "קריפטו",
-        "פריצה"
+        "Ledger"
       ],
       "published": "2026-12-12T12:20:14-05:00"
+    },
+    {
+      "title": "רשות התחרות דורשת צו מניעה נגד חסימת אינסטינקט בישראל",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/competition-authrotity-seeks-to-block-whatsapp-move-against-instinct/",
+      "summary": "רשות התחרות הודיעה הבוקר (א') כי תפעל להגשת צו מניעה בהול, כדי למנוע ממטא לחסום בישראל את Instinct בוואטסאפ. נזכיר שהבוקר קיבלו משתמשים בישראל הודעה על כך שהתמיכה בוואטסאפ בחשבון שלהם תסתיים מחר, 14 בדצמבר, והציעה להם מעבר לערוצים אחרים כמו טלגרם, סיגנל, iMessage והאפליקציה החדשה של אינסטינקט. לקראת החסימה של מטא, השיקה אינסטינקט בימים […] The post רשות התחרות דורשת צו מניעה נגד חסימת אינסטינקט בי",
+      "importance": 7,
+      "topics": [
+        "אנטי-טראסט",
+        "Meta",
+        "רגולציה"
+      ],
+      "published": "Sun, 13 Dec 2026 08:44:36 +0000"
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "סייבר סיקיוריטי",
+        "מחקר"
+      ],
+      "published": "Sun, 13 Dec 2026 15:00:00 +0000"
     },
     {
       "title": "Researchers derailed AI cyberattacks with video games",
@@ -169,36 +301,23 @@
       "importance": 6,
       "topics": [
         "AI",
-        "אבטחה",
+        "אבטחה סייבר",
         "מחקר"
       ],
       "published": "2026-12-12T14:13:02-05:00"
     },
     {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "title": "רשות הפרטיות מזהירה: משקפיים חכמים הם \"אסון\" שעלול להיגמר בכלא",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/israel-privacy-authority-warns-against-smart-glasses/",
+      "summary": "אם תכננתם להתחדש בזוג משקפיים חכמים כמו Ray Ban Meta, שרק לאחרונה הושקו רשמית בישראל, שימו לב: הרשות להגנת הפרטיות במשרד המשפטים פרסמה עמדה רשמית וחריפה, ומזהירה שהגאדג'ט עלול להפוך לכלי מעקב חשאי אחרי אנשים תמימים ומזהירה מעבירות שדינן מאסר. הנורה הקטנה לא מספיקה על פי הרשות להגנת הפרטיות, הבעיה המרכזית היא שהמשקפיים החכמים האלו […] The post רשות הפרטיות מזהירה: משקפיים חכמים הם \"אסון\" שעלול להיג",
       "importance": 6,
       "topics": [
-        "AI",
-        "סביבה",
-        "OpenAI"
+        "רגולציה",
+        "פרטיות",
+        "משקפיים חכמים"
       ],
-      "published": "2026-12-12T12:24:57-05:00"
-    },
-    {
-      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "אבטחה סייבר",
-        "Meta"
-      ],
-      "published": "Sat, 12 Dec 2026 10:30:00 +0000"
+      "published": "Sun, 13 Dec 2026 10:00:42 +0000"
     }
   ]
 }
