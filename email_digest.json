@@ -1,33 +1,7 @@
 {
-  "generated_at": "2026-12-12T17:56:24.226160+00:00",
+  "generated_at": "2026-12-13T06:45:03.552872+00:00",
   "lookback_hours": 24,
   "world": [
-    {
-      "title": "Huge blast at Serbian explosives factory kills at least 11 and injures over 1,700",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-      "summary": "A massive explosion at an explosives factory near Serbia's capital has caused fatalities, injured more than 1,700, damaged houses and forced evacuations.",
-      "importance": 8,
-      "topics": [
-        "סרביה",
-        "אסון",
-        "פיצוצים"
-      ],
-      "published": "Sat, 12 Dec 2026 04:18:01 -0500"
-    },
-    {
-      "title": "Will the UN enter the new year without a secretary-general?",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general",
-      "summary": "Will the Security Council finally agree on who should be the next Secretary General or will the world body be leaderless in the new year? That's the question many UN watchers are asking these days",
-      "importance": 7,
-      "topics": [
-        "האו״ם",
-        "דיפלומטיה",
-        "משבר"
-      ],
-      "published": "Sat, 12 Dec 2026 07:40:41 -0500"
-    },
     {
       "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
       "source": "BBC World",
@@ -37,39 +11,143 @@
       "topics": [
         "עזה",
         "ישראל",
-        "התקפות"
+        "סכסוך"
       ],
       "published": "Sat, 12 Dec 2026 12:44:39 GMT"
     },
     {
-      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-      "summary": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
+      "title": "Israel’s new government seals the exclusion of Palestinian citizens",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss",
+      "summary": "It is now clear that whatever concessions Palestinians make they will not be allowed access to power in Israel.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "פלסטינים",
+        "פוליטיקה"
+      ],
+      "published": "Sun, 13 Dec 2026 06:24:40 +0000"
+    },
+    {
+      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+      "summary": "The mass exodus begins days after troops from El Salvador landed in Carrefour to oust gangs controlling the city.",
+      "importance": 7,
+      "topics": [
+        "האיטי",
+        "ביטחון",
+        "אל סלוודור"
+      ],
+      "published": "Sun, 13 Dec 2026 04:18:59 +0000"
+    },
+    {
+      "title": "נשק, חשמל ומזון לשנים: מנהרת חיזבאללה שנחשפה בסלוקי - והאו\"ם ש\"עצם עיניים\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/yokra14987920",
+      "summary": "בעומק השטח הלבנוני, בסבך ההררי של ואדי סלוקי, חשפו לוחמי כפיר מנהרה באורך 70 מטר שנועדה לשהייה ממושכת של מחבלים - והייתה לפי ההערכות פעילה גם ב-2025. בשיחות עם ynet משחזרים המפקדים את הגילוי המפתיע ואת המבצע המורכב להשמדת התוואי, ומגיבים לדוח האו\"ם: \"נתנו פרס לחיזבאללה\"",
+      "importance": 7,
+      "topics": [
+        "לבנון",
+        "חיזבאללה",
+        "ביטחון"
+      ],
+      "published": "Sun, 13 Dec 2026 06:25:33 +0200"
+    },
+    {
+      "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017.",
       "importance": 6,
       "topics": [
         "ספרד",
         "קטלוניה",
         "פוליטיקה"
       ],
-      "published": "Sat, 12 Dec 2026 09:05:15 -0500"
+      "published": "Sat, 12 Dec 2026 13:56:31 GMT"
     },
     {
-      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
       "importance": 6,
       "topics": [
-        "בלגיה",
-        "פוליטיקה",
-        "ממשלה"
+        "ארה\"ב",
+        "אלימות",
+        "הפליה דתית"
       ],
-      "published": "Sat, 12 Dec 2026 17:15:24 GMT"
+      "published": "Sat, 12 Dec 2026 14:21:38 GMT"
+    },
+    {
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
+      "importance": 6,
+      "topics": [
+        "ארה\"ב",
+        "פוליטיקה",
+        "תקציב"
+      ],
+      "published": "Sat, 12 Dec 2026 18:35:31 GMT"
+    },
+    {
+      "title": "Hezbollah supporters protest in Lebanon for 12th straight day",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
+      "summary": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
+      "importance": 6,
+      "topics": [
+        "לבנון",
+        "חזבאללה",
+        "הפגנות"
+      ],
+      "published": "Sun, 13 Dec 2026 06:25:30 +0000"
+    },
+    {
+      "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
+      "summary": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
+      "importance": 6,
+      "topics": [
+        "ארה\"ב",
+        "ישראל",
+        "פלסטינים"
+      ],
+      "published": "Sun, 13 Dec 2026 06:06:10 +0000"
+    },
+    {
+      "title": "Protests in Israel as Netanyahu rallies supporters against Eisenkot",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/protests-in-israel-as-netanyahu-rallies-supporters-against-eisenkot?traffic_source=rss",
+      "summary": "Thousands of Israelis took to the streets of Tel Aviv to protest Gadi Eisenkot’s government.",
+      "importance": 6,
+      "topics": [
+        "ישראל",
+        "פוליטיקה",
+        "נתניהו"
+      ],
+      "published": "Sun, 13 Dec 2026 02:51:10 +0000"
     }
   ],
   "business": [],
   "tech": [
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "בטיחות",
+        "רגולציה"
+      ],
+      "published": "Sat, 12 Dec 2026 18:00:00 +0000"
+    },
     {
       "title": "Ledger tells Taproot users to move funds",
       "source": "The Verge",
@@ -78,48 +156,23 @@
       "importance": 7,
       "topics": [
         "אבטחה",
-        "קריפטו"
+        "קריפטו",
+        "פריצה"
       ],
       "published": "2026-12-12T12:20:14-05:00"
     },
     {
-      "title": "Discord is ditching Electron for a new Rust-based client",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
-      "summary": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-      "importance": 7,
-      "topics": [
-        "Discord",
-        "Rust",
-        "פיתוח תוכנה"
-      ],
-      "published": "Fri, 11 Dec 2026 22:24:07 +0000"
-    },
-    {
-      "title": "myQ revises terms of service after seeking “irrevocable” rights to users’ footage",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "summary": "Previous terms forced users to allow their footage to be used for AI training.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "פרטיות",
-        "myQ"
-      ],
-      "published": "Fri, 11 Dec 2026 18:41:06 +0000"
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "importance": 7,
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "importance": 6,
       "topics": [
         "AI",
         "אבטחה",
-        "סייבר"
+        "מחקר"
       ],
-      "published": "Sat, 12 Dec 2026 13:00:00 +0000"
+      "published": "2026-12-12T14:13:02-05:00"
     },
     {
       "title": "OpenAI’s new water and power numbers are missing the big picture",
@@ -129,23 +182,10 @@
       "importance": 6,
       "topics": [
         "AI",
-        "OpenAI",
-        "סביבה"
+        "סביבה",
+        "OpenAI"
       ],
       "published": "2026-12-12T12:24:57-05:00"
-    },
-    {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "Google",
-        "זיהוי תוכן"
-      ],
-      "published": "2026-12-11T18:13:05-05:00"
     },
     {
       "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
@@ -155,8 +195,8 @@
       "importance": 6,
       "topics": [
         "AI",
-        "אבטחה",
-        "WhatsApp"
+        "אבטחה סייבר",
+        "Meta"
       ],
       "published": "Sat, 12 Dec 2026 10:30:00 +0000"
     }
