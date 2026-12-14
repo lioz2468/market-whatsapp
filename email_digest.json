@@ -1,215 +1,152 @@
 {
-  "generated_at": "2026-12-14T06:44:59.017591+00:00",
+  "generated_at": "2026-12-14T18:54:25.531464+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+      "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
-      "summary": "The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.",
-      "importance": 7,
-      "topics": [
-        "מדיניות אמריקאית",
-        "G20",
-        "גלובליזם"
-      ],
-      "published": "Sun, 13 Dec 2026 17:01:49 -0500"
-    },
-    {
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "importance": 7,
-      "topics": [
-        "סרביה",
-        "אסון",
-        "פיצוץ"
-      ],
-      "published": "Sun, 13 Dec 2026 20:59:41 GMT"
-    },
-    {
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+      "summary": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
       "importance": 7,
       "topics": [
         "ישראל",
-        "פלסטינים",
-        "דיפלומטיה"
+        "7 באוקטובר",
+        "כשלי מודיעין"
       ],
-      "published": "Sun, 13 Dec 2026 18:45:13 GMT"
+      "published": "Mon, 14 Dec 2026 07:42:40 -0500"
     },
     {
-      "title": "Iran claims drone attack on Kuwaiti airbase",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-      "summary": "Iran's IRGC says Kuwait's Ali ⁠Al Salem airbase is used to guide US drones.",
-      "importance": 7,
-      "topics": [
-        "איראן",
-        "קוואיט",
-        "ביטחון"
-      ],
-      "published": "Mon, 14 Dec 2026 05:35:32 +0000"
-    },
-    {
-      "title": "Death tolls rises after earthquake hits northwest China",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-      "summary": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.",
+      "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "summary": "State media are reporting that a strong earthquake has struck a rural area of northwestern China, killing at least 62 people and injuring more than 120.",
       "importance": 7,
       "topics": [
         "סין",
+        "רעידת אדמה",
         "אסון טבע"
       ],
-      "published": "Mon, 14 Dec 2026 05:17:33 +0000"
+      "published": "Mon, 14 Dec 2026 01:46:24 -0500"
     },
     {
-      "title": "Earthquake in northwest China kills at least 61",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-      "summary": "The quake in Gansu kills 59 in the province and two more in the neighbouring region of Ningxia, state media report.",
-      "importance": 7,
-      "topics": [
-        "אסון טבע",
-        "סין"
-      ],
-      "published": "Mon, 14 Dec 2026 03:02:15 +0000"
-    },
-    {
-      "title": "מבנים שלמים קרסו, חילוצים תחת שלג כבד: לפחות 61 הרוגים ברעידת אדמה בסין",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sje1meteml",
-      "summary": "לפחות 88 בני אדם נפצעו ברעידת האדמה, שהכתה בצפון-מערב המדינה. צוותי חילוץ תועדו תרים אחר אנשים הלכודים בהריסות בשלג ובטמפרטורות קפואות. הנשיא שי: \"לפעול במלוא הכוח\"",
-      "importance": 7,
-      "topics": [
-        "סין",
-        "אסון טבע",
-        "רעידת אדמה"
-      ],
-      "published": "Mon, 14 Dec 2026 06:52:47 +0200"
-    },
-    {
-      "title": "טראמפ: \"תחת ממשלת איזנקוט הסיכויים שסעודיה תצטרף להסכמי אברהם טובים יותר\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/r1hq9jaxmx",
-      "summary": "בפגישה עם שר ההגנה הסעודי טראמפ אמר כי ריאד תצטרף \"בזמן הנכון\", כלשונו. \"כולן יבואו בעקבותיה\", טען הנשיא. חתנו קושנר הדגיש: \"רוצים שלום? תתחילו בכינון יחסים\". הוא התייחס גם לאיראן - ולרה\"מ גדי איזנקוט: \"הגישה שלו דומה לזו של ביבי\". והאם ימנה את בתו לשגרירה באו\"ם? הוא לא שלל, כך היא הגיבה",
-      "importance": 7,
-      "topics": [
-        "דיפלומטיה",
-        "סעודיה",
-        "הסכמי אברהם"
-      ],
-      "published": "Mon, 14 Dec 2026 06:24:54 +0200"
-    },
-    {
-      "title": "UNRWA's interim chief fights to keep the agency alive",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
-      "summary": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
-      "importance": 6,
-      "topics": [
-        "UNRWA",
-        "פלסטינים",
-        "מדיניות בינלאומית"
-      ],
-      "published": "Sun, 13 Dec 2026 07:15:46 -0500"
-    },
-    {
-      "title": "Burnham will call out Putin if he joins G20 via video",
+      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "importance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+      "importance": 7,
+      "topics": [
+        "רוסיה",
+        "אוקראינה",
+        "G20"
+      ],
+      "published": "Mon, 14 Dec 2026 18:17:42 GMT"
+    },
+    {
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "importance": 7,
+      "topics": [
+        "הודו",
+        "אסון",
+        "חירום"
+      ],
+      "published": "Mon, 14 Dec 2026 06:57:45 GMT"
+    },
+    {
+      "title": "Trump to host new Israeli PM in Florida next week",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "ארה״ב",
+        "דיפלומטיה"
+      ],
+      "published": "Mon, 14 Dec 2026 05:17:58 GMT"
+    },
+    {
+      "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
+      "importance": 7,
+      "topics": [
+        "רוסיה",
+        "אירופה",
+        "הכרעה היברידית"
+      ],
+      "published": "Mon, 14 Dec 2026 12:36:25 GMT"
+    },
+    {
+      "title": "Israel’s new prime minister announces October 7 investigation",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+      "summary": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "קומיסיית חקירה",
+        "7 באוקטובר"
+      ],
+      "published": "Mon, 14 Dec 2026 16:02:31 +0000"
+    },
+    {
+      "title": "Russia agrees additional holiday pause in hostilities against Ukraine",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss",
+      "summary": "Moscow adds third holiday 'ceasefire' as US-backed pauses continue, but peace efforts remain stalled.",
+      "importance": 7,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "דיפלומטיה"
+        "הפוגה"
       ],
-      "published": "Mon, 14 Dec 2026 01:18:38 GMT"
+      "published": "Mon, 14 Dec 2026 15:31:27 +0000"
+    },
+    {
+      "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+      "summary": "Spate of fires and explosions at European arms factories raises concerns over sabotage.",
+      "importance": 7,
+      "topics": [
+        "אירופה",
+        "אבטחה",
+        "נשקים"
+      ],
+      "published": "Mon, 14 Dec 2026 14:16:43 +0000"
+    },
+    {
+      "title": "\"הצעד האחרון לפני מו\"מ על החוזה\": ארה\"ב בדרך למכירת 48 מטוסי F-35 לסעודיה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/rk4t1stgql",
+      "summary": "בבלומברג דווח כי סעודיה תפתח במו\"מ מול יצרנית המטוסים לוקהיד-מרטין על עסקה בשווי של כ-24 מיליארד דולרים - בצל ההתנגדות בישראל למכירה",
+      "importance": 7,
+      "topics": [
+        "סעודיה",
+        "ארה\"ב",
+        "הנשק"
+      ],
+      "published": "Mon, 14 Dec 2026 19:08:58 +0200"
     }
   ],
   "business": [
     {
-      "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
       "source": "CNBC Top News",
-      "url": "",
-      "summary": "מחירי הנפט צנחו כמעט 4% ביום שישי - הירידה החדה ביותר מזה כמה שבועות. הסיבה: התפתחויות פוליטיות בארה\"ב ובישראל שמעלות תקוות להרגעה מול איראן.\n\nכשהנפט יורד בחדות כזו על רקע גיאופוליטי, זה משפיע הרבה מעבר לתחנות הדלק. חברות שילוח, חברות תעופה וכל מי שעלויות האנרגיה הן חלק גדול מהוצאותיו - כולם נושמים לרווחה. מנגד, מניות של חברות אנרגיה ומדינות מייצאות נפט ספגו היום מכה.",
-      "importance": 8,
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "summary": "ASML נמצאת בלב מאבק דיפלומטי שיכול לשנות את שרשרת האספקה של ה-AI.\n\nראש ממשלת הולנד עומד ללחוץ על טראמפ ב-G20 בניו אורלינס נגד הרחבת מגבלות הייצוא האמריקאיות על מכירות ASML לסין. מדובר בחברה שמייצרת את המכונות שבלעדיהן אי אפשר לייצר שבבים מתקדמים - כולל אלה שנמצאים בבסיס של כל תשתית ה-AI.\n\nאם המגבלות יורחבו, זה לא יפגע רק ב-ASML - NVIDIA, TSMC וכל מי שמסתמך על ייצור שבבים עתידי ירגישו את זה. שווה לעקוב.",
+      "importance": 9,
       "topics": [
-        "אנרגיה",
-        "ראי עגום",
+        "רגולציה",
+        "ייצוא",
+        "AI",
         "גיאופוליטיקה"
       ],
       "tag": "גלובלי"
-    },
-    {
-      "title": "Quantumania: How quantum computers work and why they could threaten digital security",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "מחשבים קוונטיים יכולים לשבור את ההצפנה שמגינה על כמעט כל דבר דיגיטלי היום - בנקאות, תקשורת, תשתיות. זה לא מחר, אבל מספיק קרוב שחברות גדולות כבר משדרגות את ההגנות שלהן עכשיו.\n\nמה שמעניין פה: הגל הבא בסייבר לא יהיה על אנטי-וירוס משופר - הוא יהיה על הצפנה עמידה לקוונטום. תחום שלם נמצא בראשית הדרך, עם כסף מוסדי שמתחיל לזרום לחברות שעובדות על הפתרונות האלה.",
-      "importance": 8,
-      "topics": [
-        "קוונטום",
-        "אבטחה דיגיטלית",
-        "טכנולוגיה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/stocks/value-stocks-are-outperforming-high-growth-firms-by-widest-margin-since-2000-2704d28e?mod=rss_markets_main",
-      "summary": "הפער בין מניות ה\"ערך\" הקלאסיות למניות הצמיחה הגבוהה הוא הגדול ביותר מאז שנת 2000. לא עדכון שגרתי - זו תזוזה של ממש בתיאבון הסיכון של המשקיעים.\n\nכשהכסף יוצא מהטכנולוגיה ונכנס לחברות \"משעממות\" - בנקים, אנרגיה, תעשייה - זה בדרך כלל מסמן שינוי מחשבה רחב יותר לגבי הכלכלה. מה שמעניין: חברות שסבלו שנים מהצל של הטכנולוגיה עשויות להיות הנהנות העיקריות - ולא רק בארה\"ב.",
-      "importance": 8,
-      "topics": [
-        "שוק מניות",
-        "בינה מלאכותית",
-        "זרימת הון",
-        "value stocks"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "שבוע סוער בשווקי החשמל האירופאי - ותחזית האנרגיה מתחדשת פשוט לא התאימה למציאות. הפערים בין תחזיות הרוח והסולארי לביצוע בפועל היו גדולים בצורה חריגה, ובחורף זה לא עניין טכני - זה עניין של מחירים שיכולים להזנק תוך שעות.\n\nמה שחשוב להבין: כשהתחזיות מחטיאות, הרשתות צריכות להסתמך על ייצור גז מהיר - ומחירי הגז מגיבים בהתאם. זה משפיע ישירות על חשמל, חימום ועלויות ייצור תעשייתי - הרחק מעבר לשוק האנרגיה עצמו.",
-      "importance": 8,
-      "topics": [
-        "אנרגיה",
-        "שינוי אקלים",
-        "אירופה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Elbit in line for slice of €8b German munitions orders",
-      "source": "גלובס כללי",
-      "url": "",
-      "summary": "גרמניה מכינה חבילת רכש ביטחוני של 8 מיליארד אירו, וחלק ממנה אמור להגיע לאלביט סיסטמס - על רקשות EXTRA-S שהחברה מייצרת.\n\nזה לא מקרי. מאז תחילת המלחמה באוקראינה, הצבא הגרמני (Bundeswehr) בנייד מחדש את עצמו ברצינות, ומחפש ספקים שיכולים לספק כמויות גדולות. אלביט נמצאת ברשימה.\n\nההשפעה העקיפה: חברות ביטחון אירופאיות שמתחרות על אותם תקציבים, וגם תעשיות ישראליות נוספות שנסחרות בתל אביב - כולן עלולות לראות בזה טריגר לתמחור מחדש של הסקטור.",
-      "importance": 8,
-      "topics": [
-        "הגנה",
-        "גרמניה",
-        "אלביט"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Treasury stunned by coalition military spending pact",
-      "source": "גלובס כללי",
-      "url": "",
-      "summary": "תקציב הביטחון עומד לקפוץ ל-185 מיליארד שקל בשנה - נתון שהפיל את הלסת של אנשי האוצר. ההסכם שחתמו ראש הממשלה והשר לימן מייצר בעיה פיסקלית אמיתית: כשההוצאה הביטחונית גדלה בקפיצה כזו, משהו אחר צריך לסגת - רפורמות, השקעות, או יעדי הגירעון. זה לא רק תקציב ביטחון, זה סיגנל למשקיעים לגבי יציבות פיסקלית, ומכאן - גם לריבית ולשקל.",
-      "importance": 8,
-      "topics": [
-        "תקציב",
-        "הוצאות הגנה",
-        "מדיניות פיסקלית"
-      ],
-      "tag": "ישראל"
     },
     {
       "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
@@ -223,112 +160,201 @@
         "תעופה"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "יש ניתוח שמסתובב עכשיו שמעניין אותי - אנליסט מ-Klay טוען ש-NVIDIA צריכה בכוונה להוריד את התחזית שלה לצמיחת הכנסות 2027, מ-75% לטווח של 55%-60%.\n\nהרעיון הוא שהורדת ציפיות בצורה מבוקרת עדיפה על אכזבה עתידית. אם NVIDIA תעשה את זה, זה יכול לתת לכל מניות השבבים \"קרקע\" לתחתית ולייצר ציפיות ריאליות יותר.\n\nמה שפחות ברור - כל מי שתלוי בביקוש לשבבים, מחברות ענן ועד יצרני שרתים, ירגיש את זה ב-guidance שלהם גם כן.",
+      "importance": 8,
+      "topics": [
+        "Nvidia",
+        "צ'יפים",
+        "הנדסת ציפיות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Regulator warns management fees will surge under investment reform",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "רשות שוק ההון מזהירה: רפורמת חשבון ההשקעה המאוחד עלולה לעלות לציבור יותר מ-300 מיליון שקל בשנה - בגלל עלייה בדמי הניהול.\n\nהרעיון מאחורי הרפורמה היה טוב - לפשט את עולם ההשקעות ולאחד חשבונות. אבל לפי מסמך פנימי של הרשות, בפועל מי שישלם את המחיר הוא החוסכים.\n\nמה שמעניין: זה לא רק עניין של כמה שקלים בחודש - לאורך שנים, עלייה בדמי ניהול שוחקת את התשואה בצורה משמעותית. שווה לעקוב איך זה מתפתח.",
+      "importance": 8,
+      "topics": [
+        "רגולציה",
+        "השקעות",
+        "עלויות צרכנים"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/business/energy-oil/the-startup-racing-to-put-mini-nuclear-reactors-on-military-basesand-in-space-0d93b7f4?mod=rss_markets_main",
+      "summary": "חברת Antares גייסה כמעט מיליארד דולר השנה כדי להניח כורים גרעיניים מיניאטוריים על בסיסים צבאיים אמריקאים - עם יעד לאספקה ראשונה כבר ב-2028.\n\nהרעיון הוא לתת לצבא מקור אנרגיה עצמאי שלא תלוי ברשת החשמל הרגישה לתקיפות. אבל ההשלכות חורגות הרבה מעבר לביטחון - הצלחה כאן תפתח שוק ענק לכורים קטנים במגזר האזרחי, ותשפיע ישירות על ספקיות הטכנולוגיה הגרעינית כמו Oklo ו-NuScale.",
+      "importance": 8,
+      "topics": [
+        "אנרגיה גרעינית",
+        "הוצאות צבא",
+        "תשתיות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Morgan Stanley strategist says peak hawkishness is serving up a second ‘fat pitch’ for stocks",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "תשואות האג\"ח הקצרות ירדו, וMike Wilson מ-Morgan Stanley אומר שזה הסימן שחיכה לו: שיא הצפיות להידוק מוניטרי כבר מאחורינו.\n\nהטענה שלו: כשהשוק מפסיק לתמחר עוד העלאות ריבית, המניות מקבלות רוח גבית - וזה בדיוק מה שהוא רואה עכשיו בנתוני האג\"ח ובפעולות הרזרבות הבנקאיות.\n\nמה שפחות ברור: סקטורים שסבלו מהריבית הגבוהה - נדל\"ן, טכנולוגיה צמיחתית, חברות עם חוב גבוה - הם אלה שהכי ירגישו את השינוי הזה אם Wilson צודק.",
+      "importance": 8,
+      "topics": [
+        "בנק פדרלי",
+        "ריבית",
+        "בורסה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "קרן גידור בשם Altana Wealth לוקחת פוזיציית שורט על חברות ביטוח חיים אמריקאיות - והמייסד שלה, לי רובינסון, מזהיר שמדובר בהתפוצצות שקטה שמתבשלת לקראת 2027.\n\nהרקע: חברות ביטוח אמריקאיות גדולות שמו סכומי עתק בהשקעות אשראי פרטיות - שוק שכמעט אי אפשר למכור מהר כשצריך. אם תתחיל גל פדיונות, הן עלולות להיאלץ למכור נכסים בכוח ובמחיר מגוחך.\n\nה-\"Short Big 2\" שהם קוראים לזה הוא לא סתם כינוי שיווקי - רובינסון רואה כאן אותה מבנה שקדמה למשברים של 2000 ו-2008: נזילות מדומה ומינוף שמסתתר מתחת לפני השטח.",
+      "importance": 8,
+      "topics": [
+        "ביטוח",
+        "פרטי-קרדיט",
+        "יציבות-פיננסית"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "דירוג AAA אמור להיות הדבר הכי בטוח שיש בשוק האג\"ח. ובכל זאת, מרכז הקניות Destiny USA בסירקיוז מחק לגמרי את כל חמש הרמות של אג\"ח מסחרית בהיקף 430 מיליון דולר - כולל השכבה המדורגת הכי גבוה.\n\nזה לא סתם סיפור על קניון כושל. זה מראה שדירוגי AAA על נדל\"ן מסחרי יכולים להיות שקר על הנייר. מי שצריך לשים לב: כל מי שמחזיק קרנות אג\"ח \"סולידיות\" - שווה לבדוק מה בדיוק יש שם בפנים.",
+      "importance": 8,
+      "topics": [
+        "נדלן",
+        "בונדים",
+        "אשראי"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Americans Headed Into Retirement Are Loaded With Stocks—and Rethinking the Risks",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "אמריקאים שמתקרבים לגיל פרישה החזיקו ב-2024 יותר מ-60% מהתיק שלהם במניות - לעומת 53% ב-2012. זה שינוי משמעותי בהתנהגות דור שלם של חוסכים.\n\nהלוגיקה המסורתית אמרה: ככל שמתקרבים לפרישה, מורידים סיכון ועוברים לאג\"ח. אבל עשור של ריביות אפסיות שינה את זה - והרבה אנשים פשוט הרגילו את עצמם לתיק מנייתי גבוה.\n\nהשאלה המעניינת: אם השוק ייכנס לתקופה קשה, דור שלם של גמלאים עלול למכור בבת אחת - וזה כבר משפיע על כולם, לא רק עליהם.",
+      "importance": 7,
+      "topics": [
+        "השקעות",
+        "דמוגרפיה",
+        "סיכון",
+        "מניות"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
     {
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "importance": 7,
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "importance": 8,
       "topics": [
-        "שבבים",
-        "אבטחה",
-        "הברחה"
+        "אבטחה סייבר",
+        "Microsoft"
       ],
-      "published": "Sun, 13 Dec 2026 18:46:34 +0000"
+      "published": "Mon, 14 Dec 2026 16:38:52 +0000"
     },
     {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at […]",
+      "importance": 8,
+      "topics": [
+        "Meta",
+        "AI",
+        "זכויות יוצרים"
+      ],
+      "published": "2026-12-14T10:27:04-05:00"
+    },
+    {
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
       "source": "Wired",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "גוגל",
+        "Meta"
+      ],
+      "published": "Mon, 14 Dec 2026 17:01:57 +0000"
+    },
+    {
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+      "importance": 8,
+      "topics": [
+        "שבבים",
+        "NVIDIA",
+        "אנטי-טראסט"
+      ],
+      "published": "Mon, 14 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "summary": "Physicists have known for decades that diamond is one of the best heat conductors on Earth, roughly five times better than copper. But it’s always been way too expensive — and way too finicky to manufacture cleanly — to ever make sense inside a data center. Y Combinator startup Kara is proving otherwise. The company […]",
+      "importance": 7,
+      "topics": [
+        "תעשיית שבבים",
+        "חדשנות"
+      ],
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Google"
+      ],
+      "published": "Mon, 14 Dec 2026 17:00:00 +0000"
+    },
+    {
+      "title": "Gemini AI is getting a Muse-like agentic makeover",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
       "importance": 7,
       "topics": [
         "AI",
         "Google",
-        "עריכה דיגיטלית"
+        "Gemini"
       ],
-      "published": "Sun, 13 Dec 2026 11:30:00 +0000"
+      "published": "2026-12-14T12:00:00-05:00"
     },
     {
-      "title": "רשות הפרטיות מזהירה: משקפיים חכמים הם \"אסון\" שעלול להיגמר בכלא",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/israel-privacy-authority-warns-against-smart-glasses/",
-      "summary": "אם תכננתם להתחדש בזוג משקפיים חכמים כמו Ray Ban Meta, שרק לאחרונה הושקו רשמית בישראל, שימו לב: הרשות להגנת הפרטיות במשרד המשפטים פרסמה עמדה רשמית וחריפה, ומזהירה שהגאדג'ט עלול להפוך לכלי מעקב חשאי אחרי אנשים תמימים ומזהירה מעבירות שדינן מאסר. הנורה הקטנה לא מספיקה על פי הרשות להגנת הפרטיות, הבעיה המרכזית היא שהמשקפיים החכמים האלו […] The post רשות הפרטיות מזהירה: משקפיים חכמים הם \"אסון\" שעלול להיג",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
       "importance": 7,
       "topics": [
-        "עיניות חכמות",
-        "פרטיות",
-        "רגולציה"
-      ],
-      "published": "Sun, 13 Dec 2026 10:00:42 +0000"
-    },
-    {
-      "title": "Claude users’ biggest request is AI safety",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "importance": 6,
-      "topics": [
         "AI",
-        "Anthropic",
-        "בטיחות"
+        "Google",
+        "Gemini"
       ],
-      "published": "Sun, 13 Dec 2026 19:33:17 +0000"
-    },
-    {
-      "title": "לא, זה לא רק אצלכם: קריסות בכל העולם של וואטסאפ, אינסטגרם ופייסבוק",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/meta-services-down-141226/",
-      "summary": "זה לא רק אצלכם ולא יעזור אם תוציאו מהשקע ותחברו שוב. דיווחים בכל העולם על קריסה בשירותים שונים בהם אינסטגרם, וואטסאפ, פייסבוק ו-Threads. סתם, אף אחד לא באמת התלונן על Threads, אבל מה שברור הוא שמדובר בתקלה בשרתים של מטא, חברת האם של השירותים הפופולריים. על פי האתר הישראלי של שירות הניטור DownDetector, התקלות החלו […] The post לא, זה לא רק אצלכם: קריסות בכל העולם של וואטסאפ, אינסטגרם ופייסבוק appea",
-      "importance": 6,
-      "topics": [
-        "Meta",
-        "הפסקות שירות",
-        "אבטחה"
-      ],
-      "published": "Mon, 14 Dec 2026 05:58:04 +0000"
-    },
-    {
-      "title": "שוב שרפתם את תקציב ה-AI? וובינר חדש ימנע את זה",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/ai-finops-masterclass-22122026/",
-      "summary": "יום ראשון בבוקר. ה-VP R&D מגלה שסוכן AI, שכל תפקידו היה לסכם טיקטים, נכנס ללולאה ובמהלך סוף השבוע שרף יותר טוקנים ממה שכל הצוות צורך בחודש. אף אחד לא קיבל התראה, ואף אחד לא יודע מי הפעיל אותו ולמה. זה לא באג, אלא פשוט אחד מתוצרי הלוואי של המרוץ להטמעת AI בארגונים: מחזורי הפיתוח התקצרו […] The post שוב שרפתם את תקציב ה-AI? וובינר חדש ימנע את זה appeared first on גיקטיים .",
-      "importance": 6,
-      "topics": [
-        "AI Agents",
-        "ניהול עלויות",
-        "אתגרי טכנולוגיה"
-      ],
-      "published": "Sun, 13 Dec 2026 12:00:28 +0000"
-    },
-    {
-      "title": "רשות התחרות דורשת צו מניעה נגד חסימת אינסטינקט בישראל",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/competition-authrotity-seeks-to-block-whatsapp-move-against-instinct/",
-      "summary": "רשות התחרות הודיעה הבוקר (א') כי תפעל להגשת צו מניעה בהול, כדי למנוע ממטא לחסום בישראל את Instinct בוואטסאפ. נזכיר שהבוקר קיבלו משתמשים בישראל הודעה על כך שהתמיכה בוואטסאפ בחשבון שלהם תסתיים מחר, 14 בדצמבר, והציעה להם מעבר לערוצים אחרים כמו טלגרם, סיגנל, iMessage והאפליקציה החדשה של אינסטינקט. לקראת החסימה של מטא, השיקה אינסטינקט בימים […] The post רשות התחרות דורשת צו מניעה נגד חסימת אינסטינקט בי",
-      "importance": 6,
-      "topics": [
-        "מטא",
-        "רגולציה",
-        "אינסטינקט"
-      ],
-      "published": "Sun, 13 Dec 2026 08:44:36 +0000"
-    },
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "importance": 5,
-      "topics": [
-        "AI",
-        "סייבר",
-        "אבטחה"
-      ],
-      "published": "Sun, 13 Dec 2026 15:00:00 +0000"
+      "published": "Mon, 14 Dec 2026 17:00:04 +0000"
     }
   ]
 }
