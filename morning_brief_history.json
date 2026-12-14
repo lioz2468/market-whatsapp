@@ -1,867 +1,5 @@
 [
   {
-    "date": "2026-12-09",
-    "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-    "topics": [
-      "אוקראינה",
-      "רוסיה",
-      "מלחמה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-    "topics": [
-      "איחוד אירופי",
-      "סין",
-      "מלחמת סחר"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-    "topics": [
-      "ישראל",
-      "עזה",
-      "זכויות אדם"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "UAE trained Colombian mercenaries to fight Sudan's RSF militia, report finds",
-    "topics": [
-      "סודן",
-      "איחוד אמירויות",
-      "גיאופוליטיקה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-    "topics": [
-      "נאטו",
-      "רוסיה",
-      "אירופה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Lebanon live: Pro-Hezbollah protesters block roads after calls for shutdown",
-    "topics": [
-      "לבנון",
-      "חיזבאללה",
-      "ביטחון"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
-    "topics": [
-      "בינה מלאכותית",
-      "טכנולוגיה",
-      "רגולציה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Finance Ministry, Tax Authority unveil sweeping tax reform",
-    "topics": [
-      "מס",
-      "פיסקל",
-      "צריכה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-    "topics": [
-      "סין",
-      "סחר",
-      "מאקרו"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-    "topics": [
-      "רגולציה",
-      "טכנולוגיה",
-      "ניווידיה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
-    "topics": [
-      "AI",
-      "שווקים",
-      "הון כלכלי",
-      "טכנולוגיה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-    "topics": [
-      "פד",
-      "מדיניות מוניטרית",
-      "שווקים"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-    "topics": [
-      "סייבר",
-      "פנסיות",
-      "רגולציה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
-    "topics": [
-      "דמוגרפיה",
-      "חיסכון",
-      "פנסיה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "topics": [
-      "בינה מלאכותית",
-      "רגולציה",
-      "מיקרוסופט"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "משתמשים ב-TeamViewer? לכו לעדכן את התוכנה ורק אז תקראו את הכתבה הזו",
-    "topics": [
-      "אבטחת סייבר",
-      "TeamViewer",
-      "פריצה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-    "topics": [
-      "AI",
-      "סייבר",
-      "אבטחה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
-    "topics": [
-      "AI",
-      "SpaceX",
-      "קניין רוחני"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
-    "topics": [
-      "AI",
-      "רגולציה",
-      "אבטחה"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
-    "topics": [
-      "AI",
-      "סייבר",
-      "גיוסי הון"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-    "topics": [
-      "AI",
-      "רגולציה",
-      "Microsoft"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cathie Wood's Ark Keeps Buying Crypto Stocks — Adds Coinbase, Robinhood, Circle Again",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Robinhood Brings Crypto Perpetual Futures To US Users With Up To 10X Bitcoin And Ethereum Leverage Limit",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Robinhood Markets vs. Interactive Brokers: Interactive Brokers Had Higher Revenue in Eight of Eight Quarters",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Insiders Are Buying These 3 Large Cap Stocks",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "SEC Proposes Tweaks for Brokers to Custody More Cryptoassets",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Alternative Asset Managers, Online Brokers Offer More Secular Growth in 2027, BofA Says",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "SEC Opens Path for Broker-Dealers to Custody Crypto With New Financial Rules Proposal",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Ken Fisher, Cathie Wood and Another Famous Investor Own Robinhood Markets. Here’s Who Sold Recently",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Robinhood’s 3% Card Crossed “a Million Cardholders,” Says CEO Vlad Tenev. That’s a Hedge as Crypto Crashes",
-    "topics": [
-      "HOOD"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Record 195M Trades Executed and Cleared by Connamara Technologies' EP3® in November 2026",
-    "topics": [
-      "IBKR"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "BofA Adjusts Price Target on Interactive Brokers Group to $107 From $120",
-    "topics": [
-      "IBKR"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Coinbase Plummeted 55% in 2026: 180% Gains Await Those Who Buy Today According to One Pro Analyst",
-    "topics": [
-      "IBKR"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Wall Street After Dark: Nasdaq Opens the 23-Hour Market",
-    "topics": [
-      "IBKR"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cloudflare (NET) Opens Native AI Deployment Access For Enterprise Customers",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cloudflare Wins a Seat Inside Nebius's AI Cloud",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Is CoreWeave’s Debt Panic Finally Cooling?",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cathie Wood Added CoreWeave as It Priced a $3 Billion Stock Sale. The Stock Is Up 2% Today but Down 36% This Year. Here’s What It Means for a 65-Year-Old With $100,000 in CoreWeave",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "114% Upside for NVIDIA? Bank of America Thinks So, and Here’s How",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cloudflare, Nebius Partner on Enterprise AI Deployment",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Evercore Cut Its CoreWeave Target. It Still Sees 77% Upside",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Nebius Stock Dips 61% in the Past 3 Months: Buy, Hold or Offload?",
-    "topics": [
-      "NBIS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Shopify CEO: It Took “18 Years to Get to the First Trillion” in GMV, Then 2.5 Years for the Second",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Unusually Heavy Shopify Put Options Volume Shows Investors Bullish on SHOP Stock",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "DoorDash vs. Shopify: Which Stock Is a Better Buy for 2027?",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "What Could Derail Fast-Growing Shopify Stock?",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cathie Wood makes a $7.8 million bet on SpaceX despite Tesla merger collapse",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Meta Stock Jumped 4% on a Day the Nasdaq Sank. Here’s Why",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Maestra.io Integrates with Dataships to Grow Compliant Email Lists for DTC Brands on Shopify",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "China Merchants Initiates Coverage on Shopify With Buy Rating",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cathie Wood Just Sold $8 Million of Meta",
-    "topics": [
-      "SHOP"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Could Credit Card Rate Caps Alter The Investment Case For SoFi Stock?",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Anthony Pompliano Challenges Nvidia and Microsoft Investors Who See No Value in Bitcoin",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "When Would You Have Had to Buy Dogecoin or Shiba Inu to Still Be in Profit?",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Has Bitcoin Ever Lost Money 3 Years After a 65% Crash?",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "SoFi Technologies, Inc. (SOFI) Outpaces Stock Market Gains: What You Should Know",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "AI XRP Price Prediction: Grok Predicts XRP’s Price if Bitcoin Reclaims $60,000",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Is the Market Overestimating Bitcoin’s Quantum Risk? Claude AI Answers Anthony Pompliano",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Little Built on Its Ledger?",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "SoFi Added 1.2M Members in One Quarter While PayPal Stagnates—Growth Crushes Value Traps",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Michael Saylor’s Strategy Is Now Mostly Buying Back Preferred Stock as Bitcoin Tumbles",
-    "topics": [
-      "SOFI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Hims & Hers Put Andrew Huberman on Its Board on Earnings Day. Down 37% in a Month, Can HIMS Get Back to $26?",
-    "topics": [
-      "HIMS"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "RKLB Stock Slips Overnight Despite NASA Contract Win — Retail Bulls See More To The Deal Than Its $37M Price Tag",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Rocket Lab Wins $36.8 Million NASA Contract for Geospace Dynamics Constellation Spacecraft",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock.",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Rocket Lab Will Use “50% of Neutron’s Capacity” for Its Own Satellites: Straight Out of the SpaceX Playbook",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Scott Galloway Says Investors Paid “80 Times Revenue” for SpaceX. Gary Black Calls It Cheaper Than Tesla. Who’s Right?",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Elon Musk’s SpaceX Will Launch Rocket Lab’s Satellites for the Space Force. Rocket Lab Just Rose 4%. Here’s What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Coherent And 2 High Growth Stocks To Watch",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Why Fools Keep Buying \"Overvalued\" Rocket Lab",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Space Stocks Are on Sale: 2 Beaten-Down Names I'd Buy Before the Sector Recovers",
-    "topics": [
-      "RKLB"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "BlackRock Sees Growth Holding Into 2027 as ETF Flows Hit Record Pace",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "SpaceX's Gwynne Shotwell Says Skilled Workers Earn More Than Engineers as Jamie Dimon Warns of Labor Shortage",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Verizon CEO sends strong signal to SpaceX stock investors",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Elon Musk Said ‘I’m Not Selling Any Shares’ Before SpaceX’s Record-Breaking IPO — But Anthropic’s Cofounders Cashed Out $1.96 Billion in Theirs",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests.",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "AST SpaceMobile can't get enough rockets, so it's building one",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Amazon Tried to Stop SpaceX's 1 Million AI Satellites. The FCC Said Yes Anyway.",
-    "topics": [
-      "SPCX"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
-    "topics": [
-      "SMCI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Stocks to Watch Recap: Nvidia, SpaceX, Toll Brothers, Microsoft",
-    "topics": [
-      "SMCI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Supermicro Not Charged With Any Wrongdoing in DOJ Export Control Probe",
-    "topics": [
-      "SMCI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Super Micro Computer vs. Dell: Which AI Server Stock Is the Better Buy?",
-    "topics": [
-      "SMCI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
-    "topics": [
-      "SMCI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Supermicro Issues Statement on US Department of Justice Superseding Indictment",
-    "topics": [
-      "SMCI"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Find Top AI Stocks With This Zacks Tool",
-    "topics": [
-      "DELL"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "“The Number One Headwind for Anthropic and OpenAI Is Open Source,” Says Jason Calacanis. Its Champion Runs Nvidia",
-    "topics": [
-      "DELL"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Dell (DELL) Stock Looks Like A Bargain On Cash Flow",
-    "topics": [
-      "DELL"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "TerraFlow Energy Announces AI Infrastructure Center of Excellence in Collaboration with Dell Technologies, NVIDIA, WWT and DG Matrix",
-    "topics": [
-      "DELL"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "GPU Power Infrastructure Market Forecast to Grow from $12.94 Billion (2025) to $37.92 Billion by 2031, Profiling NVIDIA, Vertiv, Schneider Electric, Dell Technologies & 14 Other Key Players",
-    "topics": [
-      "DELL"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Reasons to Buy Penguin Solutions Stock Despite a 34% Six-Month Decline",
-    "topics": [
-      "DELL"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "DELL & 3 More Stocks With High Interest Coverage Ratios to Buy",
-    "topics": [
-      "DELL"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Meta and 3 More Internet Stocks Set to Win the Next Wave of AI",
-    "topics": [
-      "SPOT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Stifel Initiates Spotify Technology at Buy With $750 Price Target",
-    "topics": [
-      "SPOT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now",
-    "topics": [
-      "SPOT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "The Best 3 Subscription Stocks to Buy and Hold Through 2030",
-    "topics": [
-      "SPOT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Cathie Wood’s ARK Invest Loads Up On This Nuclear Energy Stock Even As It Offloads NVDA, META, CRWD, NET, PLTR",
-    "topics": [
-      "META"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "AppLovin Corp. (APP) Gets Double Boost From Investors, Analyst",
-    "topics": [
-      "META"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-    "topics": [
-      "META"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Synopsys Reports Strong Demand for Its AI Chip Design Tools",
-    "topics": [
-      "META"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Amdocs Limited Files Fiscal 2026 Annual Report",
-    "topics": [
-      "META"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Intellicheck Appoints Former Google Privacy and Data Protection Executive Rob Leathern to Board of Directors",
-    "topics": [
-      "META"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Musk Says AI Will Be “Very Good at Succeeding in the Attention Economy.” So Where Does That Leave Netflix and Meta?",
-    "topics": [
-      "META"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Reddit vs. Snap: Which Stock Is a Better Buy for 2027?",
-    "topics": [
-      "RDDT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Did The Market Read Reddit's Fall Right?",
-    "topics": [
-      "RDDT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "RDDT vs. PINS vs. SNAP: Which social media stock stands out heading into 2027?",
-    "topics": [
-      "RDDT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Reddit CEO Wants “the Highest ARPU of Anybody Not Named Meta.” The Stock Is Down 58% in 2026",
-    "topics": [
-      "RDDT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Stifel Initiates Reddit at Hold With $100 Price Target",
-    "topics": [
-      "RDDT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Reddit Wants AI Agents On Its Platform — Here’s How CEO Huffman Plans To Keep Them In Check",
-    "topics": [
-      "RDDT"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Zacks Value Investor Highlights: Berkshire Hathaway, and Apple",
-    "topics": [
-      "AMZN"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "A Four-Legged Delivery Robot Knocks Him Down on His Own Sidewalk, and He Settles for $300,000. Medicare Paid His Hospital Bills, and Takes Its Cut Before He Sees a Dollar",
-    "topics": [
-      "AMZN"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Amazon joins a $10 billion bet on Elon Musk's biggest rival",
-    "topics": [
-      "AMZN"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "5 Most Popular Robotics and Automation Stocks Among Hedge Funds Heading into 2027",
-    "topics": [
-      "AMZN"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Deutsche Bank says AWS is reasserting its AI edge",
-    "topics": [
-      "AMZN"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Air cargo executive de Bruijn resurfaces at ATSG",
-    "topics": [
-      "AMZN"
-    ]
-  },
-  {
-    "date": "2026-12-09",
-    "title": "Implied Volatility Surging for FTAI Aviation Stock Options",
-    "topics": [
-      "FTAI"
-    ]
-  },
-  {
     "date": "2026-12-10",
     "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
     "topics": [
@@ -3227,6 +2365,529 @@
     "title": "3 Overlooked Dividend Stocks Offering Income and Growth Potential Heading Into 2027",
     "topics": [
       "PKE"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+    "topics": [
+      "מדיניות אמריקאית",
+      "G20",
+      "גלובליזם"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+    "topics": [
+      "סרביה",
+      "אסון",
+      "פיצוץ"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+    "topics": [
+      "ישראל",
+      "פלסטינים",
+      "דיפלומטיה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Iran claims drone attack on Kuwaiti airbase",
+    "topics": [
+      "איראן",
+      "קוואיט",
+      "ביטחון"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Death tolls rises after earthquake hits northwest China",
+    "topics": [
+      "סין",
+      "אסון טבע"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Earthquake in northwest China kills at least 61",
+    "topics": [
+      "אסון טבע",
+      "סין"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "מבנים שלמים קרסו, חילוצים תחת שלג כבד: לפחות 61 הרוגים ברעידת אדמה בסין",
+    "topics": [
+      "סין",
+      "אסון טבע",
+      "רעידת אדמה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "טראמפ: \"תחת ממשלת איזנקוט הסיכויים שסעודיה תצטרף להסכמי אברהם טובים יותר\"",
+    "topics": [
+      "דיפלומטיה",
+      "סעודיה",
+      "הסכמי אברהם"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "UNRWA's interim chief fights to keep the agency alive",
+    "topics": [
+      "UNRWA",
+      "פלסטינים",
+      "מדיניות בינלאומית"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Burnham will call out Putin if he joins G20 via video",
+    "topics": [
+      "אוקראינה",
+      "רוסיה",
+      "דיפלומטיה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "topics": [
+      "אנרגיה",
+      "ראי עגום",
+      "גיאופוליטיקה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+    "topics": [
+      "קוונטום",
+      "אבטחה דיגיטלית",
+      "טכנולוגיה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Value Stocks Are Outperforming High-Growth Firms by Widest Margin Since 2000",
+    "topics": [
+      "שוק מניות",
+      "בינה מלאכותית",
+      "זרימת הון",
+      "value stocks"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+    "topics": [
+      "אנרגיה",
+      "שינוי אקלים",
+      "אירופה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Elbit in line for slice of €8b German munitions orders",
+    "topics": [
+      "הגנה",
+      "גרמניה",
+      "אלביט"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Treasury stunned by coalition military spending pact",
+    "topics": [
+      "תקציב",
+      "הוצאות הגנה",
+      "מדיניות פיסקלית"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+    "topics": [
+      "תקלה טכנולוגית",
+      "שרשרת אספקה",
+      "תעופה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+    "topics": [
+      "שבבים",
+      "אבטחה",
+      "הברחה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+    "topics": [
+      "AI",
+      "Google",
+      "עריכה דיגיטלית"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "רשות הפרטיות מזהירה: משקפיים חכמים הם \"אסון\" שעלול להיגמר בכלא",
+    "topics": [
+      "עיניות חכמות",
+      "פרטיות",
+      "רגולציה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Claude users’ biggest request is AI safety",
+    "topics": [
+      "AI",
+      "Anthropic",
+      "בטיחות"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "לא, זה לא רק אצלכם: קריסות בכל העולם של וואטסאפ, אינסטגרם ופייסבוק",
+    "topics": [
+      "Meta",
+      "הפסקות שירות",
+      "אבטחה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "שוב שרפתם את תקציב ה-AI? וובינר חדש ימנע את זה",
+    "topics": [
+      "AI Agents",
+      "ניהול עלויות",
+      "אתגרי טכנולוגיה"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "רשות התחרות דורשת צו מניעה נגד חסימת אינסטינקט בישראל",
+    "topics": [
+      "מטא",
+      "רגולציה",
+      "אינסטינקט"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "COIN, HOOD And BLSH: Wells Fargo Cuts Coinbase, Robinhood, Bullish Price Targets In 2027 Outlook",
+    "topics": [
+      "HOOD"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+    "topics": [
+      "HOOD"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "NBIS Remains Only Neocloud In Nasdaq-100 After CoreWeave Booted Out In Rebalancing",
+    "topics": [
+      "NBIS"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims",
+    "topics": [
+      "NBIS"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day",
+    "topics": [
+      "NBIS"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "“SpaceX Is Fully Financed, the Goog Is Fully Financed,” Says Chamath Palihapitiya. The Neoclouds Aren’t",
+    "topics": [
+      "NBIS"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Oracle’s Bonds Trade Like Junk Before Its December 14 Report. Capex Is the Number to Watch",
+    "topics": [
+      "NBIS"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+    "topics": [
+      "SHOP"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
+    "topics": [
+      "SHOP"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+    "topics": [
+      "SHOP"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Prediction: Could 10,000 XRP Be Worth $100,000 by 2035?",
+    "topics": [
+      "SOFI"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Prediction: What Could $2,000 in Bitcoin Be Worth by 2030?",
+    "topics": [
+      "SOFI"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
+    "topics": [
+      "SOFI"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Make Before Dec. 31 -- and the 30-Day Rule That Can Ruin It.",
+    "topics": [
+      "RKLB"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Prediction: This Will Be Rocket Lab's Stock Price When Neutron Finally Launches",
+    "topics": [
+      "RKLB"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "SpaceX Flies Its Second NRO Spy-Satellite Mission in Six Days. Government Launch Is a Steady Paycheck",
+    "topics": [
+      "RKLB"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Is SpaceX a Millionaire-Maker Stock?",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "SpaceX Turning Into Boeing One Day? Cathie Wood Reassures on Elon Musk’s Worst Fear With ‘True Talent Is Treasure’",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Tesla (TSLA) Stock Gets Fair Value Trim After SpaceX Merger Talks End",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "American Tower Believes SpaceX and AI Will Create Opportunities for Its Business. What This Means for AMT Stock.",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "3 Bold Predictions for Tesla and SpaceX in 2027 (Including Whether They Finally Merge)",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
+    "topics": [
+      "SPCX"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Opinion: The “Steroids of This AI Build-Out” Will Wear Off, per Jim Chanos. Can Nvidia’s Profits Hold?",
+    "topics": [
+      "SMCI"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Open Models Are “an Endangered Species in Washington,” Says David Sacks. That’s a Problem for Nvidia",
+    "topics": [
+      "SMCI"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "“More DRAM per Server, More NAND per Server.” Units May Be Down, But Micron and Sandisk Still Win",
+    "topics": [
+      "DELL"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "An Open-Model Ban Would “Crater the Stock Market,” Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Meta Stock Is Back in Positive Territory for 2026. Here's Why I'm Not Buying.",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Meta Launched Muse Ember 1.1, Its Most Token-Efficient Model Yet. It Won’t Settle Meta’s Spending Debate on Its Own.",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Opinion: Alphabet Will “Do a Much Better Job to Monetize,” per Michael Nathanson. Meta Holders, Take Note",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "“92% of the Earnings Growth” Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+    "topics": [
+      "META"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
+    "topics": [
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
+    "topics": [
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "“More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
+    "topics": [
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Hyperscalers “Are Going to Spend $1.2 Trillion” Next Year, per a CNBC Guest. JPMorgan Says $1.7 Trillion. Who’s Right?",
+    "topics": [
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Warren Buffett Bought Visa 15 Years Ago and Sold All Of It This Year – $5,000 Invested Then is Now Worth This",
+    "topics": [
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here’s the Better Buy for 2027.",
+    "topics": [
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Microsoft vs. Amazon: Which Cloud Computing Stock Will Outperform in 2027?",
+    "topics": [
+      "AMZN"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "title": "Amazon.com (AMZN) Eyes 2027 AI Gadgets While Pushing Back On New AI Rules",
+    "topics": [
+      "AMZN"
     ]
   }
 ]
