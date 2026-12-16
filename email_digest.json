@@ -1,70 +1,83 @@
 {
-  "generated_at": "2026-12-15T22:52:47.210683+00:00",
+  "generated_at": "2026-12-16T14:08:51.500394+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-      "summary": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
       "importance": 8,
       "topics": [
-        "רוסיה",
         "אוקראינה",
-        "דיפלומטיה"
+        "רוסיה",
+        "מלחמה"
       ],
-      "published": "Tue, 15 Dec 2026 05:16:20 -0500"
+      "published": "Wed, 16 Dec 2026 01:48:18 -0500"
     },
     {
-      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
       "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה"
+        "בינה מלאכותית",
+        "טכנולוגיה"
       ],
-      "published": "Tue, 15 Dec 2026 21:32:38 GMT"
+      "published": "Tue, 15 Dec 2026 18:02:43 GMT"
     },
     {
-      "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-      "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+      "summary": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
       "importance": 8,
       "topics": [
-        "רוסיה",
-        "ארה״ב",
-        "אוקראינה"
+        "איראן",
+        "ארה\"ב",
+        "ים סוף"
       ],
-      "published": "Tue, 15 Dec 2026 20:04:26 +0000"
+      "published": "Wed, 16 Dec 2026 12:36:18 +0000"
     },
     {
-      "title": "Russia and Ukraine free 1,000 prisoners of war",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss",
-      "summary": "Russia and Ukraine released 1,000 prisoners of war in Belarus following mediation by the US and the UAE.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "שבויים"
-      ],
-      "published": "Tue, 15 Dec 2026 19:58:29 +0000"
-    },
-    {
-      "title": "Trump puts himself at the center of G20 in Miami",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
-      "summary": "Trump, who is hosting the summit, is expected to hold a press conference and meet with Chinese leader Xi Jinping one-on-one.",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
       "importance": 7,
       "topics": [
-        "דיפלומטיה",
-        "אמריקה",
-        "סין"
+        "אוקראינה",
+        "G20",
+        "דיפלומטיה"
       ],
-      "published": "Tue, 15 Dec 2026 12:01:00 -0500"
+      "published": "Wed, 16 Dec 2026 10:02:36 GMT"
+    },
+    {
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "importance": 7,
+      "topics": [
+        "G20",
+        "דיפלומטיה",
+        "רוסיה"
+      ],
+      "published": "Wed, 16 Dec 2026 01:44:27 GMT"
+    },
+    {
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
+      "importance": 7,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
+        "מלחמה"
+      ],
+      "published": "Wed, 16 Dec 2026 13:16:43 GMT"
     },
     {
       "title": "AfD premier plans office to organise 'remigration' from eastern German state",
@@ -80,135 +93,56 @@
       "published": "Tue, 15 Dec 2026 17:02:38 GMT"
     },
     {
-      "title": "Europe votes for programme to send astronauts to space without Nasa or SpaceX",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-      "summary": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+      "title": "Why have sanctions failed to make Iran and Russia back down?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+      "summary": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
       "importance": 7,
       "topics": [
-        "אירופה",
-        "חלל",
+        "סנקציות",
         "גיאופוליטיקה"
       ],
-      "published": "Tue, 15 Dec 2026 16:49:01 GMT"
+      "published": "Wed, 16 Dec 2026 09:43:27 +0000"
     },
     {
-      "title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice.",
+      "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+      "summary": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
       "importance": 7,
       "topics": [
-        "דרום אפריקה",
-        "משפט",
+        "עזה",
+        "ישראל",
         "זכויות אדם"
       ],
-      "published": "Tue, 15 Dec 2026 11:32:52 GMT"
+      "published": "Wed, 16 Dec 2026 09:26:09 +0000"
     },
     {
-      "title": "UN decries Haiti raids that killed nearly 300 people",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
-      "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them.",
+      "title": "סעודיה מצננת התלהבות, ומציבה תנאים לאיזנקוט: \"אם יסכים - נארח אותו בריאד\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/rkjctle11qg",
+      "summary": "באתר \"אילאף\" ציטטו גורם מבית המלוכה שהבהיר כי העמדה של סעודיה לא השתנתה: \"רק התקדמות ממשית למדינה פלסטינית תוביל לכינון יחסים עם ישראל\". הוא ציין כי \"אם איזנקוט יעמוד בתנאים שלנו, נקבל אותו באופן גלוי בריאד לשיחות ישירות\". האופטימיות של טראמפ - והיעלמות בן סלמאן",
       "importance": 7,
       "topics": [
-        "האיטי",
-        "אלימות",
-        "זכויות אדם"
+        "סעודיה",
+        "ישראל",
+        "דיפלומטיה"
       ],
-      "published": "Tue, 15 Dec 2026 17:32:27 GMT"
-    },
-    {
-      "title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality.",
-      "importance": 7,
-      "topics": [
-        "גאנה",
-        "זכויות מיעוטים",
-        "חקיקה"
-      ],
-      "published": "Tue, 15 Dec 2026 07:53:08 GMT"
+      "published": "Wed, 16 Dec 2026 14:21:24 +0200"
     }
   ],
   "business": [
     {
-      "title": "BoI governor warns defense budget unsustainable",
-      "source": "גלובס כללי",
-      "url": "https://en.globes.co.il/en/article-1001567501#utm_source=RSS",
-      "summary": "נגיד בנק ישראל, אמיר ירון, אמר היום שתקציב הביטחון המתוכנן - 185 מיליארד שקל בשנה - יקפיץ את יחס החוב לתוצר ל-93% עד 2035. זו לא אזהרה טכנית, זו נורה אדומה. כשהחוב מטפס ביחס לגודל הכלכלה, ישראל תצטרך לשלם ריבית גבוהה יותר על אגרות החוב שלה - וזה משפיע ישירות על הריבית שכולנו משלמים על המשכנתא וההלוואות.",
+      "title": "Inside the artificial-intelligence money loop: 97% of chip-makers’ revenue is tied to circular deals, new calculations show",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories",
+      "summary": "97% מהכנסות יצרניות הצ'יפים - כולל NVIDIA - מגיעות מלקוחות שהן גם ספקיות שלהן. אנליסט אחד ישב וחישב את המספרים מחדש, והתמונה שצצה היא של שוק ה-AI שמממן את עצמו בלולאה סגורה.\n\nהבעיה עם לולאות כאלה: הן נראות יציבות בזמן שהכסף זורם - אבל כשמישהו מחליט להאט השקעות, האפקט עובר מהר מאוד לאורך כל השרשרת. וזה משפיע לא רק על יצרניות הצ'יפים - גם ספקיות החשמל, חברות הקירור ונדל\"ן מרכזי הנתונים תלויות באותה לולאה בדיוק.",
       "importance": 9,
       "topics": [
-        "תקציב הגנה",
-        "חוב ציבורי",
-        "מאקרו"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "סטלנטיס מקפיאה 9 מפעלים בצפון אמריקה - לתקופות משתנות - כדי להוריד מלאים ולקצץ בעלויות. זה לא מהלך קטן: סטלנטיס היא הבעלים של Jeep, Ram, Dodge ו-Chrysler, אז אנחנו מדברים על אחד מיצרני הרכב הגדולים בעולם.\n\nמה שמעניין פה הוא לא רק הרכב עצמו - ספקי חלפים, חברות לוגיסטיקה וכל שרשרת האספקה סביבן הולכים להרגיש את זה. כשמפעל נעצר, עשרות ספקים קטנים נעצרים איתו.",
-      "importance": 8,
-      "topics": [
-        "תעשיית רכב",
-        "שרשרת אספקה",
-        "הון"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Oracle’s shares jump after earnings beat and new cloud deals",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-      "summary": "המניה של Oracle קפצה אתמול בכ-7% לאחר דוח רווחים שהכה את התחזיות, עם חוזי ענן חדשים עם Google ו-Meta. זה לא עוד עסקה טכנית - כשענקיות כמו Meta ו-Google בוחרות ב-Oracle לתשתית ה-AI שלהן, זה אומר משהו על מי מנצח במרוץ ה-cloud. מה שמעניין פחות ברור: זה לחץ ישיר על AWS ו-Azure, שמוצאות את עצמן עם תחרות רצינית יותר ממה שהן רגילות אליה.",
-      "importance": 8,
-      "topics": [
-        "Oracle",
-        "cloud",
         "AI",
-        "זרימת הון"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "פגישת ה-G20 השבוע מציבה את יחסי ארה\"ב-סין בזרקור - וה\"שביתת\" הסחר ביניהן פגה ב-10 בינואר. שני הצדדים מנסים להגיע להסכמה לפני שהתעריפים חוזרים, אבל הציפיות נמוכות.\n\nלמה זה משנה גם אם לא סוחרים במניות סיניות: חברות שמייצרות באסיה ומוכרות לארה\"ב - אלקטרוניקה, בגדים, ציוד טכנולוגי - כבר מתמחרות תרחישים של הסלמה. שרשרת האספקה הגלובלית עדיין שבירה, וכל פגיעה בה מגיעה בסוף לצרכן.",
-      "importance": 8,
-      "topics": [
-        "סחר בינלאומי",
-        "ארה״ב-סין",
-        "אי-ודאות"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "הנתונים הכלכליים של סין לנובמבר אכזבו שוב - השקעות, צריכה וייצור כולם הגיעו מתחת לתחזיות. זו לא הפתעה חד-פעמית, אלא המשך של מגמה שנמשכת כבר כמה רבעונים. כשהכלכלה השנייה בגודלה בעולם מאטת, זה מגיע לכולם: מחירי חומרי גלם יורדים, חברות שמוכרות לסין מאכזבות בתוצאות, ומדינות מתפתחות שתלויות בביקוש הסיני מרגישות את זה קשה. שווה לשים לב איך הנתונים האלה משפיעים על ציפיות הריבית בעולם בחודשים הקרובים.",
-      "importance": 8,
-      "topics": [
-        "כלכלה סינית",
-        "מאקרו",
-        "מיתון"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Europe just cleared Tesla’s assisted-driving software — with a few notable catches",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "האיחוד האירופי אישר את מערכת הנהיגה המסייעת של Tesla לשימוש ביבשת - עם כמה מגבלות. המניה קפצה ב-pre-market אחרי הבשורה.\n\nזה לא רק ניצחון ל-Tesla. אישור רגולטורי כזה פותח את הדלת לשוק של מאות מיליוני נהגים, ומאלץ את כל יצרניות הרכב האירופיות להאיץ את פיתוח מערכות דומות. יצרניות כמו Volkswagen ו-BMW נמצאות פתאום תחת לחץ חדש.\n\nנצפה בנות שכמה שנים קדימה ב-EU עשוי להיות שוק הנהיגה האוטונומית הגדול בעולם.",
-      "importance": 8,
-      "topics": [
-        "רגולציה",
-        "תחבורה",
-        "טסלה"
+        "צ'יפים",
+        "מבנה שוק",
+        "ריכוז הון"
       ],
       "tag": "גלובלי"
     },
@@ -263,60 +197,111 @@
         "ביוטכנולוגיה"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "source": "CNBC World",
+      "url": "",
+      "summary": "מדד המחירים הסיטונאי בארה\"ב ירד ב-0.1% בנובמבר - נשמע כמו חדשות טובות, אבל הפרטים פחות מחמיאים. אם מוציאים אוכל ואנרגיה, המחירים עלו 0.4% - יותר ממה שציפו. זה אומר שהאינפלציה הבסיסית עדיין לא שוכחת להיות בעייתית. הפד עוקב אחרי המספרים האלה מקרוב לפני כל החלטה על ריבית. שוקי האג\"ח כבר מגיבים - ציפיות להורדות ריבית ב-2025 מתמתנות, וזה משפיע על כולם: משכנתאות, אשראי עסקי, שוק המניות.",
+      "importance": 8,
+      "topics": [
+        "אינפלציה",
+        "מחירים",
+        "מדיניות כספית"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Where Ares Sees Real Estate Opportunity",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "733 מיליארד דולר של משכנתאות על נדל\"ן מסחרי מגיעות לפירעון ב-2027 - וזה הולך להיות מבחן אמיתי לשוק.\n\nהבעיה: חלק גדול מההלוואות האלה נלקחו בסביבת ריבית אחרת לגמרי. מי שצריך לגייס מחדש בתנאים של היום עלול להיתקע. זה לחץ על בנקים, קרנות ביטוח וכל מי שמחזיק חוב כזה.\n\nמה שמעניין: דווקא מתוך הלחץ הזה צומחות הזדמנויות - מחסנים לוגיסטיים, מרכזי נתונים וקניונים שמוכרים דברים שאנשים קונים בכל מקרה. לא כל הנדל\"ן המסחרי נמצא באותה סירה.",
+      "importance": 8,
+      "topics": [
+        "נדל״ן",
+        "אשראי",
+        "ריסק מימון"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "summary": "NVIDIA ירדה 50% תוך פחות מ-50 ימי מסחר - זה אחד הירידות החדות ביותר שראינו במניה בגודל הזה בזמן קצר כל כך.\n\nמה שמעניין הוא המתח שהאנליסטים מתארים: הביזנס של NVIDIA עדיין חזק, ההזמנות ממשיכות - אבל הסיכונים סביב מגבלות ייצוא, תחרות ותמחור יתר שוחקים את האמון. זה לא selloff רגיל.\n\nההשפעה העקיפה: כשמניה כזו יורדת ככה, זה מושך הון החוצה מכל סקטור הסמיקונדקטורים - AMD, Broadcom ואחרות חטפות גם הן. המשקיעים הגדולים בוחרים ריסק-מנג'מנט על פני תשואה.",
+      "importance": 8,
+      "topics": [
+        "סמיקונדוקטור",
+        "AI",
+        "שוק מניות",
+        "חזי"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "טראמפ אמר לשי ג'ינפינג שארה\"ב מוכנה לייצא יותר שבבים לסין - וזה כבר חדשות גדולות, גם בלי פרטים.\n\nשני הצדדים הסכימו לשיתוף פעולה בתחום השבבים, אבל בלי לפרט אילו מוצרים ובלי לנגוע בכללי הייצוא הקיימים. בינתיים זו הצהרה בלבד.\n\nמי שצריך לשים לב: חברות כמו NVIDIA ו-AMD שמחכות שנים לפתיחת השוק הסיני, וגם יצרניות הציוד של TSMC - כי כל שינוי בגישה לסין משנה את כל מפת השוק.",
+      "importance": 8,
+      "topics": [
+        "סחר",
+        "אל־טי"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Erebor Bank CEO: We'll serve Israel's defense industry",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "בנק חדש בשם Erebor הכריז שישרת את תעשיית הביטחון הישראלית - וזה יותר חשוב ממה שנשמע במבט ראשון.\n\nהבנק הוקם על ידי Palmer Luckey, מייסד Oculus ואחד הפנים הבולטות של תעשיית הביטחון הפרטית בארה\"ב, במטרה אחת: לתת מימון לחברות ביטחון שהבנקים הרגילים מסרבים לגעת בהן - מסיבות של ESG או לחץ פוליטי.\n\nלישראל זה רלוונטי במיוחד. חברות ביטחוניות ישראליות מתקשות לגייס אשראי ממערכת בנקאית שמתרחקת מסקטור הנשק. אם Erebor יכנס לתמונה, זה עשוי לפתוח צוואר בקבוק ממשי במימון ההתרחבות של התעשייה הזו.",
+      "importance": 8,
+      "topics": [
+        "בנקאות",
+        "תעשיית הביטחון",
+        "מימון"
+      ],
+      "tag": "ישראל"
     }
   ],
   "tech": [
     {
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "רגולציה",
+        "אנטי-טראסט"
+      ],
+      "published": "2026-12-16T08:13:06-05:00"
+    },
+    {
+      "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
+      "summary": "הסטארטאפ הישראלי Cyera לא עוצר: היום (ד'), חצי שנה בלבד אחרי שהכפיל את השווי שלו והשלים גיוס ענק, הוא מודיע שוב על השלמת סבב גיוס נוסף בהיקף אדיר של מיליארד דולר. הסבב הנוכחי בוצע על פי הערכת שווי של 20 מיליארד דולר – זינוק של כ-67% בהשוואה לשווי הקודם, שעמד על 12 מיליארד דולר. השווי כיום […] The post עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר appeared first on גיקטיי",
+      "importance": 8,
+      "topics": [
+        "גיוס הון",
+        "סטארטאפים",
+        "סייבר"
+      ],
+      "published": "Wed, 16 Dec 2026 11:30:47 +0000"
+    },
+    {
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "importance": 8,
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "importance": 7,
       "topics": [
-        "Nvidia",
-        "שבבים",
-        "סחר ביים-ארה\"ב-סין"
+        "אבטחת סייבר",
+        "AI"
       ],
-      "published": "Tue, 15 Dec 2026 15:11:14 +0000"
-    },
-    {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "Google",
-        "רישוי תוכן"
-      ],
-      "published": "2026-12-15T16:09:49-05:00"
-    },
-    {
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
-      "importance": 8,
-      "topics": [
-        "AI safety",
-        "AI agents",
-        "אבטחה"
-      ],
-      "published": "2026-12-15T14:00:00-05:00"
-    },
-    {
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "Google",
-        "אבטחה"
-      ],
-      "published": "Tue, 15 Dec 2026 10:00:00 +0000"
+      "published": "Tue, 15 Dec 2026 23:48:41 +0000"
     },
     {
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
@@ -325,50 +310,63 @@
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
       "importance": 7,
       "topics": [
+        "NVIDIA",
         "AI",
-        "Nvidia",
-        "מודלים פתוחים"
+        "מודלים"
       ],
       "published": "Tue, 15 Dec 2026 21:34:10 +0000"
     },
     {
-      "title": "A new kind of cyberattack is targeting coding agents",
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
       "importance": 7,
       "topics": [
-        "אבטחת סייבר",
-        "AI agents",
-        "וירוסים"
+        "רגולציה",
+        "וריות אוטונומיות",
+        "Tesla"
       ],
-      "published": "Tue, 15 Dec 2026 20:49:47 +0000"
+      "published": "Tue, 15 Dec 2026 17:25:56 +0000"
     },
     {
-      "title": "As Stripe shows no signs of an IPO, Sequoia raises massive new Stripe-only fund",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/as-stripe-shows-no-signs-of-an-ipo-sequoia-raises-massive-new-stripe-only-fund/",
-      "summary": "The fund will value Stripe at $159 billion.",
-      "importance": 7,
-      "topics": [
-        "Stripe",
-        "גיוס הון",
-        "fintech"
-      ],
-      "published": "Tue, 15 Dec 2026 18:44:04 +0000"
-    },
-    {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+      "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms. Beginning Wednesday, children on Instagram and […]",
       "importance": 7,
       "topics": [
         "רגולציה",
         "Meta",
-        "AI agents"
+        "רשתות חברתיות"
       ],
-      "published": "Tue, 15 Dec 2026 12:41:58 +0000"
+      "published": "2026-12-16T08:30:00-05:00"
+    },
+    {
+      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Google",
+        "DeepMind"
+      ],
+      "published": "Tue, 15 Dec 2026 18:00:31 +0000"
+    },
+    {
+      "title": "מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\"",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/meta-responds-israel-whatsapp-ai-agents-injunction-instinct/",
+      "summary": "לאחר שבית המשפט המחוזי בירושלים הטיל הבוקר (ד') פצצה בדמות צו מניעה זמני האוסר על מטא לחסום סוכני AI חיצוניים ב-WhatsApp בישראל, ענקית הטכנולוגיה משיבה אש. בתגובה לפניית גיקטיים, מטא תוקפת ישירות את המהלך של רשות התחרות וטוענת כי אין לו הצדקה. \"אין שום סיבה להתערבות של רשות התחרות\" \"בשורה התחתונה, אין שום סיבה להתערבות […] The post מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\" appeared fi",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "רגולציה",
+        "מטא"
+      ],
+      "published": "Wed, 16 Dec 2026 13:15:42 +0000"
     }
   ]
 }
