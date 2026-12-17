@@ -1,58 +1,44 @@
 {
-  "generated_at": "2026-12-17T06:45:09.382722+00:00",
+  "generated_at": "2026-12-17T09:31:14.325437+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-      "summary": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "מלחמה"
-      ],
-      "published": "Wed, 16 Dec 2026 01:48:18 -0500"
-    },
-    {
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "מלחמה"
-      ],
-      "published": "Wed, 16 Dec 2026 14:22:58 GMT"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "title": "US House rejects $1.15 trillion defence bill for third time",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+      "summary": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "סוריה",
-        "האו״ם"
+        "ארצות הברית",
+        "ביטחון",
+        "איראן"
       ],
-      "published": "Thu, 17 Dec 2026 04:43:02 GMT"
+      "published": "Thu, 17 Dec 2026 08:28:33 +0000"
     },
     {
-      "title": "Latvian security guard jailed for spying for Russia",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+      "summary": "Rough weather brings added misery to over 1.4 million Palestinians living in tents or makeshift shelters.",
       "importance": 7,
       "topics": [
-        "רוסיה",
-        "אירופה",
-        "ביטחון"
+        "עזה",
+        "אסון",
+        "פליטים"
       ],
-      "published": "Wed, 16 Dec 2026 22:15:30 GMT"
+      "published": "Thu, 17 Dec 2026 07:49:26 +0000"
+    },
+    {
+      "title": "Death toll rises to 33 in India coal mine explosion",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/death-toll-rises-to-33-in-india-coal-mine-explosion?traffic_source=rss",
+      "summary": "Families of trapped miners wait anxiously near the site as rescue efforts face significant challenges.",
+      "importance": 7,
+      "topics": [
+        "הודו",
+        "אסון"
+      ],
+      "published": "Thu, 17 Dec 2026 07:29:23 +0000"
     },
     {
       "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
@@ -61,75 +47,75 @@
       "summary": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
       "importance": 7,
       "topics": [
-        "ונצואולה",
-        "ארה״ב",
-        "דיפלומטיה"
+        "ונצואלה",
+        "משפט בינלאומי",
+        "ארצות הברית"
       ],
       "published": "Thu, 17 Dec 2026 05:59:54 +0000"
     },
     {
-      "title": "Arabs bear the brunt of anti-govt protests in Israel",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-      "summary": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "מתחים קהילתיים"
-      ],
-      "published": "Thu, 17 Dec 2026 04:17:18 +0000"
-    },
-    {
-      "title": "India and EU sign trade deal covering 2 billion people",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
-      "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
-      "importance": 7,
-      "topics": [
-        "הודו",
-        "האיחוד האירופי",
-        "סחר"
-      ],
-      "published": "Thu, 17 Dec 2026 03:35:09 +0000"
-    },
-    {
-      "title": "הגיעה העת לשנות גישה בחזית האיראנית",
+      "title": "ברגע האחרון: טראמפ הטיל וטו על חשיפת מסמכי אפשטיין",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14992850",
-      "summary": "נקודת המוצא לבחינה מחודשת של המדיניות מול איראן צריכה להיות הכרה מפוכחת במגבלות המלחמה האחרונה, שלא השיגה את שלושת יעדי העל: שינוי המשטר, חיסול תוכנית הגרעין וחיסול מערך הטילים, או לכל הפחות גריעה משמעותית ומתמשכת מיכולותיה הצבאיות של איראן",
+      "url": "https://www.ynet.co.il/news/article/hkpgvl11zql",
+      "summary": "חרף תמיכה כמעט חסרת תקדים בקונגרס, נשיא ארה\"ב בלם ברגע האחרון - כחצי שעה לפני חצות - את החקיקה שתאפשר לקורבנותיו של עבריין המין לתבוע את משרד המשפטים בגין הסתרת מסמכים. טראמפ טען שעובדי המשרד יכולים לנצל את זמנם \"טוב יותר\" במאבק בפשיעה. בית הנבחרים צפוי להצביע על ביטול הווטו",
       "importance": 7,
       "topics": [
-        "איראן",
-        "ישראל",
-        "ביטחון"
-      ],
-      "published": "Thu, 17 Dec 2026 07:44:18 +0200"
-    },
-    {
-      "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-      "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-      "importance": 6,
-      "topics": [
-        "קובה",
-        "ארצות הברית",
-        "דיפלומטיה"
-      ],
-      "published": "Wed, 16 Dec 2026 18:35:16 -0500"
-    },
-    {
-      "title": "Trump vetoes Epstein files bill minutes before deadline",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-      "importance": 6,
-      "topics": [
-        "ארצות הברית",
+        "ארה\"ב",
         "טראמפ",
-        "חוק"
+        "מדיניות"
       ],
-      "published": "Thu, 17 Dec 2026 06:10:50 GMT"
+      "published": "Thu, 17 Dec 2026 07:43:00 +0200"
+    },
+    {
+      "title": "What is the ‘singularity’ that tech leaders are sounding the alarm over?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/what-is-the-singularity-that-tech-leaders-are-sounding-the-alarm-over?traffic_source=rss",
+      "summary": "Some claim that AI may already surpass human intelligence. What does that mean for us all?",
+      "importance": 6,
+      "topics": [
+        "בינה מלאכותית",
+        "טכנולוגיה"
+      ],
+      "published": "Thu, 17 Dec 2026 08:19:51 +0000"
+    },
+    {
+      "title": "Massive fire engulfs Texas petrochemical plant",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/massive-fire-engulfs-texas-petrochemical-plant?traffic_source=rss",
+      "summary": "Thick black smoke billowed over Channelview, Texas, after a fire broke out at a petrochemical plant.",
+      "importance": 6,
+      "topics": [
+        "סביבה",
+        "אסון",
+        "ארצות הברית"
+      ],
+      "published": "Thu, 17 Dec 2026 06:56:22 +0000"
+    },
+    {
+      "title": "Tunisia is in revolt again, but this time it is different",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2026/12/17/tunisia-is-in-revolt-again-but-this-time-it-is-different?traffic_source=rss",
+      "summary": "Sixteen years after the revolution, Tunisians face the same injustices but no longer trust their political leaders.",
+      "importance": 6,
+      "topics": [
+        "תוניסיה",
+        "מדיניות",
+        "הפגנות"
+      ],
+      "published": "Thu, 17 Dec 2026 06:25:33 +0000"
+    },
+    {
+      "title": "אלוף הפיקוד הורה אחרי התקרית החמורה בסוריה: עוצר ירי ארטילרי ומרגמות",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/h1c4j11ww7x",
+      "summary": "פרסום ראשון: מפקד פיקוד הצפון הנחה על העוצר עד להשלמת התחקיר הראשוני של האירוע החריג, שבו נהרגו 4 חיילים נפאלים מכוח אונדו\"ף. בצה\"ל מנסים להגיע במהירות ובדיוק לסיבה שהובילה לסטיית הפגז, שכן האירוע עלול להפוך לתקרית בינלאומית. בסוריה ביקרו: \"האסון - בגלל הפרות חוזרות של הריבונות הסורית\"",
+      "importance": 6,
+      "topics": [
+        "סוריה",
+        "צה\"ל",
+        "הסכם דה-אסקלציה"
+      ],
+      "published": "Thu, 17 Dec 2026 08:24:37 +0200"
     }
   ],
   "business": [
@@ -148,31 +134,17 @@
       "tag": "גלובלי"
     },
     {
-      "title": "Where Ares Sees Real Estate Opportunity",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "733 מיליארד דולר של משכנתאות על נדל\"ן מסחרי מגיעות לפירעון ב-2027 - וזה הולך להיות מבחן אמיתי לשוק.\n\nהבעיה: חלק גדול מההלוואות האלה נלקחו בסביבת ריבית אחרת לגמרי. מי שצריך לגייס מחדש בתנאים של היום עלול להיתקע. זה לחץ על בנקים, קרנות ביטוח וכל מי שמחזיק חוב כזה.\n\nמה שמעניין: דווקא מתוך הלחץ הזה צומחות הזדמנויות - מחסנים לוגיסטיים, מרכזי נתונים וקניונים שמוכרים דברים שאנשים קונים בכל מקרה. לא כל הנדל\"ן המסחרי נמצא באותה סירה.",
-      "importance": 8,
+      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+      "summary": "ה-S&P 500 בדרך לרשום ירידות בארבעת החודשים האחרונים של השנה - דבר שלא קרה מאז 1941. החודש לבד הוא כבר מינוס 5%.\n\nמה שמעניין פה הוא לא הירידה עצמה, אלא הדפוס. 1941 היה ערב כניסת ארה\"ב למלחמת העולם השנייה - תקופה של אי-ודאות קיצונית. ההשוואה לא מחייבת אסון, אבל היא אומרת שמשהו בזרימת הכסף השתבש בצורה לא שגרתית.\n\nמי שאולי לא חושבים עליו: קרנות הפנסיה שמבצעות איזון תיקים בסוף שנה - כשמניות יורדות ברצף כזה, הן עשויות למכור נכסים אחרים כדי לשמור על המדיניות שלהן.",
+      "importance": 9,
       "topics": [
-        "נדל״ן",
-        "אשראי",
-        "ריסק מימון"
+        "שוק מניות",
+        "מקרו כלכלי",
+        "התנהגות השוק"
       ],
       "tag": "גלובלי"
-    },
-    {
-      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-      "summary": "NVIDIA ירדה 50% תוך פחות מ-50 ימי מסחר - זה אחד הירידות החדות ביותר שראינו במניה בגודל הזה בזמן קצר כל כך.\n\nמה שמעניין הוא המתח שהאנליסטים מתארים: הביזנס של NVIDIA עדיין חזק, ההזמנות ממשיכות - אבל הסיכונים סביב מגבלות ייצוא, תחרות ותמחור יתר שוחקים את האמון. זה לא selloff רגיל.\n\nההשפעה העקיפה: כשמניה כזו יורדת ככה, זה מושך הון החוצה מכל סקטור הסמיקונדקטורים - AMD, Broadcom ואחרות חטפות גם הן. המשקיעים הגדולים בוחרים ריסק-מנג'מנט על פני תשואה.",
-      "importance": 8,
-      "topics": [
-        "סמיקונדוקטור",
-        "AI",
-        "שוק מניות",
-        "חזי"
-      ],
-      "tag": "ארה\"ב"
     },
     {
       "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
@@ -263,6 +235,19 @@
         "עקומת תשואות"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "חקירות ה\"debanking\" נגד JPMorgan ובנקים גדולים אחרים - סגירת חשבונות של לקוחות מטעמים פוליטיים או דתיים - עומדות להיסגר. ממשל טראמפ מאותת שמשרד המשפטים מוריד את הלחץ על הבנקים הגדולים בנושא הזה.\n\nזה חשוב גם לישראל: בנקים ישראלים ועסקים ישראלים שפועלים בארה\"ב דיווחו בשנים האחרונות על קשיים בפתיחת חשבונות ועל ניתוק שירותים - בדיוק הסוג של בעיות שהחקירות האלה היו אמורות לטפל בהן. פחות לחץ רגולטורי על הבנקים אומר פחות תמריץ לשנות את ההתנהגות.",
+      "importance": 8,
+      "topics": [
+        "רגולציה",
+        "בנקים",
+        "פוליטיקה כלכלית"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
@@ -273,7 +258,7 @@
       "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
       "importance": 8,
       "topics": [
-        "AI Safety",
+        "AI",
         "OpenAI",
         "Anthropic"
       ],
@@ -287,8 +272,8 @@
       "importance": 8,
       "topics": [
         "NVIDIA",
-        "Leadership",
-        "Semiconductors"
+        "Jensen Huang",
+        "הנהלה"
       ],
       "published": "Wed, 16 Dec 2026 20:40:00 +0000"
     },
@@ -300,23 +285,10 @@
       "importance": 8,
       "topics": [
         "שבבים",
-        "סחר בין לאומי",
-        "NVIDIA"
+        "סחר",
+        "גיאו-פוליטיקה"
       ],
       "published": "Wed, 16 Dec 2026 15:14:56 +0000"
-    },
-    {
-      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
-      "importance": 7,
-      "topics": [
-        "Tesla",
-        "Robotics",
-        "Regulation"
-      ],
-      "published": "Wed, 16 Dec 2026 22:30:49 +0000"
     },
     {
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -327,7 +299,7 @@
       "topics": [
         "AI",
         "Google",
-        "Cybersecurity"
+        "אבטחה"
       ],
       "published": "Wed, 16 Dec 2026 22:01:11 +0000"
     },
@@ -338,9 +310,9 @@
       "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "importance": 7,
       "topics": [
-        "AI Regulation",
-        "Policy",
-        "Safety"
+        "AI",
+        "רגולציה",
+        "בטיחות"
       ],
       "published": "Wed, 16 Dec 2026 20:48:54 +0000"
     },
@@ -352,8 +324,8 @@
       "importance": 7,
       "topics": [
         "AI",
-        "סייבר",
-        "סטארטאפ"
+        "אבטחת סייבר",
+        "גיוס הון"
       ],
       "published": "Wed, 16 Dec 2026 19:13:34 +0000"
     },
@@ -364,11 +336,24 @@
       "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
       "importance": 7,
       "topics": [
+        "Google",
         "AI",
-        "רגולציה",
-        "Google"
+        "רגולציה"
       ],
       "published": "2026-12-16T13:20:59-05:00"
+    },
+    {
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "אבטחה סייבר",
+        "רגולציה"
+      ],
+      "published": "Wed, 16 Dec 2026 18:47:34 +0000"
     }
   ]
 }
