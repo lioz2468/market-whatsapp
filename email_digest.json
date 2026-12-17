@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T14:08:51.500394+00:00",
+  "generated_at": "2026-12-17T06:45:09.382722+00:00",
   "lookback_hours": 24,
   "world": [
     {
@@ -16,119 +16,120 @@
       "published": "Wed, 16 Dec 2026 01:48:18 -0500"
     },
     {
-      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-      "importance": 8,
-      "topics": [
-        "בינה מלאכותית",
-        "טכנולוגיה"
-      ],
-      "published": "Tue, 15 Dec 2026 18:02:43 GMT"
-    },
-    {
-      "title": "Iran says it has begun to break the US naval blockade: What are its options?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
-      "summary": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
-      "importance": 8,
-      "topics": [
-        "איראן",
-        "ארה\"ב",
-        "ים סוף"
-      ],
-      "published": "Wed, 16 Dec 2026 12:36:18 +0000"
-    },
-    {
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "importance": 7,
-      "topics": [
-        "אוקראינה",
-        "G20",
-        "דיפלומטיה"
-      ],
-      "published": "Wed, 16 Dec 2026 10:02:36 GMT"
-    },
-    {
-      "title": "G20 exposes rifts between Trump and allies on Russia",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "importance": 7,
-      "topics": [
-        "G20",
-        "דיפלומטיה",
-        "רוסיה"
-      ],
-      "published": "Wed, 16 Dec 2026 01:44:27 GMT"
-    },
-    {
       "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Wednesday marks the second day of the largest prisoner swap so far during the ongoing war.",
-      "importance": 7,
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
         "מלחמה"
       ],
-      "published": "Wed, 16 Dec 2026 13:16:43 GMT"
+      "published": "Wed, 16 Dec 2026 14:22:58 GMT"
     },
     {
-      "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
       "importance": 7,
       "topics": [
-        "גרמניה",
-        "פוליטיקה",
-        "הגירה"
-      ],
-      "published": "Tue, 15 Dec 2026 17:02:38 GMT"
-    },
-    {
-      "title": "Why have sanctions failed to make Iran and Russia back down?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-      "summary": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
-      "importance": 7,
-      "topics": [
-        "סנקציות",
-        "גיאופוליטיקה"
-      ],
-      "published": "Wed, 16 Dec 2026 09:43:27 +0000"
-    },
-    {
-      "title": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
-      "summary": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
-      "importance": 7,
-      "topics": [
-        "עזה",
         "ישראל",
-        "זכויות אדם"
+        "סוריה",
+        "האו״ם"
       ],
-      "published": "Wed, 16 Dec 2026 09:26:09 +0000"
+      "published": "Thu, 17 Dec 2026 04:43:02 GMT"
     },
     {
-      "title": "סעודיה מצננת התלהבות, ומציבה תנאים לאיזנקוט: \"אם יסכים - נארח אותו בריאד\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/rkjctle11qg",
-      "summary": "באתר \"אילאף\" ציטטו גורם מבית המלוכה שהבהיר כי העמדה של סעודיה לא השתנתה: \"רק התקדמות ממשית למדינה פלסטינית תוביל לכינון יחסים עם ישראל\". הוא ציין כי \"אם איזנקוט יעמוד בתנאים שלנו, נקבל אותו באופן גלוי בריאד לשיחות ישירות\". האופטימיות של טראמפ - והיעלמות בן סלמאן",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
       "importance": 7,
       "topics": [
-        "סעודיה",
-        "ישראל",
+        "רוסיה",
+        "אירופה",
+        "ביטחון"
+      ],
+      "published": "Wed, 16 Dec 2026 22:15:30 GMT"
+    },
+    {
+      "title": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
+      "summary": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
+      "importance": 7,
+      "topics": [
+        "ונצואולה",
+        "ארה״ב",
         "דיפלומטיה"
       ],
-      "published": "Wed, 16 Dec 2026 14:21:24 +0200"
+      "published": "Thu, 17 Dec 2026 05:59:54 +0000"
+    },
+    {
+      "title": "Arabs bear the brunt of anti-govt protests in Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
+      "summary": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "מתחים קהילתיים"
+      ],
+      "published": "Thu, 17 Dec 2026 04:17:18 +0000"
+    },
+    {
+      "title": "India and EU sign trade deal covering 2 billion people",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
+      "summary": "India and the European Union have signed a landmark free trade agreement covering a market of two billion people.",
+      "importance": 7,
+      "topics": [
+        "הודו",
+        "האיחוד האירופי",
+        "סחר"
+      ],
+      "published": "Thu, 17 Dec 2026 03:35:09 +0000"
+    },
+    {
+      "title": "הגיעה העת לשנות גישה בחזית האיראנית",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/yokra14992850",
+      "summary": "נקודת המוצא לבחינה מחודשת של המדיניות מול איראן צריכה להיות הכרה מפוכחת במגבלות המלחמה האחרונה, שלא השיגה את שלושת יעדי העל: שינוי המשטר, חיסול תוכנית הגרעין וחיסול מערך הטילים, או לכל הפחות גריעה משמעותית ומתמשכת מיכולותיה הצבאיות של איראן",
+      "importance": 7,
+      "topics": [
+        "איראן",
+        "ישראל",
+        "ביטחון"
+      ],
+      "published": "Thu, 17 Dec 2026 07:44:18 +0200"
+    },
+    {
+      "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+      "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+      "importance": 6,
+      "topics": [
+        "קובה",
+        "ארצות הברית",
+        "דיפלומטיה"
+      ],
+      "published": "Wed, 16 Dec 2026 18:35:16 -0500"
+    },
+    {
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "importance": 6,
+      "topics": [
+        "ארצות הברית",
+        "טראמפ",
+        "חוק"
+      ],
+      "published": "Thu, 17 Dec 2026 06:10:50 GMT"
     }
   ],
   "business": [
@@ -143,71 +144,6 @@
         "צ'יפים",
         "מבנה שוק",
         "ריכוז הון"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "JPMorgan ו-Jefferies הורידו את היעדים שלהם למדד S&P 500 לשנת 2027 - ועוד לפני שהשנה הנוכחית הסתיימה. הטריגר: אי הוודאות סביב מינויו של קווין וורש לנגידות הפד.\n\nוורש ידוע כמי שמעדיף ריבית גבוהה יותר ממה שהשוק מתמחר כרגע. אם הוא ייכנס לתפקיד ויישאר עם הגישה הזו, זה ישפיע לא רק על מניות הצמיחה - אלא גם על שוק הנדל\"ן, האשראי הצרכני ועלויות המימון של חברות קטנות ובינוניות שפחות מדברים עליהן.\n\nשווה לשים לב: כשהבנקים הגדולים מתחילים להוריד ציפיות כבר עכשיו, זה בדרך כלל מעיד על שינוי אמיתי בתחזית.",
-      "importance": 8,
-      "topics": [
-        "בורסה",
-        "פד",
-        "תחזוקות"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "source": "TechCrunch",
-      "url": "",
-      "summary": "חברת סטארטאפ בשם Neuralwatt טוענת שפיתחה תוכנה שמאפשרת למרכזי נתונים קיימים לעבד פי שניים יותר בקשות AI - בלי להוסיף תשתית חדשה ובלי לצרוך יותר חשמל.\n\nאם זה עובד בקנה מידה גדול, זה נגע ישיר בלב אחת הבעיות הכי קשות של ענף ה-AI כרגע. חברות כמו NVIDIA ו-AMD בנו את כל הסיפור על עוד שבבים, עוד צריכת חשמל, עוד מגה-מרכזי נתונים. תוכנה שמייעלת את מה שכבר קיים - זה כיוון אחר לגמרי ששווה לעקוב אחריו.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "תשתיות",
-        "אנרגיה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
-      "summary": "Broadcom הפכה לבחירת המניה המובילה של אנליסט אחד בתחום השבבים - והסיבה פשוטה: Anthropic ו-OpenAI מוציאות סכומים עצומים על תשתיות, וברודקום ממוקמת בדיוק שם שהכסף זורם.\n\nבזמן שהשוק מתלבט אם גל ההשקעות ב-AI ימשיך, שתי הלקוחות האלו נותנות לברודקום רוח גב יציבה יחסית. מה שמעניין פה הוא ההשפעה העקיפה: חברות שמספקות רכיבי רשת ואחסון לאותם מרכזי נתונים - גם הן נהנות מאותה מגמה, לפעמים מתחת לרדאר.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "שבבים",
-        "זרימת הון"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Grail's cancer blood test gets U.S. approval",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "בדיקת הדם לאיתור סרטן של Grail קיבלה אישור מה-FDA. הבדיקה נקראת Galleri - דגימת דם אחת שמסוגלת לזהות סימנים של סרטן אצל מבוגרים מגיל 50.\n\nזה לא עוד אישור שגרתי. עד היום, אבחון סרטן דרש לרוב תסמינים, הפניה לרופא ובדיקות ממוקדות. בדיקה שמחפשת סרטן מראש, מדם בלבד, משנה את הלוגיקה כולה.\n\nמי שכדאי לשים לב: חברות ביטוח בריאות - כי שאלת הכיסוי היא הצעד הבא.",
-      "importance": 8,
-      "topics": [
-        "בריאות",
-        "רגולציה",
-        "ביוטכנולוגיה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "source": "CNBC World",
-      "url": "",
-      "summary": "מדד המחירים הסיטונאי בארה\"ב ירד ב-0.1% בנובמבר - נשמע כמו חדשות טובות, אבל הפרטים פחות מחמיאים. אם מוציאים אוכל ואנרגיה, המחירים עלו 0.4% - יותר ממה שציפו. זה אומר שהאינפלציה הבסיסית עדיין לא שוכחת להיות בעייתית. הפד עוקב אחרי המספרים האלה מקרוב לפני כל החלטה על ריבית. שוקי האג\"ח כבר מגיבים - ציפיות להורדות ריבית ב-2025 מתמתנות, וזה משפיע על כולם: משכנתאות, אשראי עסקי, שוק המניות.",
-      "importance": 8,
-      "topics": [
-        "אינפלציה",
-        "מחירים",
-        "מדיניות כספית"
       ],
       "tag": "גלובלי"
     },
@@ -262,111 +198,177 @@
         "מימון"
       ],
       "tag": "ישראל"
+    },
+    {
+      "title": "The ‘godfather’ of technical analysis expected a stock-market correction. What he sees now is worse.",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "ראלף אקמפורה, אחד האנליסטים הטכניים המכובדים בוול סטריט, אמר שהוא ציפה לתיקון - אבל מה שהוא רואה עכשיו נראה לו גרוע יותר. הוא עדיין לא זיהה תחתית, ומחכה לסימנים ספציפיים לפני שהוא מוכן להגיד שהכי גרוע מאחורינו.\n\nמה שמעניין פה: כשאנשים כאלה מדברים בזהירות, זה בדרך כלל שווה יותר מכל הכותרות הרועשות. לא חייבים להיות סוחרים כדי שזה ירגיש רלוונטי.",
+      "importance": 8,
+      "topics": [
+        "תיקון שוק",
+        "טכניקה",
+        "אנליזה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Excess Liquidity Falls Below €2 Trillion, First Time Since 2020",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "עודף הנזילות בגוש היורו ירד מתחת ל-2 טריליון יורו - לראשונה מאז 2020. זה נשמע טכני, אבל הסיפור פה חשוב: הכסף הזול שהבנק המרכזי האירופי הזרים בשנים האחרונות ממשיך להתכווץ, ופחות נזילות במערכת בדרך כלל מתורגמת ללחץ על אשראי, על שווקי איגרות חוב ועל הבנקים שנהנו מהעודפים האלה. זה לא אירוע חד-פעמי - זו מגמה שתשפיע על קצב הורדות הריבית של ה-ECB ב-2025.",
+      "importance": 8,
+      "topics": [
+        "ECB",
+        "נזילות",
+        "מדיניות כספית"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "The Dollar Is On an AI-Fueled Bull Run",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/currencies/the-dollar-is-on-an-ai-fueled-bull-run-7cfe7f5b?mod=rss_markets_main",
+      "summary": "הדולר נמצא בשיא של כמעט שנתיים - וה-AI הוא הסיבה. ההשקעות העצומות בתשתיות בינה מלאכותית מושכות הון לארה\"ב בקצב שלא ראינו, וזה מחזק את הדולר. הטרנד הזה מקבל שם: \"chipdollar\".\n\nההשפעה העקיפה פה מעניינת: דולר חזק מייקר ייצוא אמריקאי ומוזיל סחורות גלובליות - כולל נפט. ולמי שמחזיק נכסים בשקל, שווה לשים לב לאיך הפערים האלה מצטברים לאורך זמן.",
+      "importance": 8,
+      "topics": [
+        "דולר",
+        "AI",
+        "שווקי מטבע"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Fed rate hikes may not quickly bring down inflation — and could damage the economy instead",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "יש ביקורת מעניינת שצצה כרגע על המדיניות של הפד.\n\nהטענה: העלאות הריבית פועלות על הביקוש - אבל האינפלציה של היום מגיעה בעיקר מצד ההיצע. קיצורי שרשרת אספקה, מלחמות, מחסור במשאבים - אלה דברים שריבית גבוהה פשוט לא מסוגלת לפתור.\n\nהבעיה היא שבניסיון לרסן את האינפלציה בכלי הלא-נכון, הפד עלול להאט את הצמיחה מבלי שהמחירים ירדו בהתאם. זה בדיוק הרצף שמוביל לסטגפלציה - ומי שמשלם את המחיר הוא שוק העבודה.",
+      "importance": 8,
+      "topics": [
+        "פד",
+        "אינפלציה",
+        "ריבית"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "מניות הבנקים בארה\"ב ירדו 12 ימים רצופים - וזה כבר שוק דובי רשמי למגזר. שני הדברים שמדאיגים את המשקיעים: עקום תשואות שמתיישר (פחות רווחיות לבנקים) וסיכוני סייבר שהפכו לנושא רציני יותר ויותר. ההשפעה העקיפה פה מעניינת - ביטוח סייבר, חברות אבטחת מידע פיננסית, ואפילו פינטק עשויים לספוג את גלי הזעזועים. כשהבנקים בלחץ, כל מה שתלוי באשראי זול - נדל\"ן, רכישות ממונפות, חברות קטנות - מרגיש את זה.",
+      "importance": 8,
+      "topics": [
+        "בנקים",
+        "שוק מניות",
+        "עקומת תשואות"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
     {
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
       "importance": 8,
       "topics": [
-        "AI",
-        "רגולציה",
-        "אנטי-טראסט"
+        "AI Safety",
+        "OpenAI",
+        "Anthropic"
       ],
-      "published": "2026-12-16T08:13:06-05:00"
+      "published": "Thu, 17 Dec 2026 00:21:58 +0000"
     },
     {
-      "title": "עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/cyera-raises-1b-over-20b-valuation/",
-      "summary": "הסטארטאפ הישראלי Cyera לא עוצר: היום (ד'), חצי שנה בלבד אחרי שהכפיל את השווי שלו והשלים גיוס ענק, הוא מודיע שוב על השלמת סבב גיוס נוסף בהיקף אדיר של מיליארד דולר. הסבב הנוכחי בוצע על פי הערכת שווי של 20 מיליארד דולר – זינוק של כ-67% בהשוואה לשווי הקודם, שעמד על 12 מיליארד דולר. השווי כיום […] The post עוקפת את וויז בסבב: Cyera גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר appeared first on גיקטיי",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
       "importance": 8,
-      "topics": [
-        "גיוס הון",
-        "סטארטאפים",
-        "סייבר"
-      ],
-      "published": "Wed, 16 Dec 2026 11:30:47 +0000"
-    },
-    {
-      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "importance": 7,
-      "topics": [
-        "אבטחת סייבר",
-        "AI"
-      ],
-      "published": "Tue, 15 Dec 2026 23:48:41 +0000"
-    },
-    {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "importance": 7,
       "topics": [
         "NVIDIA",
-        "AI",
-        "מודלים"
+        "Leadership",
+        "Semiconductors"
       ],
-      "published": "Tue, 15 Dec 2026 21:34:10 +0000"
+      "published": "Wed, 16 Dec 2026 20:40:00 +0000"
     },
     {
-      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
-      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
-        "וריות אוטונומיות",
-        "Tesla"
-      ],
-      "published": "Tue, 15 Dec 2026 17:25:56 +0000"
-    },
-    {
-      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "summary": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms. Beginning Wednesday, children on Instagram and […]",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
-        "Meta",
-        "רשתות חברתיות"
-      ],
-      "published": "2026-12-16T08:30:00-05:00"
-    },
-    {
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
       "source": "Ars Technica",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+      "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+      "importance": 8,
+      "topics": [
+        "שבבים",
+        "סחר בין לאומי",
+        "NVIDIA"
+      ],
+      "published": "Wed, 16 Dec 2026 15:14:56 +0000"
+    },
+    {
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+      "summary": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "importance": 7,
+      "topics": [
+        "Tesla",
+        "Robotics",
+        "Regulation"
+      ],
+      "published": "Wed, 16 Dec 2026 22:30:49 +0000"
+    },
+    {
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
       "importance": 7,
       "topics": [
         "AI",
         "Google",
-        "DeepMind"
+        "Cybersecurity"
       ],
-      "published": "Tue, 15 Dec 2026 18:00:31 +0000"
+      "published": "Wed, 16 Dec 2026 22:01:11 +0000"
     },
     {
-      "title": "מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\"",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/meta-responds-israel-whatsapp-ai-agents-injunction-instinct/",
-      "summary": "לאחר שבית המשפט המחוזי בירושלים הטיל הבוקר (ד') פצצה בדמות צו מניעה זמני האוסר על מטא לחסום סוכני AI חיצוניים ב-WhatsApp בישראל, ענקית הטכנולוגיה משיבה אש. בתגובה לפניית גיקטיים, מטא תוקפת ישירות את המהלך של רשות התחרות וטוענת כי אין לו הצדקה. \"אין שום סיבה להתערבות של רשות התחרות\" \"בשורה התחתונה, אין שום סיבה להתערבות […] The post מטא תוקפת את צו המניעה בישראל: \"אין שום סיבה להתערבות\" appeared fi",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "importance": 7,
+      "topics": [
+        "AI Regulation",
+        "Policy",
+        "Safety"
+      ],
+      "published": "Wed, 16 Dec 2026 20:48:54 +0000"
+    },
+    {
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "סייבר",
+        "סטארטאפ"
+      ],
+      "published": "Wed, 16 Dec 2026 19:13:34 +0000"
+    },
+    {
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
       "importance": 7,
       "topics": [
         "AI",
         "רגולציה",
-        "מטא"
+        "Google"
       ],
-      "published": "Wed, 16 Dec 2026 13:15:42 +0000"
+      "published": "2026-12-16T13:20:59-05:00"
     }
   ]
 }
