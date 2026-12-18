@@ -1,45 +1,32 @@
 {
-  "generated_at": "2026-12-18T06:45:12.861680+00:00",
+  "generated_at": "2026-12-18T09:21:37.333373+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
       "importance": 8,
       "topics": [
         "אוקראינה",
-        "ארצות הברית",
-        "גיאופוליטיקה"
-      ],
-      "published": "Thu, 17 Dec 2026 14:55:05 GMT"
-    },
-    {
-      "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss",
-      "summary": "The Defence Ministry says targets included a key NATO airbase, drone and explosives makers, and energy sites.",
-      "importance": 8,
-      "topics": [
-        "רומניה",
         "רוסיה",
-        "NATO"
+        "קונפליקט"
       ],
-      "published": "Fri, 18 Dec 2026 03:39:16 +0000"
+      "published": "Fri, 18 Dec 2026 08:07:32 GMT"
     },
     {
-      "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-      "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+      "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
       "importance": 7,
       "topics": [
-        "ארה״ב",
+        "פיליפינים",
         "פוליטיקה",
         "משפט"
       ],
-      "published": "Thu, 17 Dec 2026 07:13:24 -0500"
+      "published": "Thu, 17 Dec 2026 05:22:33 -0500"
     },
     {
       "title": "Is Cuba next? Trump ramps up pressure on Havana",
@@ -55,97 +42,98 @@
       "published": "Thu, 17 Dec 2026 04:21:11 -0500"
     },
     {
-      "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-      "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "importance": 7,
       "topics": [
-        "טכנולוגיה",
-        "רגולציה",
-        "אירופה"
-      ],
-      "published": "Thu, 17 Dec 2026 14:03:48 GMT"
-    },
-    {
-      "title": "Can AI Break the Locks Protecting Your Data?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
-      "summary": "AI labs say they've found weaknesses in some of the cryptography that protects the internet.",
-      "importance": 7,
-      "topics": [
-        "בינה מלאכותית",
-        "קיברנטיקה",
+        "סייבר",
+        "אבטחה",
         "טכנולוגיה"
       ],
-      "published": "Fri, 18 Dec 2026 05:57:59 +0000"
-    },
-    {
-      "title": "Israelis block roads in violent anti-government protests",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-      "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "מחאה",
-        "פוליטיקה"
-      ],
-      "published": "Fri, 18 Dec 2026 03:53:14 +0000"
-    },
-    {
-      "title": "Cuba strengthens defences as US military pressure mounts",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-      "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
-      "importance": 7,
-      "topics": [
-        "קובה",
-        "ארה\"ב",
-        "ביטחון"
-      ],
-      "published": "Fri, 18 Dec 2026 03:46:28 +0000"
-    },
-    {
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-      "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-      "importance": 6,
-      "topics": [
-        "פיליפינים",
-        "פוליטיקה"
-      ],
-      "published": "Thu, 17 Dec 2026 05:22:33 -0500"
+      "published": "Fri, 18 Dec 2026 00:32:48 GMT"
     },
     {
       "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
       "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "importance": 6,
+      "importance": 7,
       "topics": [
         "עזה",
         "מצרים",
-        "דיפלומטיה"
+        "שלום"
       ],
       "published": "Fri, 18 Dec 2026 02:02:10 GMT"
+    },
+    {
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "importance": 7,
+      "topics": [
+        "יפן",
+        "כלכלה",
+        "ריבית"
+      ],
+      "published": "Fri, 18 Dec 2026 08:12:12 GMT"
+    },
+    {
+      "title": "Japan hikes interest rates to highest level since 1995",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
+      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+      "importance": 7,
+      "topics": [
+        "יפן",
+        "כלכלה",
+        "ריבית"
+      ],
+      "published": "Fri, 18 Dec 2026 08:44:43 +0000"
+    },
+    {
+      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
+      "summary": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "סוריה",
+        "שלום האו\"ם"
+      ],
+      "published": "Fri, 18 Dec 2026 07:49:13 +0000"
+    },
+    {
+      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
+      "summary": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "דיפלומטיה",
+        "גזה"
+      ],
+      "published": "Fri, 18 Dec 2026 07:30:34 +0000"
+    },
+    {
+      "title": "US military strike on boat in the Caribbean kills three people",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
+      "summary": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
+      "importance": 7,
+      "topics": [
+        "ארצות הברית",
+        "קריבי",
+        "בטחון"
+      ],
+      "published": "Fri, 18 Dec 2026 07:23:53 +0000"
     }
   ],
   "business": [
-    {
-      "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
-      "summary": "ה-S&P 500 בדרך לרשום ירידות בארבעת החודשים האחרונים של השנה - דבר שלא קרה מאז 1941. החודש לבד הוא כבר מינוס 5%.\n\nמה שמעניין פה הוא לא הירידה עצמה, אלא הדפוס. 1941 היה ערב כניסת ארה\"ב למלחמת העולם השנייה - תקופה של אי-ודאות קיצונית. ההשוואה לא מחייבת אסון, אבל היא אומרת שמשהו בזרימת הכסף השתבש בצורה לא שגרתית.\n\nמי שאולי לא חושבים עליו: קרנות הפנסיה שמבצעות איזון תיקים בסוף שנה - כשמניות יורדות ברצף כזה, הן עשויות למכור נכסים אחרים כדי לשמור על המדיניות שלהן.",
-      "importance": 9,
-      "topics": [
-        "שוק מניות",
-        "מקרו כלכלי",
-        "התנהגות השוק"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
       "source": "MarketWatch",
@@ -186,17 +174,17 @@
       "tag": "ישראל"
     },
     {
-      "title": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-      "source": "WSJ Markets",
+      "title": "פאלו אלטו תשלם חצי מיליארד דולר על סטארטאפ ישראלי שהוקם לפני 3 שנים",
+      "source": "גיקטיים",
       "url": "",
-      "summary": "חקירות ה\"debanking\" נגד JPMorgan ובנקים גדולים אחרים - סגירת חשבונות של לקוחות מטעמים פוליטיים או דתיים - עומדות להיסגר. ממשל טראמפ מאותת שמשרד המשפטים מוריד את הלחץ על הבנקים הגדולים בנושא הזה.\n\nזה חשוב גם לישראל: בנקים ישראלים ועסקים ישראלים שפועלים בארה\"ב דיווחו בשנים האחרונות על קשיים בפתיחת חשבונות ועל ניתוק שירותים - בדיוק הסוג של בעיות שהחקירות האלה היו אמורות לטפל בהן. פחות לחץ רגולטורי על הבנקים אומר פחות תמריץ לשנות את ההתנהגות.",
-      "importance": 8,
+      "summary": "חצי מיליארד דולר על סטארטאפ בן 3 שנים - זה האקזיט של Clutch Security לפאלו אלטו נטוורקס, ומה שהופך אותו למיוחד הוא הכפולה: פי 17.5 על סך הגיוסים.\n\nפאלו אלטו ממשיכה לקנות בקצב מהיר - זו הרכישה הרביעית הישראלית שמדווחים עליה בשבועיים האחרונים. מה שמעניין פה מעבר לסכום: כשחברת סייבר גדולה קונה כל כך הרבה סטארטאפים בזמן קצר, זה בדרך כלל אומר שהיא רואה פער אסטרטגי שצריך לסגור מהר.",
+      "importance": 9,
       "topics": [
-        "רגולציה",
-        "בנקים",
-        "פוליטיקה כלכלית"
+        "סייבר",
+        "M&A",
+        "סטארטאפ"
       ],
-      "tag": "גלובלי"
+      "tag": "ישראל"
     },
     {
       "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
@@ -262,6 +250,19 @@
         "ניוויידה"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "הקנס הגדול ביותר שאי פעם הוטל תחת חוק השירותים הדיגיטלי של האיחוד האירופי נפל על TikTok - 2 מיליארד דולר, ובנוסף דרישה לבטל את ה\"גלילה האינסופית\" שמחזיקה משתמשים על המסך.\n\nהאיחוד האירופי טוען שהאפליקציה פועלת כמו מכונת מזל - מתוכננת להוציא שליטה מהמשתמש, לא לשרת אותו. זה עוד מקרה שבו רגולטורים מנסים לעצב מחדש איך פלטפורמות סושיאל מדיה עובדות - ואם TikTok תציית, לחברות כמו Meta ו-YouTube יש סיבה טובה לחשוש מה יגיע אליהן בתור.",
+      "importance": 8,
+      "topics": [
+        "רגולציה",
+        "טכנולוגיה",
+        "מדיה חברתית"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
@@ -272,9 +273,9 @@
       "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
       "importance": 8,
       "topics": [
-        "מוליכי למחצה",
         "Apple",
-        "Micron"
+        "מוליכים למחצה",
+        "שרשרת הספקה"
       ],
       "published": "Thu, 17 Dec 2026 19:51:27 +0000"
     },
@@ -285,10 +286,37 @@
       "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
       "importance": 8,
       "topics": [
-        "טכנולוגיה ביו",
-        "פריצת דרך"
+        "ביוטכנולוגיה",
+        "חדשנות",
+        "AI"
       ],
       "published": "Thu, 17 Dec 2026 13:00:01 +0000"
+    },
+    {
+      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+      "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+      "importance": 8,
+      "topics": [
+        "רגולציה",
+        "TikTok",
+        "DSA"
+      ],
+      "published": "Thu, 17 Dec 2026 13:10:27 +0000"
+    },
+    {
+      "title": "\"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד אירו",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/eu-fines-tiktok-1-91-billion-dsa-addictive-design/",
+      "summary": "אם מצאתם את עצמכם פעם גוללים בטיקטוק בשתיים בלילה ולא מבינים לאן נעלמו שלוש השעות האחרונות, בנציבות האירופית חושבים שזה לא מקרי, אלא מדיניות מכוונת של הענקית הסינית, מדיניות שהפרה לכאורה את חוקי האיחוד. היום (ה') הטיל האיחוד האירופי קנס תקדימי של 1.91 מיליארד אירו על טיקטוק, במסגרת חוק השירותים הדיגיטליים או בקיצור ה-DSA. מדובר […] The post \"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד איר",
+      "importance": 8,
+      "topics": [
+        "רגולציה",
+        "טיקטוק",
+        "אנטי-טראסט"
+      ],
+      "published": "Thu, 17 Dec 2026 14:05:16 +0000"
     },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -299,7 +327,7 @@
       "topics": [
         "AI",
         "בטיחות",
-        "אתיקה"
+        "Grok"
       ],
       "published": "Thu, 17 Dec 2026 22:16:36 +0000"
     },
@@ -312,22 +340,9 @@
       "topics": [
         "רגולציה",
         "שבבים",
-        "NVIDIA"
+        "אבטחה לאומית"
       ],
       "published": "Thu, 17 Dec 2026 19:55:41 +0000"
-    },
-    {
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "מודלים",
-        "Mistral"
-      ],
-      "published": "Thu, 17 Dec 2026 18:29:37 +0000"
     },
     {
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
@@ -351,22 +366,9 @@
       "topics": [
         "AI",
         "OpenAI",
-        "אבטחה"
+        "סייבר"
       ],
       "published": "2026-12-17T13:53:08-05:00"
-    },
-    {
-      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
-      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "אבטחה",
-        "מוליכי למחצה"
-      ],
-      "published": "Thu, 17 Dec 2026 16:51:38 +0000"
     }
   ]
 }
