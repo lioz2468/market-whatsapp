@@ -1,256 +1,138 @@
 {
-  "generated_at": "2026-12-18T09:21:37.333373+00:00",
+  "generated_at": "2026-12-19T09:00:40.277630+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
       "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "קונפליקט"
-      ],
-      "published": "Fri, 18 Dec 2026 08:07:32 GMT"
-    },
-    {
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-      "summary": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
-      "importance": 7,
-      "topics": [
-        "פיליפינים",
-        "פוליטיקה",
-        "משפט"
-      ],
-      "published": "Thu, 17 Dec 2026 05:22:33 -0500"
-    },
-    {
-      "title": "Is Cuba next? Trump ramps up pressure on Havana",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio",
-      "summary": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
-      "importance": 7,
-      "topics": [
-        "קובה",
+        "דרום קוריאה",
         "ארה״ב",
         "גיאופוליטיקה"
       ],
-      "published": "Thu, 17 Dec 2026 04:21:11 -0500"
+      "published": "Sat, 19 Dec 2026 08:55:02 +0000"
     },
     {
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "importance": 7,
-      "topics": [
-        "סייבר",
-        "אבטחה",
-        "טכנולוגיה"
-      ],
-      "published": "Fri, 18 Dec 2026 00:32:48 GMT"
-    },
-    {
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "importance": 7,
-      "topics": [
-        "עזה",
-        "מצרים",
-        "שלום"
-      ],
-      "published": "Fri, 18 Dec 2026 02:02:10 GMT"
-    },
-    {
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
       "importance": 7,
       "topics": [
         "יפן",
-        "כלכלה",
-        "ריבית"
+        "סין",
+        "הוצאות הגנה"
       ],
-      "published": "Fri, 18 Dec 2026 08:12:12 GMT"
+      "published": "Sat, 19 Dec 2026 03:10:23 GMT"
     },
     {
-      "title": "Japan hikes interest rates to highest level since 1995",
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-      "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+      "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
       "importance": 7,
       "topics": [
-        "יפן",
-        "כלכלה",
-        "ריבית"
+        "ישראל",
+        "הפלסטינים",
+        "גדה המערבית"
       ],
-      "published": "Fri, 18 Dec 2026 08:44:43 +0000"
+      "published": "Sat, 19 Dec 2026 08:41:21 +0000"
     },
     {
-      "title": "UN envoys demand accountability over Israeli killing of peacekeepers",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/un-envoys-demand-accountability-over-israeli-killing-of-peacekeepers?traffic_source=rss",
-      "summary": "UN envoys demand accountability after an Israeli attack on a UN facility killed four Nepalese peacekeepers in Syria.",
+      "title": "מה באמת מחכה לגדי איזנקוט בפגישה עם טראמפ במאר א-לאגו",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/syif837wqx",
+      "summary": "הסובבים את איזנקוט מביאים איתם ניסיון ביטחוני רחב וראוי להערכה, אבל יש כמה דברים שעל ראש הממשלה לעשות - להזמין את שורד השבי עומר שם טוב לנסיעה, לקחת שי לנשיא ולהתלבש בהתאם",
       "importance": 7,
+      "topics": [
+        "ישראל",
+        "ארה\"ב",
+        "דיפלומטיה"
+      ],
+      "published": "Sat, 19 Dec 2026 10:02:34 +0200"
+    },
+    {
+      "title": "טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | דיווח",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
+      "summary": "ארבעה ימים לפני הפגישה המתוכננת בין נשיא ארה\"ב לראש הממשלה איזנקוט, דיווח הניו יורק טיימס כי הממשל מקדם, תוך עקיפת הקונגרס שעומד לעבור לשליטת המפלגה הדמוקרטית, עסקאות למכירת נשק התקפי לישראל. בכירה דמוקרטית: \"לבטל את המהלך ומיד\"",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "ארה\"ב",
+        "דיפלומטיה"
+      ],
+      "published": "Sat, 19 Dec 2026 07:25:21 +0200"
+    },
+    {
+      "title": "נערכים לפלישה? בצבא ארה\"ב ערכו דיון חשאי בעניין קובה | דיווח",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/syo6lp7wml",
+      "summary": "ב-CNN דיווחו מפי גורמים כי ראש הסגל של הגסת' כינס דיון חשאי עם בכירים בצבא ארה\"ב. על הכוונת: קובה - שאיימה להגיב \"בכל הכוח\". בדיון תוכננה לפי הטענות כניסה קרקעית, מבלי להסתמך על חיל הים שנמצא ברובו במזרח התיכון. גורמים העידו: המבצע האפשרי מסתמך על כוחות מפלורידה השכנה למדינת האי",
+      "importance": 7,
+      "topics": [
+        "קובה",
+        "ארה\"ב",
+        "גיאופוליטיקה"
+      ],
+      "published": "Sat, 19 Dec 2026 04:24:43 +0200"
+    },
+    {
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "importance": 6,
+      "topics": [
+        "צ'ילה",
+        "אסון"
+      ],
+      "published": "Fri, 18 Dec 2026 21:18:24 GMT"
+    },
+    {
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "importance": 6,
       "topics": [
         "ישראל",
         "סוריה",
-        "שלום האו\"ם"
+        "שלום בינלאומי"
       ],
-      "published": "Fri, 18 Dec 2026 07:49:13 +0000"
+      "published": "Sat, 19 Dec 2026 08:53:59 +0000"
     },
     {
-      "title": "Israel’s Defence Minister Lieberman to meet Board of Peace: How will it go?",
+      "title": "Somali refugees in the US face deportation under new plans",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israels-defence-minister-lieberman-to-meet-board-of-peace-how-will-it-go?traffic_source=rss",
-      "summary": "Experts anticipate Israel's new government may show greater willingness to advance the stalled Gaza peace plan.",
-      "importance": 7,
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+      "importance": 6,
+      "topics": [
+        "ארה״ב",
+        "פליטים",
+        "מדיניות"
+      ],
+      "published": "Sat, 19 Dec 2026 08:27:11 +0000"
+    },
+    {
+      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "importance": 6,
       "topics": [
         "ישראל",
-        "דיפלומטיה",
-        "גזה"
+        "ארה״ב",
+        "צבא"
       ],
-      "published": "Fri, 18 Dec 2026 07:30:34 +0000"
-    },
-    {
-      "title": "US military strike on boat in the Caribbean kills three people",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/18/us-military-strike-on-boat-in-the-caribbean-kills-three-people?traffic_source=rss",
-      "summary": "A fourth such strike in three weeks, with the Trump administration having killed more than 250 people on vessels.",
-      "importance": 7,
-      "topics": [
-        "ארצות הברית",
-        "קריבי",
-        "בטחון"
-      ],
-      "published": "Fri, 18 Dec 2026 07:23:53 +0000"
+      "published": "Sat, 19 Dec 2026 07:49:57 +0000"
     }
   ],
   "business": [
-    {
-      "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
-      "summary": "הבנק המרכזי האירופי העלה ריבית בפעם השלישית השנה - בעוד בנק אנגליה עצר. שני הבנקים הגדולים של אירופה הולכים בכיוונים שונים, וגם בפד האמריקאי יש חילוקי דעות. הנקודה המחלקת: עד כמה זעזוע האנרגיה מהמלחמה באיראן עדיין מזין אינפלציה.\n\nכשהבנקים המרכזיים לא מסונכרנים - שערי החליפין זזים בחדות. זה משפיע ישירות על חברות ישראליות שמייצאות לאירופה, וגם על הריבית שהבנק של ישראל יצטרך להסביר למה הוא לא עוקב אחריה.",
-      "importance": 9,
-      "topics": [
-        "בנקים מרכזיים",
-        "ריבית",
-        "אינפלציה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
-      "summary": "שר המסחר האמריקאי לוטניק הגן בסנאט על הקצב שבו ממשל טראמפ מגביל את מכירת שבבי AI לסין - ובמרכז הדיון: שבבי NVIDIA.\n\nזה לא רק ענין של ביטחון לאומי. הגבלות יצוא על שבבים מתקדמים משפיעות ישירות על הכנסות NVIDIA מהשוק הסיני, על חברות ענן שבנו את התשתיות שלהן סביב הציוד הזה, ועל כל שרשרת האספקה - מייצרני זיכרון ועד ספקי אנרגיה למרכזי נתונים.\n\nכשוושינגטון מתלבטת בקצב, השוק מתמחר סיכון.",
-      "importance": 9,
-      "topics": [
-        "ביטחון לאומי",
-        "שבבים",
-        "סחר עם סין"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Elbit awarded $5b missiles contracts by Germany",
-      "source": "גלובס כללי",
-      "url": "",
-      "summary": "אלביט זכתה בחוזי טילים מגרמניה בהיקף של 5 מיליארד דולר - יותר מכל עסקת חץ 3 שנחתמה עד היום, כולל ההרחבות שלה.\n\nזה לא רק הישג של אלביט. זה סימן לכמה מהר גרמניה בונה מחדש את עצמה צבאית. הביקוש לתעשיית הביטחון הישראלית ממשיך לגדול - ולא רק מגרמניה. חברות כמו רפאל ותעשייה אווירית עשויות גם הן ליהנות מהגל הזה, כשאירופה ממשיכה להגדיל תקציבי ביטחון בקצב שלא ראינו עשרות שנים.",
-      "importance": 9,
-      "topics": [
-        "הגנה",
-        "גרמניה",
-        "פרוקיורמנט"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "פאלו אלטו תשלם חצי מיליארד דולר על סטארטאפ ישראלי שהוקם לפני 3 שנים",
-      "source": "גיקטיים",
-      "url": "",
-      "summary": "חצי מיליארד דולר על סטארטאפ בן 3 שנים - זה האקזיט של Clutch Security לפאלו אלטו נטוורקס, ומה שהופך אותו למיוחד הוא הכפולה: פי 17.5 על סך הגיוסים.\n\nפאלו אלטו ממשיכה לקנות בקצב מהיר - זו הרכישה הרביעית הישראלית שמדווחים עליה בשבועיים האחרונים. מה שמעניין פה מעבר לסכום: כשחברת סייבר גדולה קונה כל כך הרבה סטארטאפים בזמן קצר, זה בדרך כלל אומר שהיא רואה פער אסטרטגי שצריך לסגור מהר.",
-      "importance": 9,
-      "topics": [
-        "סייבר",
-        "M&A",
-        "סטארטאפ"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "הסנאט האמריקאי אישר חוק שאוסר על רכבים מחוברים מסין להיכנס לשוק האמריקאי - לפחות עד 2042. זה לא רק על מכוניות: הכוונה לכל רכיב טכנולוגי מחובר שמקורו בסין או במדינות \"יריבות\" אחרות.\n\nההשפעה העקיפה מעניינת לא פחות - יצרניות שבבים ורכיבי תקשורת אמריקאיות ואירופאיות עומדות להרוויח מזה, וחברות רכב שתלויות כיום בשרשרת אספקה סינית יצטרכו לבנות הכל מחדש. תהליך שעולה כסף וזמן, אבל גם פותח הזדמנויות לספקים אחרים.",
-      "importance": 8,
-      "topics": [
-        "רכב חשמלי",
-        "סין",
-        "רגולציה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "TSMC מאשרת השקעה של 22.6 מיליארד דולר בטקסס - זה מעבר לסתם הרחבה, זה מהלך אסטרטגי שמשנה את מפת ייצור השבבים בעולם.\n\nעד היום כמעט כל הייצור המתקדם של TSMC היה בטייוואן. ההחלטה לעגן נתח משמעותי מהייצור בארה\"ב מורידה סיכון גיאופוליטי מכל מי שתלוי בשבבים שלהם - ואנחנו מדברים על כמעט כל תעשיית הטכנולוגיה.\n\nמי שפחות ברור שיושפע: חברות ביטוח, בנקים ומשקיעים שמחזיקים חשיפה לסיכון טייוואן - פה הסיכון פשוט ירד קצת.",
-      "importance": 8,
-      "topics": [
-        "תשתיות",
-        "חצי-מוליכים",
-        "TSMC"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "What to Expect From Today's Knife-Edge BOE Decision",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "הבנק המרכזי של בריטניה מחליט היום אם להעלות את הריבית מעל 4% לראשונה מזה יותר משנה. שני שלישים מהכלכלנים שסקרה Bloomberg מצפים לעלייה ל-4.25%, והשאר חוזים הקפאה.\n\nזו לא רק החלטה בריטית. מה שה-BOE עושה משפיע ישירות על כיוון שבו הבנקים המרכזיים באירופה מסתכלים, ומשם גם על ציפיות הריבית בישראל. כשהריבית עולה בלונדון, עלויות המימון של חברות שמגייסות חוב בחוץ עולות גם הן.",
-      "importance": 8,
-      "topics": [
-        "בנק אנגליה",
-        "ריבית",
-        "בריטניה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "The Search for Value in the Stock Market Has Become Really Weird",
-      "source": "WSJ Markets",
-      "url": "",
-      "summary": "משהו חריג קורה בשוק המניות האמריקאי - קורה עכשיו בפעם השנייה בהיסטוריה: מניות ה\"ערך\" (value) יקרות יותר ממניות הצמיחה. זה הפוך לגמרי מהנורמה שכולנו הכרנו.\n\nמניות ערך אמורות להיות \"הזולות\" - בנקים, תעשייה, חברות יציבות. מניות צמיחה, כמו טק, אמורות להיסחר בפרמיה. כרגע זה התהפך.\n\nלמשקיעים שבנו תיקים על ההנחה שצמיחה = יקר וערך = זול, יש כאן בעיה אמיתית. שווה לשים לב לאיפה הכסף הגדול מתחיל לזוז.",
-      "importance": 8,
-      "topics": [
-        "שווקים",
-        "ערך גדילה",
-        "אסטרטגיה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "שני החודשים הקרובים עשויים לקבוע את עתידו של ג'נסן הואנג ב-NVIDIA. הסיפור: מישהו בוושינגטון הורה ל-NVIDIA לנתק לקוח שבקנה בסינגפור - ועכשיו מתנהל ויכוח על מה בדיוק נאמר, מתי, ומי ידע. לוטניק (מזכיר המסחר) צפוי להעיד, וזה יכול לשנות את כל המשחק.\n\nההשפעה העקיפה: חברות ביניים שמוכרות ציוד לשווקים אסייתיים נמצאות ב-limbo מלא - לא ברור אילו עסקאות מותרות ואילו לא. וגם AMD ו-Intel עוקבות מקרוב, כי כל הגדרה רגולטורית חדשה תשפיע עליהן בדיוק באותה מידה.",
-      "importance": 8,
-      "topics": [
-        "סמינריום",
-        "רגולציה",
-        "ניוויידה"
-      ],
-      "tag": "ארה\"ב"
-    },
     {
       "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
       "source": "MarketWatch",
@@ -263,112 +145,147 @@
         "מדיה חברתית"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
+      "summary": "מתקפות סייבר ממוקדות פגעו בבנקים אמריקאים - והחשד מופנה לסין וגורמי מדינה אחרים. לפי WSJ, המטרה לא הייתה כסף אלא מידע: תוקפים ניסו ללמוד איך המערכת הפיננסית האמריקאית עובדת מבפנים.\n\nזה שינוי חשוב. מתקפות ריגול על תשתיות פיננסיות מגיעות בדרך כלל לפני משהו גדול יותר - הן מאפשרות להבין נקודות תורפה, לא רק לגנוב.\n\nההשפעה העקיפה: חברות אבטחת סייבר פיננסית ייהנו מגל השקעות חדש, וסביר שנראה לחץ רגולטורי לסטנדרטים מחמירים יותר בכל הסקטור.",
+      "importance": 8,
+      "topics": [
+        "סייבר",
+        "בנקאות",
+        "אבטחה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "מדד שנחשב \"אינדיקטור המקדימים של האינדיקטורים המקדימים\" מדליק נורות אדומות על צמיחת רווחים ב-2026.\n\nהרעיון פשוט: יש מדדים שמנבאים את הכלכלה, ויש מדדים שמנבאים אותם. כשהשכבה העמוקה יותר מתחילה להתרכך - זה מגיע לרווחי החברות בפיגור של כמה רבעונים.\n\nמי שצריך לשים לב במיוחד: חברות מחזוריות - תעשייה, חומרי גלם, צרכנות לא הכרחית. הן הראשונות לספוג כשהרוח משתנה כיוון.",
+      "importance": 8,
+      "topics": [
+        "מדדים כלכליים",
+        "רווחיות",
+        "דוחות רוחים"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Europe Set to Cut Off Russian LNG Supplies on Jan. 1",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "אירופה מנתקת את עצמה מ-LNG רוסי החל מה-1 בינואר - והתזמון לא יכול היה להיות גרוע יותר. המאגרים ביבשת נמוכים מהרגיל, חשבונות החשמל עולים, והחורף עוד לפנינו. זה לא איום ריק - זה חוק שנכנס לתוקף בעוד ימים ספורים.\n\nמי שכדאי לשים לב אליו מעבר לאנרגיה: תעשיות שצורכות גז בכמויות גדולות באירופה - כימיה, פלדה, ייצור - עלולות לספוג עלויות גבוהות יותר, מה שמשפיע על שרשראות אספקה גלובליות. וגם ספינות ה-LNG שנשאו גז רוסי צריכות עכשיו למצוא עבודה אחרת.",
+      "importance": 8,
+      "topics": [
+        "LNG",
+        "אנרגיה",
+        "רגולציה",
+        "אירופה"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028.",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
       "importance": 8,
       "topics": [
-        "Apple",
-        "מוליכים למחצה",
-        "שרשרת הספקה"
-      ],
-      "published": "Thu, 17 Dec 2026 19:51:27 +0000"
-    },
-    {
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
-      "importance": 8,
-      "topics": [
-        "ביוטכנולוגיה",
-        "חדשנות",
+        "אנטי-טראסט",
+        "רגולציה",
         "AI"
       ],
-      "published": "Thu, 17 Dec 2026 13:00:01 +0000"
+      "published": "2026-12-18T17:37:33-05:00"
     },
     {
-      "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "Anthropic"
+      ],
+      "published": "Fri, 18 Dec 2026 17:00:22 +0000"
+    },
+    {
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "source": "Wired",
-      "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-      "summary": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
       "importance": 8,
-      "topics": [
-        "רגולציה",
-        "TikTok",
-        "DSA"
-      ],
-      "published": "Thu, 17 Dec 2026 13:10:27 +0000"
-    },
-    {
-      "title": "\"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד אירו",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/eu-fines-tiktok-1-91-billion-dsa-addictive-design/",
-      "summary": "אם מצאתם את עצמכם פעם גוללים בטיקטוק בשתיים בלילה ולא מבינים לאן נעלמו שלוש השעות האחרונות, בנציבות האירופית חושבים שזה לא מקרי, אלא מדיניות מכוונת של הענקית הסינית, מדיניות שהפרה לכאורה את חוקי האיחוד. היום (ה') הטיל האיחוד האירופי קנס תקדימי של 1.91 מיליארד אירו על טיקטוק, במסגרת חוק השירותים הדיגיטליים או בקיצור ה-DSA. מדובר […] The post \"כמו מכונת מזל\": טיקטוק חוטפת קנס עתק של 1.91 מיליארד איר",
-      "importance": 8,
-      "topics": [
-        "רגולציה",
-        "טיקטוק",
-        "אנטי-טראסט"
-      ],
-      "published": "Thu, 17 Dec 2026 14:05:16 +0000"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "importance": 7,
       "topics": [
         "AI",
-        "בטיחות",
-        "Grok"
-      ],
-      "published": "Thu, 17 Dec 2026 22:16:36 +0000"
-    },
-    {
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
         "שבבים",
-        "אבטחה לאומית"
+        "רגולציה"
       ],
-      "published": "Thu, 17 Dec 2026 19:55:41 +0000"
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000"
     },
     {
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "importance": 7,
-      "topics": [
-        "Nvidia",
-        "רגולציה",
-        "שבבים"
-      ],
-      "published": "Thu, 17 Dec 2026 17:42:57 +0000"
-    },
-    {
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
       "importance": 7,
       "topics": [
         "AI",
-        "OpenAI",
+        "Anthropic"
+      ],
+      "published": "Fri, 18 Dec 2026 20:48:26 +0000"
+    },
+    {
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "importance": 7,
+      "topics": [
+        "אבטחת סייבר",
+        "השירותים"
+      ],
+      "published": "Fri, 18 Dec 2026 17:04:15 +0000"
+    },
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Google",
+        "בטיחות"
+      ],
+      "published": "Fri, 18 Dec 2026 21:59:31 +0000"
+    },
+    {
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "importance": 7,
+      "topics": [
+        "אבטחה",
         "סייבר"
       ],
-      "published": "2026-12-17T13:53:08-05:00"
+      "published": "Fri, 18 Dec 2026 17:23:52 +0000"
+    },
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "importance": 6,
+      "topics": [
+        "אבטחת סייבר",
+        "AI"
+      ],
+      "published": "Sat, 19 Dec 2026 02:45:00 +0000"
     }
   ]
 }
