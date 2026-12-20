@@ -1,291 +1,201 @@
 {
-  "generated_at": "2026-12-19T09:00:40.277630+00:00",
+  "generated_at": "2026-12-20T06:44:57.944473+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
       "importance": 8,
       "topics": [
-        "דרום קוריאה",
-        "ארה״ב",
-        "גיאופוליטיקה"
+        "ישראל",
+        "פוליטיקה",
+        "מחאה חברתית"
       ],
-      "published": "Sat, 19 Dec 2026 08:55:02 +0000"
+      "published": "Sun, 20 Dec 2026 00:16:54 GMT"
     },
     {
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "importance": 7,
-      "topics": [
-        "יפן",
-        "סין",
-        "הוצאות הגנה"
-      ],
-      "published": "Sat, 19 Dec 2026 03:10:23 GMT"
-    },
-    {
-      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "title": "Thousands join Israel’s biggest protest yet against new government",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-      "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-      "importance": 7,
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+      "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "importance": 8,
       "topics": [
         "ישראל",
-        "הפלסטינים",
-        "גדה המערבית"
+        "מחאה חברתית",
+        "פוליטיקה"
       ],
-      "published": "Sat, 19 Dec 2026 08:41:21 +0000"
+      "published": "Sun, 20 Dec 2026 02:13:56 +0000"
     },
     {
-      "title": "מה באמת מחכה לגדי איזנקוט בפגישה עם טראמפ במאר א-לאגו",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/syif837wqx",
-      "summary": "הסובבים את איזנקוט מביאים איתם ניסיון ביטחוני רחב וראוי להערכה, אבל יש כמה דברים שעל ראש הממשלה לעשות - להזמין את שורד השבי עומר שם טוב לנסיעה, לקחת שי לנשיא ולהתלבש בהתאם",
+      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+      "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
+      "importance": 7,
+      "topics": [
+        "סודאן",
+        "דארפור",
+        "מלחמה אזרחית"
+      ],
+      "published": "Sat, 19 Dec 2026 17:27:10 -0500"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "importance": 7,
+      "topics": [
+        "סרביה",
+        "רוסיה",
+        "בירור בינלאומי"
+      ],
+      "published": "Sun, 20 Dec 2026 02:00:53 GMT"
+    },
+    {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
       "importance": 7,
       "topics": [
         "ישראל",
-        "ארה\"ב",
+        "ארה״ב",
         "דיפלומטיה"
       ],
-      "published": "Sat, 19 Dec 2026 10:02:34 +0200"
+      "published": "Sat, 19 Dec 2026 19:12:38 GMT"
     },
     {
-      "title": "טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | דיווח",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sk93ffmbmg",
-      "summary": "ארבעה ימים לפני הפגישה המתוכננת בין נשיא ארה\"ב לראש הממשלה איזנקוט, דיווח הניו יורק טיימס כי הממשל מקדם, תוך עקיפת הקונגרס שעומד לעבור לשליטת המפלגה הדמוקרטית, עסקאות למכירת נשק התקפי לישראל. בכירה דמוקרטית: \"לבטל את המהלך ומיד\"",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "ארה\"ב",
-        "דיפלומטיה"
-      ],
-      "published": "Sat, 19 Dec 2026 07:25:21 +0200"
-    },
-    {
-      "title": "נערכים לפלישה? בצבא ארה\"ב ערכו דיון חשאי בעניין קובה | דיווח",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/syo6lp7wml",
-      "summary": "ב-CNN דיווחו מפי גורמים כי ראש הסגל של הגסת' כינס דיון חשאי עם בכירים בצבא ארה\"ב. על הכוונת: קובה - שאיימה להגיב \"בכל הכוח\". בדיון תוכננה לפי הטענות כניסה קרקעית, מבלי להסתמך על חיל הים שנמצא ברובו במזרח התיכון. גורמים העידו: המבצע האפשרי מסתמך על כוחות מפלורידה השכנה למדינת האי",
-      "importance": 7,
-      "topics": [
-        "קובה",
-        "ארה\"ב",
-        "גיאופוליטיקה"
-      ],
-      "published": "Sat, 19 Dec 2026 04:24:43 +0200"
-    },
-    {
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-      "importance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "importance": 7,
       "topics": [
-        "צ'ילה",
-        "אסון"
+        "רוסיה",
+        "רומניה",
+        "NATO"
       ],
-      "published": "Fri, 18 Dec 2026 21:18:24 GMT"
+      "published": "Sat, 19 Dec 2026 17:22:40 GMT"
     },
     {
-      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "importance": 7,
+      "topics": [
+        "אוקראינה",
+        "מלחמה",
+        "ביטחון"
+      ],
+      "published": "Sat, 19 Dec 2026 15:59:59 GMT"
+    },
+    {
+      "title": "נהגים ערבים הותקפו בת\"א ובכרכור: \"הציגו תמונה של בן גביר - ואמרו 'נהרוג אותך'\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/b1uqbyrbxg",
+      "summary": "בהפגנה בתל אביב ניסו מוחים לחסום משאית חלוקת לחם לאחר שזיהו שיושבים בה ערבים. \"צעקו 'מחבלים' ו'מוות לערבים'\", שחזרו. בצומת כרכור סיפרה נהגת שמפגינים ירקו לעברה לאחר שהבחינו כי היא עוטה חיג'אב: \"הם עזבו את כל המכוניות והתקרבו אליי\"",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "אלימות",
+        "מתחים־חברתיים"
+      ],
+      "published": "Sun, 20 Dec 2026 07:50:47 +0200"
+    },
+    {
+      "title": "\"האווירה הנפיצה שקדמה לרצח רבין\": כך מסקרים בעולם את מחאת האופוזיציה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/r1izfonwqe",
+      "summary": "תמונות המדורות באיילון והעימותים האלימים עם השוטרים הופצו ברחבי העולם: בארה\"ב התמקדו במאבקו של ראש האופוזיציה נתניהו לשוב לשלטון ובמהפך שעבר צומת קפלן, בצרפת עסקו באלימות הגוברת נגד אזרחים ערבים ועיתונאים - ובספרד ובבריטניה נזכרו באווירת ההסתה של שנות ה-90: \"נתניהו משחק באש\"",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "דיפלומטיה",
+        "הד עולמי"
+      ],
+      "published": "Sun, 20 Dec 2026 07:00:51 +0200"
+    },
+    {
+      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
       "importance": 6,
       "topics": [
         "ישראל",
-        "סוריה",
-        "שלום בינלאומי"
+        "מחאה פוליטית",
+        "משימור פנימי"
       ],
-      "published": "Sat, 19 Dec 2026 08:53:59 +0000"
-    },
-    {
-      "title": "Somali refugees in the US face deportation under new plans",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
-      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
-      "importance": 6,
-      "topics": [
-        "ארה״ב",
-        "פליטים",
-        "מדיניות"
-      ],
-      "published": "Sat, 19 Dec 2026 08:27:11 +0000"
-    },
-    {
-      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
-      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
-      "importance": 6,
-      "topics": [
-        "ישראל",
-        "ארה״ב",
-        "צבא"
-      ],
-      "published": "Sat, 19 Dec 2026 07:49:57 +0000"
+      "published": "Sun, 20 Dec 2026 01:27:11 -0500"
     }
   ],
-  "business": [
-    {
-      "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "הקנס הגדול ביותר שאי פעם הוטל תחת חוק השירותים הדיגיטלי של האיחוד האירופי נפל על TikTok - 2 מיליארד דולר, ובנוסף דרישה לבטל את ה\"גלילה האינסופית\" שמחזיקה משתמשים על המסך.\n\nהאיחוד האירופי טוען שהאפליקציה פועלת כמו מכונת מזל - מתוכננת להוציא שליטה מהמשתמש, לא לשרת אותו. זה עוד מקרה שבו רגולטורים מנסים לעצב מחדש איך פלטפורמות סושיאל מדיה עובדות - ואם TikTok תציית, לחברות כמו Meta ו-YouTube יש סיבה טובה לחשוש מה יגיע אליהן בתור.",
-      "importance": 8,
-      "topics": [
-        "רגולציה",
-        "טכנולוגיה",
-        "מדיה חברתית"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-      "source": "WSJ Markets",
-      "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?mod=rss_markets_main",
-      "summary": "מתקפות סייבר ממוקדות פגעו בבנקים אמריקאים - והחשד מופנה לסין וגורמי מדינה אחרים. לפי WSJ, המטרה לא הייתה כסף אלא מידע: תוקפים ניסו ללמוד איך המערכת הפיננסית האמריקאית עובדת מבפנים.\n\nזה שינוי חשוב. מתקפות ריגול על תשתיות פיננסיות מגיעות בדרך כלל לפני משהו גדול יותר - הן מאפשרות להבין נקודות תורפה, לא רק לגנוב.\n\nההשפעה העקיפה: חברות אבטחת סייבר פיננסית ייהנו מגל השקעות חדש, וסביר שנראה לחץ רגולטורי לסטנדרטים מחמירים יותר בכל הסקטור.",
-      "importance": 8,
-      "topics": [
-        "סייבר",
-        "בנקאות",
-        "אבטחה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "מדד שנחשב \"אינדיקטור המקדימים של האינדיקטורים המקדימים\" מדליק נורות אדומות על צמיחת רווחים ב-2026.\n\nהרעיון פשוט: יש מדדים שמנבאים את הכלכלה, ויש מדדים שמנבאים אותם. כשהשכבה העמוקה יותר מתחילה להתרכך - זה מגיע לרווחי החברות בפיגור של כמה רבעונים.\n\nמי שצריך לשים לב במיוחד: חברות מחזוריות - תעשייה, חומרי גלם, צרכנות לא הכרחית. הן הראשונות לספוג כשהרוח משתנה כיוון.",
-      "importance": 8,
-      "topics": [
-        "מדדים כלכליים",
-        "רווחיות",
-        "דוחות רוחים"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Europe Set to Cut Off Russian LNG Supplies on Jan. 1",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "אירופה מנתקת את עצמה מ-LNG רוסי החל מה-1 בינואר - והתזמון לא יכול היה להיות גרוע יותר. המאגרים ביבשת נמוכים מהרגיל, חשבונות החשמל עולים, והחורף עוד לפנינו. זה לא איום ריק - זה חוק שנכנס לתוקף בעוד ימים ספורים.\n\nמי שכדאי לשים לב אליו מעבר לאנרגיה: תעשיות שצורכות גז בכמויות גדולות באירופה - כימיה, פלדה, ייצור - עלולות לספוג עלויות גבוהות יותר, מה שמשפיע על שרשראות אספקה גלובליות. וגם ספינות ה-LNG שנשאו גז רוסי צריכות עכשיו למצוא עבודה אחרת.",
-      "importance": 8,
-      "topics": [
-        "LNG",
-        "אנרגיה",
-        "רגולציה",
-        "אירופה"
-      ],
-      "tag": "גלובלי"
-    }
-  ],
+  "business": [],
   "tech": [
     {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "title": "The year AI got better, and the backlash got worse",
       "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-      "importance": 8,
-      "topics": [
-        "אנטי-טראסט",
-        "רגולציה",
-        "AI"
-      ],
-      "published": "2026-12-18T17:37:33-05:00"
-    },
-    {
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "importance": 8,
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "importance": 7,
       "topics": [
         "AI",
-        "Anthropic"
+        "industry analysis"
       ],
-      "published": "Fri, 18 Dec 2026 17:00:22 +0000"
+      "published": "2026-12-19T10:00:00-05:00"
     },
     {
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "source": "Wired",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "importance": 8,
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "importance": 7,
       "topics": [
-        "AI",
-        "שבבים",
-        "רגולציה"
+        "אבטחה סייבר",
+        "פרטיות",
+        "תקלה טכנולוגית"
       ],
-      "published": "Fri, 18 Dec 2026 16:00:00 +0000"
+      "published": "Sat, 19 Dec 2026 13:00:00 +0000"
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "Anthropic"
-      ],
-      "published": "Fri, 18 Dec 2026 20:48:26 +0000"
-    },
-    {
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "importance": 7,
-      "topics": [
-        "אבטחת סייבר",
-        "השירותים"
-      ],
-      "published": "Fri, 18 Dec 2026 17:04:15 +0000"
-    },
-    {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "Google",
-        "בטיחות"
-      ],
-      "published": "Fri, 18 Dec 2026 21:59:31 +0000"
-    },
-    {
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "importance": 7,
-      "topics": [
-        "אבטחה",
-        "סייבר"
-      ],
-      "published": "Fri, 18 Dec 2026 17:23:52 +0000"
-    },
-    {
-      "title": "Cybersecurity leaders are not alright",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
       "importance": 6,
       "topics": [
-        "אבטחת סייבר",
-        "AI"
+        "AI",
+        "רגולציה"
       ],
-      "published": "Sat, 19 Dec 2026 02:45:00 +0000"
+      "published": "Sat, 19 Dec 2026 20:43:28 +0000"
+    },
+    {
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
+      "importance": 6,
+      "topics": [
+        "ethics",
+        "testing"
+      ],
+      "published": "2026-12-19T09:00:00-05:00"
+    },
+    {
+      "title": "\"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/dev-enrolls-and-graduates-from-college-thanks-to-ai-agent/",
+      "summary": "כשלמדתי לתואר, החיים שלי היו קלים בזכות החידוש של אחסון בענן – מה שנתן לי גישה לכמות אדירה של סיכומי שיעורים, ספרים ומאמרים של חבריי לתואר. אבל כאמור זה היה בעידן המזוזואיקון, הרבה לפני עידן ה-AI. עזב את התואר אחרי ChatGPT בסוף 2022, בערך בתקופה שבה ChatGPT הגיח לאוויר העולם, המפתח האמריקאי ריילי וולז פרש […] The post \"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים appeared ",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "בינה מלאכותית",
+        "השכלה"
+      ],
+      "published": "Sat, 19 Dec 2026 11:27:28 +0000"
     }
   ]
 }
