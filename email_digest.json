@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-20T06:44:57.944473+00:00",
+  "generated_at": "2026-12-20T09:11:57.962530+00:00",
   "lookback_hours": 24,
   "world": [
+    {
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "importance": 8,
+      "topics": [
+        "אוקראינה",
+        "טרור",
+        "מלחמה"
+      ],
+      "published": "Sat, 19 Dec 2026 15:59:59 GMT"
+    },
     {
       "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
       "source": "BBC World",
@@ -11,22 +24,9 @@
       "topics": [
         "ישראל",
         "פוליטיקה",
-        "מחאה חברתית"
+        "הפגנות"
       ],
       "published": "Sun, 20 Dec 2026 00:16:54 GMT"
-    },
-    {
-      "title": "Thousands join Israel’s biggest protest yet against new government",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-      "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "מחאה חברתית",
-        "פוליטיקה"
-      ],
-      "published": "Sun, 20 Dec 2026 02:13:56 +0000"
     },
     {
       "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
@@ -36,8 +36,7 @@
       "importance": 7,
       "topics": [
         "סודאן",
-        "דארפור",
-        "מלחמה אזרחית"
+        "משבר אנושי"
       ],
       "published": "Sat, 19 Dec 2026 17:27:10 -0500"
     },
@@ -50,7 +49,7 @@
       "topics": [
         "סרביה",
         "רוסיה",
-        "בירור בינלאומי"
+        "ביטחון"
       ],
       "published": "Sun, 20 Dec 2026 02:00:53 GMT"
     },
@@ -63,7 +62,7 @@
       "topics": [
         "ישראל",
         "ארה״ב",
-        "דיפלומטיה"
+        "אספקת נשקיות"
       ],
       "published": "Sat, 19 Dec 2026 19:12:38 GMT"
     },
@@ -75,49 +74,36 @@
       "importance": 7,
       "topics": [
         "רוסיה",
-        "רומניה",
-        "NATO"
+        "נאטו",
+        "אוקראינה"
       ],
       "published": "Sat, 19 Dec 2026 17:22:40 GMT"
     },
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "title": "Heavy rain triggers powerful mudslide in Ecuador",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
+      "summary": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
       "importance": 7,
       "topics": [
-        "אוקראינה",
-        "מלחמה",
-        "ביטחון"
+        "אסון",
+        "אקלים",
+        "אקוודור"
       ],
-      "published": "Sat, 19 Dec 2026 15:59:59 GMT"
+      "published": "Sun, 20 Dec 2026 06:26:42 +0000"
     },
     {
-      "title": "נהגים ערבים הותקפו בת\"א ובכרכור: \"הציגו תמונה של בן גביר - ואמרו 'נהרוג אותך'\"",
+      "title": "ההצלחה והסערה: \"חוק הגטו\" של דנמרק",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/b1uqbyrbxg",
-      "summary": "בהפגנה בתל אביב ניסו מוחים לחסום משאית חלוקת לחם לאחר שזיהו שיושבים בה ערבים. \"צעקו 'מחבלים' ו'מוות לערבים'\", שחזרו. בצומת כרכור סיפרה נהגת שמפגינים ירקו לעברה לאחר שהבחינו כי היא עוטה חיג'אב: \"הם עזבו את כל המכוניות והתקרבו אליי\"",
+      "url": "https://www.ynet.co.il/news/article/yokra14995021",
+      "summary": "דווקא בדנמרק הנחשבת ליברלית אושרו חוקים הנחשבים לקשוחים כלפי מהגרים, ובראשם זה שסימן שכונות עוני \"עם אחוז לא-מערביים גבוה\" וחתר לשיקומן, בין היתר דרך פינוי תושבים בכוח. כעת הממשלה טוענת לניצחון, לאור ירידה של יותר מ-80% ב\"גטאות\" - אבל ארגוני זכויות אדם טוענים שהיחס למהגרים לא היה הוגן",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "אלימות",
-        "מתחים־חברתיים"
+        "דנמרק",
+        "הגירה",
+        "זכויות אדם"
       ],
-      "published": "Sun, 20 Dec 2026 07:50:47 +0200"
-    },
-    {
-      "title": "\"האווירה הנפיצה שקדמה לרצח רבין\": כך מסקרים בעולם את מחאת האופוזיציה",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/r1izfonwqe",
-      "summary": "תמונות המדורות באיילון והעימותים האלימים עם השוטרים הופצו ברחבי העולם: בארה\"ב התמקדו במאבקו של ראש האופוזיציה נתניהו לשוב לשלטון ובמהפך שעבר צומת קפלן, בצרפת עסקו באלימות הגוברת נגד אזרחים ערבים ועיתונאים - ובספרד ובבריטניה נזכרו באווירת ההסתה של שנות ה-90: \"נתניהו משחק באש\"",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "דיפלומטיה",
-        "הד עולמי"
-      ],
-      "published": "Sun, 20 Dec 2026 07:00:51 +0200"
+      "published": "Sun, 20 Dec 2026 07:31:25 +0200"
     },
     {
       "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -127,14 +113,79 @@
       "importance": 6,
       "topics": [
         "ישראל",
-        "מחאה פוליטית",
-        "משימור פנימי"
+        "מחאה פוליטית"
       ],
       "published": "Sun, 20 Dec 2026 01:27:11 -0500"
+    },
+    {
+      "title": "Dozens injured as Israel anti-government protests turn violent",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "importance": 6,
+      "topics": [
+        "ישראל",
+        "מחאה פוליטית"
+      ],
+      "published": "Sun, 20 Dec 2026 05:48:41 GMT"
     }
   ],
-  "business": [],
+  "business": [
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "בקר תעופה ב-FAA פנה לרגולטורים עם תלונה רשמית: מערכת ה-AI החדשה שהוטמעה בבקרת הטיסות - מהר מדי, בלי הכשרה מספקת - משאירה את הצוותים מבולבלים ומתוסכלים.\n\nזה לא רק בעיה של עובדים לא מרוצים. בבקרת תעופה, בלבול בזמן אמת הוא סיכון בטיחות ממשי. וכשמישהו פנימי מוכן לדווח רשמית - זה אומר שהמצב הרגיש לו חמור מספיק.\n\nההשפעה הרחבה יותר: כל חברה שמוכרת AI לתשתיות קריטיות - בריאות, אנרגיה, תחבורה - עומדת להיתקל ברגולציה הרבה יותר קשיחה. הסיפור הזה עלול להיות הנקודה שממנה הרגולטורים מפסיקים לתת את הספק.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "תעופה",
+        "רגולציה",
+        "בטיחות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "Micron פרסמה תוצאות רבעוניות אתמול - והמניה נפלה בכ-15% למרות שהמספרים לא היו רעים. הבעיה היא ה-guidance: התחזית לרבעון הבא הייתה מאכזבת, וזה עורר חשש שגל הביקוש לזיכרון שהניע את כל עסקת ה-AI - מתחיל להתמתן.\n\nמה שמעניין הוא ההשפעה המעגלית: כשמיקרון מתעכלת, חברות כמו Samsung ו-SK Hynix נגררות איתה, וגם מניות של ספקי ציוד ייצור שבבים נחלשות. שווה לשים לב - אם הזיכרון מגיע לשיא, זה יכול לאותת על שינוי בטמפרטורה של כל תעשיית ה-AI.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "שבבים",
+        "מחזורי בשוק"
+      ],
+      "tag": "ארה\"ב"
+    }
+  ],
   "tech": [
+    {
+      "title": "יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/micron-memory-prices-rising-hbm-sold-out-2027/",
+      "summary": "יצרנית הזיכרונות האמריקאית Micron פרסמה את דוח הרבעון הראשון של שנת הכספים 2027, שחשף זינוק של 366% בהכנסות ל-63.6 מיליארד דולר עם רווח נקי של 47.2 מיליארד דולר. אבל אם אתם לא בעלי מניות בחברה, החדשות הן קצת פחות מעודדות. מנכ\"ל החברה, סנג'אי מהרוטרה, העריך כי היצע ה-DRAM יהיה מוגבל עוד יותר ב-2027, ולדבריו, כל […] The post יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב appeared first ",
+      "importance": 8,
+      "topics": [
+        "שבבים",
+        "זיכרון",
+        "אספקה"
+      ],
+      "published": "Sun, 20 Dec 2026 06:53:27 +0000"
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Anthropic",
+        "תחרות"
+      ],
+      "published": "Sat, 19 Dec 2026 20:05:57 +0000"
+    },
     {
       "title": "The year AI got better, and the backlash got worse",
       "source": "The Verge",
@@ -143,7 +194,8 @@
       "importance": 7,
       "topics": [
         "AI",
-        "industry analysis"
+        "Agents",
+        "דעות ציבור"
       ],
       "published": "2026-12-19T10:00:00-05:00"
     },
@@ -154,9 +206,9 @@
       "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
       "importance": 7,
       "topics": [
-        "אבטחה סייבר",
+        "אבטחה",
         "פרטיות",
-        "תקלה טכנולוגית"
+        "חשיפת נתונים"
       ],
       "published": "Sat, 19 Dec 2026 13:00:00 +0000"
     },
@@ -168,6 +220,7 @@
       "importance": 6,
       "topics": [
         "AI",
+        "בטיחות",
         "רגולציה"
       ],
       "published": "Sat, 19 Dec 2026 20:43:28 +0000"
@@ -179,10 +232,23 @@
       "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
       "importance": 6,
       "topics": [
-        "ethics",
-        "testing"
+        "בדיקות",
+        "תעשייה",
+        "הונאה"
       ],
       "published": "2026-12-19T09:00:00-05:00"
+    },
+    {
+      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
+      "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
+      "importance": 6,
+      "topics": [
+        "מדע",
+        "מחקר"
+      ],
+      "published": "Sat, 19 Dec 2026 10:00:00 +0000"
     },
     {
       "title": "\"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים",
@@ -192,8 +258,8 @@
       "importance": 6,
       "topics": [
         "AI",
-        "בינה מלאכותית",
-        "השכלה"
+        "ChatGPT",
+        "LLM"
       ],
       "published": "Sat, 19 Dec 2026 11:27:28 +0000"
     }
