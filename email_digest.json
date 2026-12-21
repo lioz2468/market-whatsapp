@@ -1,133 +1,136 @@
 {
-  "generated_at": "2026-12-20T09:11:57.962530+00:00",
+  "generated_at": "2026-12-21T06:45:16.448312+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "title": "Israel suspected in Iranian scientist assassination",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+      "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
       "importance": 8,
+      "topics": [
+        "איראן",
+        "ישראל",
+        "התנקשות"
+      ],
+      "published": "Mon, 21 Dec 2026 04:47:03 +0000"
+    },
+    {
+      "title": "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/hezbollah-chief-naim-qassem-says-10000-killed-by-israel?traffic_source=rss",
+      "summary": "Hezbollah leader Naim Qassem says 10,000 people have been killed and at least 30,000 wounded in less than two years.",
+      "importance": 8,
+      "topics": [
+        "לבנון",
+        "חזבלה",
+        "ישראל"
+      ],
+      "published": "Mon, 21 Dec 2026 00:51:23 +0000"
+    },
+    {
+      "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+      "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+      "importance": 7,
+      "topics": [
+        "לבנון",
+        "חיזבאללה",
+        "משבר פוליטי"
+      ],
+      "published": "Sun, 20 Dec 2026 08:41:34 -0500"
+    },
+    {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "importance": 7,
       "topics": [
         "אוקראינה",
-        "טרור",
-        "מלחמה"
-      ],
-      "published": "Sat, 19 Dec 2026 15:59:59 GMT"
-    },
-    {
-      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "פוליטיקה",
-        "הפגנות"
-      ],
-      "published": "Sun, 20 Dec 2026 00:16:54 GMT"
-    },
-    {
-      "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
-      "summary": "NPR's Felix Contreras speaks with AP correspondent Sam Mednick about her recent reporting from the Darfur region of Sudan.",
-      "importance": 7,
-      "topics": [
-        "סודאן",
-        "משבר אנושי"
-      ],
-      "published": "Sat, 19 Dec 2026 17:27:10 -0500"
-    },
-    {
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "importance": 7,
-      "topics": [
-        "סרביה",
         "רוסיה",
-        "ביטחון"
+        "ספר קרים"
       ],
-      "published": "Sun, 20 Dec 2026 02:00:53 GMT"
+      "published": "Mon, 21 Dec 2026 06:32:34 GMT"
     },
     {
-      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "title": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "url": "https://www.bbc.co.uk/news/videos/cke898jj03g8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "ארה״ב",
-        "אספקת נשקיות"
+        "הודו",
+        "סמים",
+        "בטחון"
       ],
-      "published": "Sat, 19 Dec 2026 19:12:38 GMT"
+      "published": "Mon, 21 Dec 2026 06:24:40 GMT"
     },
     {
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
       "importance": 7,
       "topics": [
-        "רוסיה",
-        "נאטו",
-        "אוקראינה"
+        "לבנון",
+        "חזבאללה",
+        "משבר מדינתי"
       ],
-      "published": "Sat, 19 Dec 2026 17:22:40 GMT"
+      "published": "Sun, 20 Dec 2026 16:23:27 GMT"
     },
     {
-      "title": "Heavy rain triggers powerful mudslide in Ecuador",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss",
-      "summary": "Rescue workers are trying to find survivors after torrents of heavy rain swept away streets and homes in Ecuador.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+      "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
       "importance": 7,
       "topics": [
-        "אסון",
-        "אקלים",
-        "אקוודור"
+        "מלזיה",
+        "פוליטיקה",
+        "בחירות"
       ],
-      "published": "Sun, 20 Dec 2026 06:26:42 +0000"
+      "published": "Mon, 21 Dec 2026 04:34:18 +0000"
     },
     {
-      "title": "ההצלחה והסערה: \"חוק הגטו\" של דנמרק",
+      "title": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority?traffic_source=rss",
+      "summary": "Republican-majority Senate races to fill positions before Democrats take control of Congress in January.",
+      "importance": 7,
+      "topics": [
+        "ארה\"ב",
+        "פוליטיקה",
+        "טראמפ"
+      ],
+      "published": "Mon, 21 Dec 2026 01:19:57 +0000"
+    },
+    {
+      "title": "אם המדען הזה אכן נהרג, זו פגיעה קשה בפרויקט הטילים האיראני",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra14995021",
-      "summary": "דווקא בדנמרק הנחשבת ליברלית אושרו חוקים הנחשבים לקשוחים כלפי מהגרים, ובראשם זה שסימן שכונות עוני \"עם אחוז לא-מערביים גבוה\" וחתר לשיקומן, בין היתר דרך פינוי תושבים בכוח. כעת הממשלה טוענת לניצחון, לאור ירידה של יותר מ-80% ב\"גטאות\" - אבל ארגוני זכויות אדם טוענים שהיחס למהגרים לא היה הוגן",
+      "url": "https://www.ynet.co.il/news/article/hjzngshwqx",
+      "summary": "לפי הדיווחים, אחד מההרוגים בפיצוץ באיראן הוא ד\"ר חוסיין שהראבי פראהאני, מדען בכיר שעמד בראש פרויקט לפיתוח משגר לוויינים - שיכול להפוך לטיל בליסטי לאלפי ק\"מ מאיראן. עבודתו מסכנת גם מדינות מחוץ למזרח התיכון",
       "importance": 7,
       "topics": [
-        "דנמרק",
-        "הגירה",
-        "זכויות אדם"
+        "איראן",
+        "טילים",
+        "בטחון"
       ],
-      "published": "Sun, 20 Dec 2026 07:31:25 +0200"
+      "published": "Mon, 21 Dec 2026 00:15:41 +0200"
     },
     {
-      "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-      "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
       "importance": 6,
       "topics": [
-        "ישראל",
-        "מחאה פוליטית"
+        "האיטי",
+        "משבר הומניטרי",
+        "אלימות]"
       ],
-      "published": "Sun, 20 Dec 2026 01:27:11 -0500"
-    },
-    {
-      "title": "Dozens injured as Israel anti-government protests turn violent",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-      "importance": 6,
-      "topics": [
-        "ישראל",
-        "מחאה פוליטית"
-      ],
-      "published": "Sun, 20 Dec 2026 05:48:41 GMT"
+      "published": "Sun, 20 Dec 2026 17:28:46 -0500"
     }
   ],
   "business": [
@@ -146,6 +149,32 @@
       "tag": "ארה\"ב"
     },
     {
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "summary": "מדינות המפרץ מגדילות בענק את ההשקעה בצינורות נפט יבשתיים, במטרה להפחית את התלות במיצר הורמוז עד 2027. הרקע: מלחמת איראן הרסה את הביטחון במעבר הימי הזה, שדרכו עובר כרבע מסחר הנפט הגלובלי.\n\nזה שינוי גיאופוליטי שיוצר גלים - חברות ביטוח ימי, ספנות גדולה וכל מי שתמחר סיכון גיאופוליטי בנתיב הזה ייאלץ לכייל מחדש. ולא רק אנרגיה: מדינות שהסתמכו על המיצר כמנוף לחץ מאבדות קלף.",
+      "importance": 8,
+      "topics": [
+        "אנרגיה",
+        "תשתיות",
+        "גיאופוליטיקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "summary": "סוכני AI שמסוגלים לשפר את עצמם - זה לא מדע בדיוני. ה-NSA הוציא אזהרה רשמית שהיכולת הזו עלולה לעקוף את כל מערכות ההגנה הקיימות כיום.\n\nהמשמעות הפשוטה: כלי תקיפה סייבר שמשתפרים לבד, בלי שאף אחד יצטרך לתכנת אותם מחדש. הבנקים, חברות הביטוח וכל מי שמחזיק מידע פיננסי רגיש - כולם בתמונה.\n\nמה שפחות ברור: זה לחץ ישיר על חברות אבטחת סייבר להאיץ פתרונות, ועל רגולטורים לדרוש דרישות חדשות מהמוסדות הפיננסיים. התחום הזה הולך להיות שדה קרב בשנים הקרובות.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "סייבר",
+        "ביטחון"
+      ],
+      "tag": "גלובלי"
+    },
+    {
       "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
       "source": "MarketWatch",
       "url": "",
@@ -157,111 +186,126 @@
         "מחזורי בשוק"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Competition Authority approves Altshuler Shaham Finance takeover",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "רשות התחרות אישרה את רכישת אלטשולר שחם פיננסים - WeSure הטכנולוגית ומנכ\"ל החברה יאיר לוינשטיין קונים יחד 55% ממנה.\n\nמה שמעניין פה: זו לא עוד עסקת פנסיה שגרתית. כניסה של חברת טק לתוך עולם קרנות הפנסיה וקופות הגמל מאותתת שמישהו מאמין שיש מה לעשות שם עם טכנולוגיה - ניהול, ממשקים, אולי הורדת עלויות.\n\nשווה לעקוב איך שאר בתי ההשקעות יגיבו לזה.",
+      "importance": 7,
+      "topics": [
+        "מיזוגים ורכישות",
+        "בנקאות",
+        "פנסיות"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Santander unit Ebury to set up Israel R&D center",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "יברי (Ebury) - חברת הפינטק של סנטנדר - פותחת מרכז פיתוח בתל אביב. המוקד: כרטיסי תשלום עסקיים.\n\nזה מעניין כי זה לא רק עוד מרכז R&D - Ebury היא שחקנית רצינית בתשלומים בינלאומיים לעסקים, ותל אביב הופכת לנקודה שממנה היא תבנה מוצר שישפיע על אלפי עסקים ברחבי העולם. עוד סיבה לכך שהייקו הישראלי בפינטק לא הולך לשום מקום.",
+      "importance": 7,
+      "topics": [
+        "פינטק",
+        "השקעות זרות",
+        "תשלומים דיגיטליים"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "New Berkshire buys push its Delta stake above 10%",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "באפט רוכש עוד מניות של Delta Air Lines - ההחזקה של Berkshire Hathaway עברה את רף ה-10%.\n\nמה שמעניין פה: זו לא עסקה חד-פעמית. מאז סוף ספטמבר הוסיפו יותר מ-5 מיליון מניות - זה מהלך מכוון ומתמשך בחברת תעופה.\n\nכדאי לשים לב שבאפט נמנע מתעופה שנים רבות אחרי הפסדים כואבים. ההשקעה החוזרת מרמזת שהוא רואה שינוי מבני בתעשייה. חברות כרטיסי אשראי חברות כמו American Express שחשופות להוצאות נסיעה עשויות גם הן ליהנות מהסנטימנט החיובי הזה.",
+      "importance": 7,
+      "topics": [
+        "בוקט הת׳ווי",
+        "תעופה",
+        "השקעות מוסדיות"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Isracard in talks to buy Shashua's One Zero Bank stake",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "ישראכרט בשיחות לרכישת חלקו של עמנון שאשא בבנק One Zero - לפי דיווחים, שאשא מבקש שווי של מעל מיליארד שקל לבנק הדיגיטלי שהקים.\n\nזה מעניין כי זו בעצם תנועה גדולה בשוק הבנקאות הדיגיטלית בישראל. One Zero ניסה לבנות בנק אחר לגמרי - ואם ישראכרט תיכנס, שווה לשים לב מה יקרה לחברות פינטק אחרות שמתחרות על אותו קהל. גם לבנקים המסורתיים יש כאן עניין - כל עסקה כזו מגדירה מחדש את כללי המשחק.",
+      "importance": 7,
+      "topics": [
+        "בנקאות",
+        "דיגיטל",
+        "מ&א"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Tel Aviv Stock Exchange to revamp indices",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "הבורסה בת\"א מתכננת שינוי מבני במדדים שלה - הרחבה של המדדים הראשיים כדי להפחית את הדומיננטיות של מספר קטן של מניות גדולות.\n\nזה מעניין יותר ממה שנראה: כשמדד מרוכז מדי בכמה ענקיות, תנודה חדה באחת מהן מזיזה את כל השוק. הרחבה כזו תשנה את ההתנהגות של קרנות מחקות ותעודות סל שעוקבות אחרי המדדים - ולמשקיעים הפשוטים זה אומר פיזור טבעי יותר בלי שיצטרכו לעשות כלום.",
+      "importance": 7,
+      "topics": [
+        "בורסה",
+        "מדדים",
+        "שוק הון"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "מטא מתחרטת: בעצם, כל השיחות עם Muse ישמשו אותנו לטרגט אתכם",
+      "source": "גיקטיים",
+      "url": "",
+      "summary": "מטא השיקה את Muse - סוכן ה-AI שלה - עם הבטחה מפורשת: השיחות שלכם איתו לא ישמשו לפרסום ממוקד. שבוע אחר כך, בכיר בחברה כבר מאותת שהחוקים עומדים להשתנות - ומי שיסרב לשתף את הנתונים עלול לשלם על כך.\n\nזה לא סתם דרמה של פרטיות. זה חושף משהו יותר עמוק: המודל העסקי של מטא בנוי על פרסום, וכשה-AI שלהם לומד מה אתם באמת חושבים - זה נתון שווה הרבה יותר מכל קליק. מעניין לראות איך רגולטורים באירופה יגיבו לזה.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "פרסום",
+        "פרטיות",
+        "tech"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/micron-memory-prices-rising-hbm-sold-out-2027/",
-      "summary": "יצרנית הזיכרונות האמריקאית Micron פרסמה את דוח הרבעון הראשון של שנת הכספים 2027, שחשף זינוק של 366% בהכנסות ל-63.6 מיליארד דולר עם רווח נקי של 47.2 מיליארד דולר. אבל אם אתם לא בעלי מניות בחברה, החדשות הן קצת פחות מעודדות. מנכ\"ל החברה, סנג'אי מהרוטרה, העריך כי היצע ה-DRAM יהיה מוגבל עוד יותר ב-2027, ולדבריו, כל […] The post יצרנית הזיכרונות הגדולה רומזת לכם: תשכחו משדרוג המחשב בקרוב appeared first ",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
       "importance": 8,
       "topics": [
-        "שבבים",
-        "זיכרון",
-        "אספקה"
-      ],
-      "published": "Sun, 20 Dec 2026 06:53:27 +0000"
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "importance": 7,
-      "topics": [
         "AI",
-        "Anthropic",
-        "תחרות"
-      ],
-      "published": "Sat, 19 Dec 2026 20:05:57 +0000"
-    },
-    {
-      "title": "The year AI got better, and the backlash got worse",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "Agents",
-        "דעות ציבור"
-      ],
-      "published": "2026-12-19T10:00:00-05:00"
-    },
-    {
-      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "importance": 7,
-      "topics": [
-        "אבטחה",
-        "פרטיות",
-        "חשיפת נתונים"
-      ],
-      "published": "Sat, 19 Dec 2026 13:00:00 +0000"
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "בטיחות",
-        "רגולציה"
-      ],
-      "published": "Sat, 19 Dec 2026 20:43:28 +0000"
-    },
-    {
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they […]",
-      "importance": 6,
-      "topics": [
-        "בדיקות",
-        "תעשייה",
-        "הונאה"
-      ],
-      "published": "2026-12-19T09:00:00-05:00"
-    },
-    {
-      "title": "The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/",
-      "summary": "The results don’t fit with a long-standing central theory of cosmology. “It’s certainly enough to make you either uncomfortable or excited,” one expert said.",
-      "importance": 6,
-      "topics": [
-        "מדע",
+        "OpenAI",
         "מחקר"
       ],
-      "published": "Sat, 19 Dec 2026 10:00:00 +0000"
+      "published": "2026-12-20T06:59:15-05:00"
     },
     {
-      "title": "\"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/dev-enrolls-and-graduates-from-college-thanks-to-ai-agent/",
-      "summary": "כשלמדתי לתואר, החיים שלי היו קלים בזכות החידוש של אחסון בענן – מה שנתן לי גישה לכמות אדירה של סיכומי שיעורים, ספרים ומאמרים של חבריי לתואר. אבל כאמור זה היה בעידן המזוזואיקון, הרבה לפני עידן ה-AI. עזב את התואר אחרי ChatGPT בסוף 2022, בערך בתקופה שבה ChatGPT הגיח לאוויר העולם, המפתח האמריקאי ריילי וולז פרש […] The post \"קול אנושי מרענן\": סוכן AI קיבל תואר אקדמי, ואפילו זכה למחמאות מהמרצים appeared ",
-      "importance": 6,
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "importance": 7,
       "topics": [
         "AI",
-        "ChatGPT",
-        "LLM"
+        "OpenAI",
+        "אבטחה"
       ],
-      "published": "Sat, 19 Dec 2026 11:27:28 +0000"
+      "published": "2026-12-20T21:03:04-05:00"
+    },
+    {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "OpenAI",
+        "סוכנים אוטונומיים"
+      ],
+      "published": "Sun, 20 Dec 2026 10:30:00 +0000"
     }
   ]
 }
