@@ -1,96 +1,97 @@
 {
-  "generated_at": "2026-12-22T06:45:15.288381+00:00",
+  "generated_at": "2026-12-22T09:59:15.770438+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "עזה",
-        "חמאס"
-      ],
-      "published": "Mon, 21 Dec 2026 22:44:35 GMT"
-    },
-    {
-      "title": "Eisenkot leaves for first meeting with President Trump",
+      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
-      "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+      "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
       "importance": 8,
       "topics": [
-        "ישראל",
-        "ארה״ב",
-        "דיפלומטיה"
+        "האו\"ם",
+        "דיפלומטיה",
+        "משבר מדיני"
       ],
-      "published": "Tue, 22 Dec 2026 02:26:20 +0000"
+      "published": "Tue, 22 Dec 2026 09:25:20 +0000"
     },
     {
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-      "importance": 7,
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss",
+      "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+      "importance": 8,
       "topics": [
-        "טייוואן",
-        "סין",
-        "ארה״ב"
+        "תימן",
+        "הוטים",
+        "משבר הומניטרי"
       ],
-      "published": "Mon, 21 Dec 2026 07:00:25 -0500"
+      "published": "Tue, 22 Dec 2026 09:07:35 +0000"
     },
     {
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "importance": 7,
+      "title": "איראן מאיימת להגיב לחיסולים, דיווח: המדען שנהרג הוביל את פרויקט הנשק הכימי",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/r1wct5dbqg",
+      "summary": "אחרי הפיצוץ שבו נהרג מדען ליד טהרן, והתקיפה שיוחסה לארה\"ב בעיראק שבה חוסלו שלושה איראנים, אמר מזכיר המועצה העליונה לביטחון לאומי של איראן: \"אויבי האומה האיראנית פנו לפעולות חיסול - נקמה כואבת מצפה להם\". במהלך הלילה תקפו האיראנים בכוויית בתגובה לתקיפה אמריקנית אחרת",
+      "importance": 8,
       "topics": [
-        "ארה״ב",
-        "סין",
-        "טכנולוגיה"
-      ],
-      "published": "Tue, 22 Dec 2026 06:38:41 GMT"
-    },
-    {
-      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
-      "importance": 7,
-      "topics": [
-        "אוקראינה",
-        "רוסיה"
-      ],
-      "published": "Mon, 21 Dec 2026 18:35:49 GMT"
-    },
-    {
-      "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "importance": 7,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
+        "איראן",
+        "מזרח תיכון",
         "ביטחון"
       ],
-      "published": "Mon, 21 Dec 2026 09:41:29 GMT"
+      "published": "Tue, 22 Dec 2026 09:06:10 +0200"
     },
     {
-      "title": "NASA chief urges Space Force protection amid ‘threatening assets’",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/nasa-chief-urges-space-force-protection-amid-threatening-assets?traffic_source=rss",
-      "summary": "Jared Isaacman calls for the US Space Force to protect moon missions amid observations of 'unsettling things' in space.",
+      "title": "European investigators to help Serbia establish cause of deadly explosion",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+      "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
       "importance": 7,
       "topics": [
-        "מחקר חלל",
-        "ביטחון",
-        "ארה״ב"
+        "סרביה",
+        "אירופה",
+        "ביטחון"
       ],
-      "published": "Tue, 22 Dec 2026 05:06:16 +0000"
+      "published": "Mon, 21 Dec 2026 13:08:30 GMT"
+    },
+    {
+      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+      "summary": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a US Patriot missile defence system.",
+      "importance": 7,
+      "topics": [
+        "איראן",
+        "ארה\"ב",
+        "מזrח תיכון"
+      ],
+      "published": "Tue, 22 Dec 2026 08:14:20 +0000"
+    },
+    {
+      "title": "Famine to hit several areas of South Sudan imminently, experts warn",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+      "summary": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
+      "importance": 7,
+      "topics": [
+        "דרום סודאן",
+        "משבר הומניטרי",
+        "רעב"
+      ],
+      "published": "Tue, 22 Dec 2026 07:43:20 +0000"
+    },
+    {
+      "title": "Palestine Weekly: New Israeli government talks change, but attacks continue",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss",
+      "summary": "In its first full week, Israel's new government pledged restraint. But arrests, settlement approvals, killings carry on.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "פלסטינה",
+        "ביטחון"
+      ],
+      "published": "Tue, 22 Dec 2026 05:30:27 +0000"
     },
     {
       "title": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
@@ -100,34 +101,36 @@
       "importance": 7,
       "topics": [
         "ישראל",
-        "ארה״ב",
+        "ארצות הברית",
         "דיפלומטיה"
       ],
       "published": "Tue, 22 Dec 2026 05:00:41 +0000"
     },
     {
-      "title": "UN Security Council recommends Catherine Pollard as interim chief",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-      "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-      "importance": 7,
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "importance": 6,
       "topics": [
-        "האו״ם",
-        "דיפלומטיה"
+        "ארה\"ב",
+        "רגולציה",
+        "טכנולוגיה"
       ],
-      "published": "Tue, 22 Dec 2026 03:03:14 +0000"
+      "published": "Tue, 22 Dec 2026 02:55:57 GMT"
     },
     {
-      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+      "title": "MERS cases confirmed in China: Here’s what you need to know",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss",
-      "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-      "importance": 7,
+      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
+      "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
+      "importance": 6,
       "topics": [
-        "אזרבייג׳ן",
-        "זכויות אדם"
+        "סין",
+        "בריאות גלובלית",
+        "מחלות זיהומיות"
       ],
-      "published": "Tue, 22 Dec 2026 02:00:14 +0000"
+      "published": "Tue, 22 Dec 2026 07:55:59 +0000"
     }
   ],
   "business": [
@@ -158,6 +161,19 @@
         "צ'יפים"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "US Futures Fall as Chip Curbs Halt Year-End Rally: Markets Wrap",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+      "summary": "מניות הצ'יפים צוללות הלילה על רקע ציפיות להרחבת מגבלות הייצוא האמריקאיות על מוליכים למחצה לסין. הפיוצ'רס על המדדים האמריקאים ירד, ורוב שווקי אסיה ירדו בעקבות זאת.\n\nמה שמעניין פה: זה לא רק NVIDIA ו-AMD. כל מי שמספק ציוד ייצור, תוכנות עיצוב שבבים, או חומרי גלם לשרשרת האספקה - נמצא באותה סירה. ההשפעה מגיעה הרבה יותר רחוק ממה שנראה על פני השטח.",
+      "importance": 9,
+      "topics": [
+        "סמיקונדוקטור",
+        "סחר",
+        "סין"
+      ],
+      "tag": "גלובלי"
     },
     {
       "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
@@ -225,32 +241,6 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "A $4 Billion Buyout Collapsed in a Wrangle Over Tougher Scrutiny of Life Insurers",
-      "source": "WSJ Markets",
-      "url": "",
-      "summary": "עסקת רכישה של 4 מיליארד דולר בתחום ביטוח החיים התפוצצה - והסיבה היא פחד מרגולציה מחמירה שמתקרבת. החקירות סביב מארק וולטר (הבעלים של קבוצת Chelsea, בין היתר) שמו זרקור על חברות ביטוח חיים שמשקיעות את כספי המבוטחים בנכסים מסוכנים. הרגולטורים מתחילים להצהיר בגלוי: \"הטון משתנה.\"\n\nמה שמעניין הוא ההשפעה העקיפה: חברות פרייבט אקוויטי שהסתמכו על ביטוח חיים כמקור מימון זול - Apollo, KKR ואחרות - עלולות למצוא את עצמן עם פחות גמישות. זה משהו שכדאי לעקוב אחריו.",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
-        "ביטוח",
-        "פיקוח פיננסי"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 21",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "הנפט עלה ארבעה ימים ברצף על רקע הסלמה איראנית נגד ספינות מסחר ומתקפות חות'יות על נמל סעודי. זה לא רק תנודה בשוק הנפט - כשמסלולי השיט נסגרים, עלויות ההובלה עולות לכולם. ספינות שעוקפות את המפרץ מוסיפות שבועיים למסע, מה שמייקר כל מוצר שמגיע מאסיה. שווה לשים לב איך זה ישפיע על מחירי הצרכן בחודשים הקרובים - הקשר לא תמיד ברור, אבל הוא שם.",
-      "importance": 7,
-      "topics": [
-        "נפט",
-        "תשתיות",
-        "גיאופוליטיקה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
       "title": "Nvidia customer Megaspeed could face further action in Singapore",
       "source": "CNBC Top News",
       "url": "",
@@ -262,6 +252,19 @@
         "סינגפור"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "America’s Drugmakers Can’t Quit China",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "תעשיית התרופות האמריקאית נשענת בצורה עמוקה על סין - לא רק לייצור, אלא לפיתוח תרופות כולל. חברות מצאו שם דרך זולה ומהירה בהרבה לפתח מולקולות חדשות, וזה הפך לחלק מהמודל העסקי.\n\nהממשל בוושינגטון רוצה לשנות את זה. חקיקה חדשה עלולה להקשות על שיתופי פעולה עם חברות ביוטכנולוגיה סיניות - מה שיאלץ חברות תרופות גדולות לחשב מחדש כמה עולה להביא תרופה מהמעבדה לשוק.\n\nמעניין לראות מי ייפגע מזה מעבר למה שנראה בהתחלה: חברות CRO (חברות שמבצעות מחקר עבור יצרניות התרופות) ישראליות ואירופאיות עשויות דווקא להרוויח מהסטת עבודה מחוץ לסין.",
+      "importance": 7,
+      "topics": [
+        "תרופות",
+        "סין",
+        "פוליטיקת סחר"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
@@ -272,9 +275,9 @@
       "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
       "importance": 8,
       "topics": [
-        "OpenAI",
         "AI",
-        "בטיחות"
+        "בטיחות AI",
+        "OpenAI"
       ],
       "published": "Mon, 21 Dec 2026 16:42:11 +0000"
     },
@@ -287,7 +290,7 @@
       "topics": [
         "שבבים",
         "רגולציה",
-        "Nvidia"
+        "NVIDIA"
       ],
       "published": "2026-12-21T18:05:26-05:00"
     },
@@ -300,9 +303,22 @@
       "topics": [
         "AI",
         "שבבים",
-        "רגולציה"
+        "פוליטיקה טכנולוגיה"
       ],
       "published": "Mon, 21 Dec 2026 21:52:38 +0000"
+    },
+    {
+      "title": "המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/israel-nebius-nvidia-ai-compute-deal/",
+      "summary": "המטה הלאומי לבינה מלאכותית ואגף החשבת הכללית במשרד האוצר הודיעו היום (ג') שחתמו על הסכם רב-שנתי עם חברת תשתיות הענן Nebius לאספקת כוח מחשוב AI מתקדם למשק הישראלי. היקף העסקה עומד על כ-2.59 מיליארד ש\"ח לתקופה של שש שנים, כלומר ממוצע של כ-430 מיליון ש\"ח בשנה. גישה ל-GPUs המתקדמים של אנבידיה במסגרת ההסכם, Nebius תספק […] The post המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה appeared",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "תשתיות",
+        "שבבים"
+      ],
+      "published": "Tue, 22 Dec 2026 08:55:58 +0000"
     },
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -312,7 +328,7 @@
       "importance": 7,
       "topics": [
         "AI",
-        "סייבר",
+        "אבטחה סייבר",
         "Microsoft"
       ],
       "published": "Mon, 21 Dec 2026 21:55:48 +0000"
@@ -324,24 +340,11 @@
       "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
       "importance": 7,
       "topics": [
-        "Google",
         "AI",
-        "בטיחות"
+        "בטיחות AI",
+        "Google"
       ],
       "published": "Mon, 21 Dec 2026 18:13:37 +0000"
-    },
-    {
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "importance": 7,
-      "topics": [
-        "OpenAI",
-        "AI",
-        "LLM"
-      ],
-      "published": "Mon, 21 Dec 2026 18:05:35 +0000"
     },
     {
       "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
@@ -350,9 +353,9 @@
       "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
       "importance": 7,
       "topics": [
-        "סייבר",
-        "אבטחה",
-        "פרטיות"
+        "אבטחה סייבר",
+        "הפרת נתונים",
+        "AT&T"
       ],
       "published": "Mon, 21 Dec 2026 14:56:40 +0000"
     },
