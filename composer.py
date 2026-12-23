@@ -4,6 +4,8 @@ from __future__ import annotations
 import asyncio
 import re as _re
 import sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 import anthropic
 
@@ -20,6 +22,13 @@ _CONTEXT = """אתה עוזר ליוצר תוכן ישראלי שמנהל ערו
 
 
 # ── System prompts ─────────────────────────────────────────────────────────
+
+_FACTS_RULE = """
+דיוק - חובה:
+- התאריך של היום מופיע בתחילת ההודעה. חשב לפיו "השנה", "שנה הבאה" ו"החודש". אל תציין שנה שלא מופיעה בכתבה ולא נובעת ישירות מהתאריך.
+- מוסדות בארה"ב: House / House of Representatives = בית הנבחרים. White House = הבית הלבן (הנשיא והממשל). Senate = הסנאט. Congress = הקונגרס (שני הבתים יחד). חוק עובר בבית הנבחרים ובסנאט, לא בבית הלבן.
+- בחקיקה כתוב רק את השלב שהכתבה מדווחת עליו. אל תכתוב אילו אישורים חסרים או כבר התקבלו אם זה לא מופיע בכתבה, כי ייתכן שהם כבר התקבלו.
+"""
 
 _OUTPUT_RULE = """
 ⚠️ הנחיית פלט - חובה:
@@ -66,7 +75,7 @@ _SYSTEM_REGULAR = _CONTEXT + "\n\n" + """אתה מנסח הודעות WhatsApp �
 - המלצות קנייה/מכירה — אתה מדווח, לא מייעץ
 - סיום ב"אוקיי?", "אוקי?", "נכון?"
 - שפה אקדמית או קרה — זה שיחה, לא דוח
-- מקף ארוך "—" (em dash) — אסור לחלוטין. תמיד תשתמש במקף קצר "-" רגיל""" + _OUTPUT_RULE
+- מקף ארוך "—" (em dash) — אסור לחלוטין. תמיד תשתמש במקף קצר "-" רגיל""" + _FACTS_RULE + _OUTPUT_RULE
 
 _SYSTEM_URGENT = _CONTEXT + "\n\n" + """אתה מנסח הודעות WhatsApp על חדשות שווקים בעלות השפעה גבוהה — בסגנון של מישהו שאוהב שווקים ומתלהב מהם, מסביר לחבר טוב למה זה חשוב.
 
@@ -104,7 +113,7 @@ _SYSTEM_URGENT = _CONTEXT + "\n\n" + """אתה מנסח הודעות WhatsApp ע
 - "מטורף", "מבסוט", "כסף על הרצפה", "הזדמנות פז", FOMO, המלצות קנייה/מכירה
 - סיום ב"אוקיי?", "אוקי?", "נכון?"
 - שפה אקדמית או קרה — זה שיחה, לא דוח
-- מקף ארוך "—" (em dash) — אסור לחלוטין. תמיד תשתמש במקף קצר "-" רגיל""" + _OUTPUT_RULE
+- מקף ארוך "—" (em dash) — אסור לחלוטין. תמיד תשתמש במקף קצר "-" רגיל""" + _FACTS_RULE + _OUTPUT_RULE
 
 _SYSTEM_DIGEST = _CONTEXT + "\n\n" + """אתה מסכם חדשות שווקים להודעת WhatsApp בוקר.
 
@@ -113,9 +122,12 @@ _SYSTEM_DIGEST = _CONTEXT + "\n\n" + """אתה מסכם חדשות שווקים 
 - כל פריט בשורה נפרדת עם • בהתחלה
 - עברית יומיומית עם אנגלית כשצריך
 - מקסימום 5-7 פריטים
-- בסוף — שורה ריקה ו"——" לחתימה"""
+- בסוף — שורה ריקה ו"——" לחתימה
+- החזר אך ורק את טקסט ההודעה המוכנה לשליחה. בלי הערות לעורך, בלי "לבדיקה לפני שליחה" ובלי שום טקסט אחרי החתימה""" + "\n" + _FACTS_RULE
 
-_USER_SINGLE = """נסח הודעת WhatsApp על הכתבה הזו:
+_USER_SINGLE = """היום: {today}
+
+נסח הודעת WhatsApp על הכתבה הזו:
 
 כותרת: {title}
 מקור: {source}
@@ -124,9 +136,15 @@ _USER_SINGLE = """נסח הודעת WhatsApp על הכתבה הזו:
 קריטריונים שהתקיימו: {criteria}
 סיבה לעניין: {reason}"""
 
-_USER_DIGEST = """נסח סיכום בוקר מהכתבות הבאות:
+_USER_DIGEST = """היום: {today}
+
+נסח סיכום בוקר מהכתבות הבאות:
 
 {articles}"""
+
+
+def _today() -> str:
+    return datetime.now(ZoneInfo("Asia/Jerusalem")).strftime("%d.%m.%Y")
 
 
 # ── Validation ────────────────────────────────────────────────────────────
@@ -192,7 +210,7 @@ async def compose_digest(results: list[ClassificationResult]) -> str:
         max_tokens=4096,   # includes thinking
         **effort_options(config.NEWS_COMPOSER_MODEL),
         system=_SYSTEM_DIGEST,
-        messages=[{"role": "user", "content": _USER_DIGEST.format(articles=articles_text)}],
+        messages=[{"role": "user", "content": _USER_DIGEST.format(today=_today(), articles=articles_text)}],
     )
     return response_text(response).replace("—", "-")
 
@@ -219,6 +237,7 @@ async def _compose_one(
                 messages=[{
                     "role": "user",
                     "content": _USER_SINGLE.format(
+                        today=_today(),
                         title=result.article.title,
                         source=result.article.source,
                         summary=result.article.summary[:500],
