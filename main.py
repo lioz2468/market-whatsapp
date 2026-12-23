@@ -428,12 +428,22 @@ async def run(args: argparse.Namespace) -> None:
 
     try:
         # ── 1. Drain pending queue (one article per run) ─────────────────
-        if len(pending) and _safety_filter(_pending_to_result(pending.peek()).final_message)[0]:
-            # A queued message the send filter would block can never go out —
-            # drop it and fall through to a normal fetch instead of silently
-            # "sending" it (and logging it as sent) while nothing reaches WhatsApp.
+        while len(pending):
+            queued = _pending_to_result(pending.peek())
+            if _safety_filter(queued.final_message)[0]:
+                # A queued message the send filter would block can never go out —
+                # drop it and fall through to a normal fetch instead of silently
+                # "sending" it (and logging it as sent) while nothing reaches WhatsApp.
+                dropped = pending.pop()
+                print(f"  {Fore.RED}✗ Dropped blocked pending article: {dropped.get('title', '')[:60]}{Style.RESET_ALL}")
+                continue
+            # The dedup check in step 5 ran when this was queued, hours ago —
+            # the same story may have gone out since, so check again.
+            recent_sent = sent_log.recent_messages(config.TOPIC_DEDUP_HOURS)
+            if await classifier.topic_dedup_filter([queued], recent_sent):
+                break
             dropped = pending.pop()
-            print(f"  {Fore.RED}✗ Dropped blocked pending article: {dropped.get('title', '')[:60]}{Style.RESET_ALL}")
+            print(f"  {Fore.YELLOW}⏭ Dropped duplicate pending article: {dropped.get('title', '')[:60]}{Style.RESET_ALL}")
 
         if len(pending):
             item   = pending.peek()

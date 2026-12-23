@@ -17,6 +17,10 @@ class CreditBalanceError(RuntimeError):
     """Raised when the Anthropic account has insufficient credits."""
 
 
+class DedupCheckError(RuntimeError):
+    """Raised when the duplicate check itself is broken (every call failed)."""
+
+
 # ── Result model ───────────────────────────────────────────────────────────
 
 @dataclass
@@ -296,6 +300,14 @@ def _topic_check_system() -> str:
 וגם לא אותה חברה בלבד — שתי ידיעות שונות על Anthropic, או מתקפה בים האדום מול שחרור מלאי דיזל,
 הן סיפורים שונים. כפילות רק כשזה אותו אירוע עצמו.
 
+שלב רשמי חדש = סיפור חדש, פעם אחת בלבד: כשגוף רשמי עשה צעד נוסף בתהליך שכבר דווח (הצעת חוק עברה הצבעה
+בבית הנבחרים, בסנאט או בקונגרס, נחתמה או נכנסה לתוקף; החלטת ריבית התקבלה; נתון שחיכו לו פורסם; רגולטור או בית משפט
+הכריע; עסקה נחתמה או בוטלה) ואף הודעה קודמת לא דיווחה שהצעד הזה כבר קרה — ענה "חדש".
+אם הודעה קודמת כבר דיווחה על הצעד, כל כתבה נוספת עליו היא אותו סיפור: תגובת המניות, פרשנות, "מה הלאה",
+תגובה צפויה של מדינה אחרת. גם ציפייה לצעד שעוד לא קרה ("לקראת הנתון", "בדרך לאישור") אינה שלב חדש.
+הודעה מקדימה אינה דיווח על התוצאה: אם נשלח "מה לצפות מהחלטת הריבית היום" ועכשיו ההחלטה התקבלה, או "ממתינים
+לנתון" ועכשיו הנתון פורסם — זה "חדש".
+
 פורמט תשובה — אחד משניים בלבד, בלי הסבר:
 - "חדש" — אם אין כתבה ממוספרת שהיא אותו סיפור (ברירת המחדל).
 - המספר של הכתבה הקודמת שהיא אותו סיפור (למשל "7") — רק אם אתה יכול להצביע על כתבה ספציפית כזו."""
@@ -308,7 +320,16 @@ async def topic_dedup_filter(
     """Remove articles that are the same story as something sent in the last
     config.TOPIC_DEDUP_HOURS hours. Claude must cite the specific numbered
     sent article the new one duplicates; anything without a valid citation
-    is kept. (The earlier yes/no version — "does it bring a specific new
+    is kept.
+
+    A failed check holds the article back for this run (it isn't logged as
+    sent, so it is reconsidered next run); if every check failed, raises
+    DedupCheckError so the run shows red. It used to let articles through on
+    error: when anthropic 2.x dropped the `temperature` argument, every check
+    failed and the bot ran with no dedup at all until 2026-12-23, sending one
+    chip-export bill 6 times.
+
+    (The earlier yes/no version — "does it bring a specific new
     event?" — answered "no" for unrelated stories too, e.g. a fresh trade
     deficit print on 2026-10-06; main.py then force-sent the top article
     anyway, which is how one Google/Constellation deal went out 3 times.
@@ -347,11 +368,10 @@ async def topic_dedup_filter(
                 resp = await client.messages.create(
                     model=config.TOPIC_DEDUP_MODEL,
                     max_tokens=16,
-                    temperature=0,
                     system=_topic_check_system(),
                     messages=[{"role": "user", "content":
                         f"כתבה חדשה: {r.article.title}\n"
-                        f"תקציר: {(getattr(r.article, 'summary', '') or '—')[:300]}\n"
+                        f"תקציר: {(r.article.summary or r.final_message or '—')[:300]}\n"
                         f"נושאים: {', '.join(r.topics)}\n\n"
                         f"כתבות שנשלחו ב-{config.TOPIC_DEDUP_HOURS} השעות האחרונות:\n{recent_context}\n\n"
                         'האם זה אותו סיפור כמו אחת הכתבות הממוספרות? ענה "חדש" או מספר.'
@@ -368,11 +388,7 @@ async def topic_dedup_filter(
                     raise CreditBalanceError(
                         f"Anthropic credit balance is too low — נא לטעון קרדיטים בחשבון. ({exc})"
                     ) from exc
-                print(f"  [topic-dedup] ⚠ Check error for '{r.article.title[:40]}': {exc}")
-                return r
-            except Exception as exc:
-                print(f"  [topic-dedup] ⚠ Check error for '{r.article.title[:40]}': {exc}")
-                return r
+                raise
 
         m = re.match(r"\s*(\d+)", answer)
         if m and 1 <= int(m.group(1)) <= len(recent_sent):
@@ -384,13 +400,18 @@ async def topic_dedup_filter(
     tasks   = [_check_one(r) for r in approved]
     results = await asyncio.gather(*tasks, return_exceptions=True)
     out: list[ClassificationResult] = []
-    for item in results:
+    failed = 0
+    for r, item in zip(approved, results):
         if isinstance(item, CreditBalanceError):
             raise item
         if isinstance(item, Exception):
-            print(f"  [topic-dedup] ⚠ Unexpected error: {item}")
+            failed += 1
+            last_error = item
+            print(f"  [topic-dedup] ⚠ Check failed, holding back '{r.article.title[:40]}': {item!r}")
         elif item is not None:
             out.append(item)
+    if failed == len(approved):
+        raise DedupCheckError(f"all {failed} duplicate check(s) failed — last error: {last_error!r}") from last_error
     return out
 
 
