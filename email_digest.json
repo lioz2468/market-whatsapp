@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-23T06:45:12.886207+00:00",
+  "generated_at": "2026-12-23T09:45:44.811886+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-      "importance": 8,
-      "topics": [
-        "קוריאה הצפונית",
-        "גרעין",
-        "ביטחון אזורי"
-      ],
-      "published": "Tue, 22 Dec 2026 08:13:23 -0500"
-    },
-    {
-      "title": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+      "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
       "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
         "מלחמה"
       ],
-      "published": "Wed, 23 Dec 2026 03:54:52 GMT"
+      "published": "Wed, 23 Dec 2026 09:23:59 GMT"
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "importance": 8,
+      "topics": [
+        "מחקר חלל",
+        "טכנולוגיה",
+        "SpaceX"
+      ],
+      "published": "Tue, 22 Dec 2026 20:13:34 GMT"
     },
     {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -36,49 +36,36 @@
       "importance": 8,
       "topics": [
         "ישראל",
-        "ארה״ב",
-        "אירן"
+        "ארצות הברית",
+        "דיפלומטיה"
       ],
       "published": "Tue, 22 Dec 2026 22:17:03 GMT"
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "נשקים"
-      ],
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
-    },
-    {
-      "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-      "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel's new prime minister.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "ארה\"ב",
-        "איראן"
-      ],
-      "published": "Wed, 23 Dec 2026 01:49:45 +0000"
-    },
-    {
-      "title": "טראמפ נפגש עם איזנקוט: \"איראן? אין תוכנית מיידית; סיוע צבאי? ישראל לא צריכה\"",
+      "title": "קזינו בגבול סוריה? הטרייד של טראמפ בפגישה עם איזנקוט",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hkmhyhobxx",
-      "summary": "נשיא ארה\"ב קיבל לפגישה ראשונה את רה\"מ באחוזתו במאר-א-לאגו, טפח לו על השכם ולחץ את ידו. בתום הפגישה כינה טראמפ את איזנקוט \"לוחם\", וזה הודה לו על עמידתו לצד ישראל. טראמפ אמר שהוא מאמין שישראל תיסוג מסוריה, והבטיח: אם חמאס לא יפורז - אתמוך בכך שישראל תעשה זאת. לשאלת ynet על טורקיה: \"ארדואן בצד שלי - ולכן גם בשל ישראל\". נתניהו? \"לא היה תוקף באיראן בלעדינו\"",
+      "url": "https://www.ynet.co.il/news/article/hjc9egt11ql",
+      "summary": "החזון בקוניטרה והתקווה לשלום עם סעודיה, במקביל לסוף עידן הסיוע הביטחוני: טראמפ דיבר במאר-א-לאגו על \"שיחות נהדרות על טרייד\" - והכימיה במפגש אפשרה להניח על השולחן דילים כלכליים ענקיים שכאלה. וגם: הגבולות שהציב נשיא ארה\"ב, מרחב התמרון בעזה והמתנה המדויקת שהביא רה\"מ | פרשנות",
       "importance": 8,
       "topics": [
-        "דיפלומטיה",
+        "טראמפ",
         "ישראל",
-        "ארה״ב"
+        "ארה\"ב"
       ],
-      "published": "Wed, 23 Dec 2026 03:23:28 +0200"
+      "published": "Wed, 23 Dec 2026 10:05:44 +0200"
+    },
+    {
+      "title": "המחלוקות שנחשפו במאר-א-לאגו - וזו ששווה 3.8 מיליארד דולר בשנה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/rkpqca00117e",
+      "summary": "בזמן שהם מנסים לבנות שפה משותפת, פגישתם הראשונה של איזנקוט וטראמפ חשפה גם פערים בין ירושלים לוושינגטון: מהנוכחות בסוריה, דרך היחס לארדואן ועד להפסקת הסיוע הביטחוני ש\"תיצור בעיה קשה\". מנגד, חשף רה\"מ את הקמת הצוות להתמודדות עם איראן - וקיבל מהנשיא גיבוי פומבי לפירוק חמאס, גם בכוח",
+      "importance": 8,
+      "topics": [
+        "טראמפ",
+        "ישראל",
+        "ביטחון"
+      ],
+      "published": "Wed, 23 Dec 2026 09:01:15 +0200"
     },
     {
       "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
@@ -88,36 +75,36 @@
       "importance": 7,
       "topics": [
         "ישראל",
-        "אירן",
-        "ארה\"ב"
+        "איראן",
+        "ארצות הברית"
       ],
       "published": "Wed, 23 Dec 2026 01:11:14 -0500"
     },
     {
-      "title": "As famine looms, the people of the world's youngest nation are losing hope",
+      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-      "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
       "importance": 7,
       "topics": [
-        "דרום סודן",
-        "רעב",
-        "משבר הומניטרי"
+        "צפון קוריאה",
+        "כוח גרעיני",
+        "דרום קוריאה"
       ],
-      "published": "Tue, 22 Dec 2026 09:43:21 -0500"
+      "published": "Tue, 22 Dec 2026 08:13:23 -0500"
     },
     {
-      "title": "SpaceX makes historic double catch of Starship rocket",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
       "importance": 7,
       "topics": [
-        "טכנולוגיה",
-        "חלל",
-        "SpaceX"
+        "ישראל",
+        "ארצות הברית",
+        "דיפלומטיה"
       ],
-      "published": "Tue, 22 Dec 2026 20:13:34 GMT"
+      "published": "Wed, 23 Dec 2026 06:15:28 GMT"
     },
     {
       "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
@@ -126,27 +113,27 @@
       "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
       "importance": 7,
       "topics": [
-        "בלקן",
         "רוסיה",
-        "בטחון"
+        "סרביה",
+        "דיפלומטיה"
       ],
       "published": "Tue, 22 Dec 2026 12:57:35 GMT"
+    },
+    {
+      "title": "What we know about Ukraine's new ballistic missile",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "importance": 7,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
+        "צבא"
+      ],
+      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
     }
   ],
   "business": [
-    {
-      "title": "US Futures Fall as Chip Curbs Halt Year-End Rally: Markets Wrap",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-      "summary": "מניות הצ'יפים צוללות הלילה על רקע ציפיות להרחבת מגבלות הייצוא האמריקאיות על מוליכים למחצה לסין. הפיוצ'רס על המדדים האמריקאים ירד, ורוב שווקי אסיה ירדו בעקבות זאת.\n\nמה שמעניין פה: זה לא רק NVIDIA ו-AMD. כל מי שמספק ציוד ייצור, תוכנות עיצוב שבבים, או חומרי גלם לשרשרת האספקה - נמצא באותה סירה. ההשפעה מגיעה הרבה יותר רחוק ממה שנראה על פני השטח.",
-      "importance": 9,
-      "topics": [
-        "סמיקונדוקטור",
-        "סחר",
-        "סין"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
       "source": "CNBC Top News",
@@ -213,6 +200,20 @@
       "tag": "גלובלי"
     },
     {
+      "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+      "summary": "חוזים על המדדים יורדים הבוקר לקראת פרסום נתון האינפלציה המועדף על הפד - מדד ה-PCE.\n\nהפד הצהיר שוב ושוב שהוא מסתמך על המדד הזה יותר מכל נתון אחר כדי להחליט על הריבית. אם ה-PCE יבוא גבוה מהצפי, הציפיות להורדת ריבית ב-2025 ייסוגו עוד - וזה לא רק עניין של מניות. ריבית גבוהה לאורך זמן מייקרת משכנתאות, לחצה על שוקי אג\"ח ומקשה על חברות טכנולוגיה לגייס הון. שווה לעקוב אחרי המספר כשיצא.",
+      "importance": 9,
+      "topics": [
+        "אינפלציה",
+        "ריבית",
+        "פד",
+        "טק"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
       "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
       "source": "CNBC Top News",
       "url": "",
@@ -252,15 +253,16 @@
       "tag": "גלובלי"
     },
     {
-      "title": "America’s Drugmakers Can’t Quit China",
-      "source": "WSJ Markets",
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "source": "MarketWatch",
       "url": "",
-      "summary": "תעשיית התרופות האמריקאית נשענת בצורה עמוקה על סין - לא רק לייצור, אלא לפיתוח תרופות כולל. חברות מצאו שם דרך זולה ומהירה בהרבה לפתח מולקולות חדשות, וזה הפך לחלק מהמודל העסקי.\n\nהממשל בוושינגטון רוצה לשנות את זה. חקיקה חדשה עלולה להקשות על שיתופי פעולה עם חברות ביוטכנולוגיה סיניות - מה שיאלץ חברות תרופות גדולות לחשב מחדש כמה עולה להביא תרופה מהמעבדה לשוק.\n\nמעניין לראות מי ייפגע מזה מעבר למה שנראה בהתחלה: חברות CRO (חברות שמבצעות מחקר עבור יצרניות התרופות) ישראליות ואירופאיות עשויות דווקא להרוויח מהסטת עבודה מחוץ לסין.",
-      "importance": 7,
+      "summary": "מניות הצ'יפים ירדו בחדות אחרי שהקונגרס אישר את ה-MATCH Act - חקיקה שמגבילה עוד יותר את יצוא שבבים מתקדמים לסין. NVIDIA, AMD וחברות נוספות ספגו מכה ישירה.\n\nהשאלה האמיתית עכשיו היא מה סין עושה בתגובה. אנליסטים מעריכים שהיא תחכה לראות כמה בפועל האמריקאים ובעלי בריתם אוכפים את החוק לפני שהיא מגיבה. זה אומר שאי הוודאות לא נגמרת כאן.\n\nמי שפחות ברור שיושפע: חברות שמספקות ציוד לייצור שבבים - גם הן עלולות להרגיש את זה.",
+      "importance": 8,
       "topics": [
-        "תרופות",
+        "סנקציות",
+        "טק",
         "סין",
-        "פוליטיקת סחר"
+        "צ'יפים"
       ],
       "tag": "ארה\"ב"
     }
@@ -274,8 +276,8 @@
       "importance": 9,
       "topics": [
         "SpaceX",
-        "חלל",
-        "פריצת דרך"
+        "אווירוקוסמוס",
+        "טכנולוגיה"
       ],
       "published": "Tue, 22 Dec 2026 22:30:19 +0000"
     },
@@ -288,22 +290,9 @@
       "topics": [
         "AI",
         "Google",
-        "חדשנות"
+        "חיפוש"
       ],
       "published": "2026-12-22T08:27:18-05:00"
-    },
-    {
-      "title": "המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/israel-nebius-nvidia-ai-compute-deal/",
-      "summary": "המטה הלאומי לבינה מלאכותית ואגף החשבת הכללית במשרד האוצר הודיעו היום (ג') שחתמו על הסכם רב-שנתי עם חברת תשתיות הענן Nebius לאספקת כוח מחשוב AI מתקדם למשק הישראלי. היקף העסקה עומד על כ-2.59 מיליארד ש\"ח לתקופה של שש שנים, כלומר ממוצע של כ-430 מיליון ש\"ח בשנה. גישה ל-GPUs המתקדמים של אנבידיה במסגרת ההסכם, Nebius תספק […] The post המדינה תשלם 2.6 מיליארד ש\"ח על תשתית AI, שחלקה בכלל במדינה זרה appeared",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "תשתיות",
-        "NVIDIA"
-      ],
-      "published": "Tue, 22 Dec 2026 08:55:58 +0000"
     },
     {
       "title": "SpaceX recovered Starship and its booster together for the first time",
@@ -314,7 +303,7 @@
       "topics": [
         "SpaceX",
         "חלל",
-        "טכנולוגיה"
+        "משימות חלל"
       ],
       "published": "Tue, 22 Dec 2026 20:30:12 +0000"
     },
@@ -326,10 +315,23 @@
       "importance": 7,
       "topics": [
         "רגולציה",
-        "Roblox",
-        "אנטי-טראסט"
+        "FTC",
+        "בטיחות ילדים"
       ],
       "published": "Tue, 22 Dec 2026 16:36:21 +0000"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "OpenAI",
+        "שקיפות"
+      ],
+      "published": "2026-12-22T14:43:10-05:00"
     },
     {
       "title": "FTC sues Roblox for allegedly misleading parents about child safety",
@@ -339,23 +341,23 @@
       "importance": 7,
       "topics": [
         "רגולציה",
-        "בטיחות מידע",
-        "פלטפורמות"
+        "פרטיות",
+        "בטיחות ילדים"
       ],
       "published": "2026-12-22T10:19:40-05:00"
     },
     {
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
       "importance": 7,
       "topics": [
-        "מדיניות",
-        "סחר",
-        "הנדסה"
+        "AI",
+        "Anthropic",
+        "אבטחה"
       ],
-      "published": "Tue, 22 Dec 2026 17:20:26 +0000"
+      "published": "Tue, 22 Dec 2026 18:00:43 +0000"
     },
     {
       "title": "לא כל דבר צריך LLM: הארכיטקטורה שחסכה לנו 94% מעלויות הטוקנים",
@@ -365,8 +367,7 @@
       "importance": 7,
       "topics": [
         "AI",
-        "LLM",
-        "הנדסת תוכנה"
+        "אדריכלות"
       ],
       "published": "Tue, 22 Dec 2026 12:02:14 +0000"
     }
