@@ -9,7 +9,7 @@ import anthropic
 
 import config
 import stats
-from classifier import ClassificationResult
+from classifier import ClassificationResult, effort_options, response_text
 
 
 # ── Shared context paragraph (mirrors classifier._CONTEXT) ────────────────
@@ -188,12 +188,13 @@ async def compose_digest(results: list[ClassificationResult]) -> str:
     )
 
     response = await client.messages.create(
-        model=config.CLAUDE_MODEL,
-        max_tokens=512,
+        model=config.NEWS_COMPOSER_MODEL,
+        max_tokens=4096,   # includes thinking
+        **effort_options(config.NEWS_COMPOSER_MODEL),
         system=_SYSTEM_DIGEST,
         messages=[{"role": "user", "content": _USER_DIGEST.format(articles=articles_text)}],
     )
-    return response.content[0].text.strip().replace("—", "-")
+    return response_text(response).replace("—", "-")
 
 
 # ── Single article composer ────────────────────────────────────────────────
@@ -211,8 +212,9 @@ async def _compose_one(
     async with semaphore:
         try:
             response = await client.messages.create(
-                model=config.CLAUDE_MODEL,
-                max_tokens=512,
+                model=config.NEWS_COMPOSER_MODEL,
+                max_tokens=4096,   # includes thinking
+                **effort_options(config.NEWS_COMPOSER_MODEL),
                 system=system,
                 messages=[{
                     "role": "user",
@@ -226,8 +228,8 @@ async def _compose_one(
                     ),
                 }],
             )
-            stats.record(response.usage.input_tokens, response.usage.output_tokens)
-            text = response.content[0].text.strip().replace("—", "-")
+            stats.record(response.usage.input_tokens, response.usage.output_tokens, model=config.NEWS_COMPOSER_MODEL)
+            text = response_text(response).replace("—", "-")
 
             if not _is_valid_message(text):
                 if attempt <= 2:

@@ -1,23 +1,28 @@
 """Shared run statistics — Claude API token usage and cost tracking."""
 from __future__ import annotations
 
-# USD per million tokens, by model family
+# USD per million tokens
 _MODEL_PRICES: dict[str, dict[str, float]] = {
-    "haiku":  {"in": 0.80,  "out": 4.00},
-    "sonnet": {"in": 3.00,  "out": 15.00},
+    "haiku-4-5":  {"in": 1.00, "out": 5.00},
+    "haiku-5-5":  {"in": 0.10, "out": 0.50},
+    "sonnet-4-6": {"in": 3.00, "out": 15.00},
+    "sonnet-5-6": {"in": 2.00, "out": 10.00},
 }
 # Prompt-cache multipliers on the input price: writes cost 1.25x, reads 0.1x.
 _CACHE_WRITE_MULT = 1.25
 _CACHE_READ_MULT  = 0.10
 
 _buckets: dict[str, dict[str, int]] = {
-    "haiku":  {"input": 0, "output": 0, "calls": 0, "cache_write": 0, "cache_read": 0},
-    "sonnet": {"input": 0, "output": 0, "calls": 0, "cache_write": 0, "cache_read": 0},
+    name: {"input": 0, "output": 0, "calls": 0, "cache_write": 0, "cache_read": 0}
+    for name in _MODEL_PRICES
 }
 
 
 def _bucket_name(model: str) -> str:
-    return "haiku" if "haiku" in model.lower() else "sonnet"
+    for name in _MODEL_PRICES:
+        if name in model.lower():
+            return name
+    return "haiku-4-5" if "haiku" in model.lower() else "sonnet-4-6"
 
 
 def _bucket_cost(name: str, b: dict[str, int]) -> float:

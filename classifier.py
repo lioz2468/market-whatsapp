@@ -21,6 +21,24 @@ class DedupCheckError(RuntimeError):
     """Raised when the duplicate check itself is broken (every call failed)."""
 
 
+# ── Shared API helpers ─────────────────────────────────────────────────────
+
+def effort_options(model: str) -> dict:
+    """Low effort keeps the 5.x models' built-in thinking (billed as output)
+    short. Haiku 4.5 rejects the parameter."""
+    return {} if "haiku-4-5" in model else {"output_config": {"effort": "low"}}
+
+
+def response_text(response) -> str:
+    """The answer text. The 5.x models may put a thinking block first, so
+    content[0] isn't necessarily the answer. Raises if there is no answer
+    (refusal, or max_tokens used up by thinking)."""
+    text = "".join(b.text for b in response.content if b.type == "text").strip()
+    if not text:
+        raise RuntimeError(f"Claude returned no text (stop_reason={response.stop_reason})")
+    return text
+
+
 # ── Result model ───────────────────────────────────────────────────────────
 
 @dataclass
@@ -34,6 +52,7 @@ class ClassificationResult:
     topics:        list[str] = field(default_factory=list)  # e.g. ["פד", "ריבית"]
     message:       str = ""           # filled by composer
     humanized_msg: str = ""           # filled by humanizer
+    is_duplicate:  bool = False        # set by topic_dedup_filter
 
     @property
     def final_message(self) -> str:
@@ -92,7 +111,7 @@ async def classify_all(articles: list[Article]) -> list[ClassificationResult]:
     batch_size = config.CLASSIFIER_BATCH_SIZE
     batches    = [articles[i:i + batch_size] for i in range(0, len(articles), batch_size)]
 
-    print(f"  Batches: {len(batches)} × ≤{batch_size} articles → {config.CLAUDE_CLASSIFIER_MODEL}")
+    print(f"  Batches: {len(batches)} × ≤{batch_size} articles → {config.NEWS_CLASSIFIER_MODEL}")
 
     semaphore = asyncio.Semaphore(config.MAX_CONCURRENT_CLAUDE)
 
@@ -128,8 +147,9 @@ async def _classify_batch(
 
     try:
         response = await client.messages.create(
-            model=config.CLAUDE_CLASSIFIER_MODEL,
-            max_tokens=min(200 * len(articles), 4096),
+            model=config.NEWS_CLASSIFIER_MODEL,
+            max_tokens=8192,   # includes thinking
+            **effort_options(config.NEWS_CLASSIFIER_MODEL),
             system=_BATCH_SYSTEM,
             messages=[{
                 "role": "user",
@@ -139,9 +159,9 @@ async def _classify_batch(
         stats.record(
             response.usage.input_tokens,
             response.usage.output_tokens,
-            model=config.CLAUDE_CLASSIFIER_MODEL,
+            model=config.NEWS_CLASSIFIER_MODEL,
         )
-        return _parse_batch(response.content[0].text, articles)
+        return _parse_batch(response_text(response), articles)
 
     except anthropic.RateLimitError:
         if attempt < max_retries:
@@ -323,7 +343,8 @@ async def topic_dedup_filter(
     is kept.
 
     A failed check holds the article back for this run (it isn't logged as
-    sent, so it is reconsidered next run); if every check failed, raises
+    sent, so it is reconsidered next run), while a real duplicate gets
+    is_duplicate=True so main.py can remember it; if every check failed, raises
     DedupCheckError so the run shows red. It used to let articles through on
     error: when anthropic 2.x dropped the `temperature` argument, every check
     failed and the bot ran with no dedup at all until 2026-12-23, sending one
@@ -367,7 +388,8 @@ async def topic_dedup_filter(
             try:
                 resp = await client.messages.create(
                     model=config.TOPIC_DEDUP_MODEL,
-                    max_tokens=16,
+                    max_tokens=2048,   # includes thinking
+                    **effort_options(config.TOPIC_DEDUP_MODEL),
                     system=_topic_check_system(),
                     messages=[{"role": "user", "content":
                         f"כתבה חדשה: {r.article.title}\n"
@@ -382,7 +404,7 @@ async def topic_dedup_filter(
                     resp.usage.output_tokens,
                     model=config.TOPIC_DEDUP_MODEL,
                 )
-                answer = resp.content[0].text.strip()
+                answer = response_text(resp)
             except anthropic.APIStatusError as exc:
                 if exc.status_code == 400 and "credit balance is too low" in str(exc).lower():
                     raise CreditBalanceError(
@@ -393,6 +415,7 @@ async def topic_dedup_filter(
         m = re.match(r"\s*(\d+)", answer)
         if m and 1 <= int(m.group(1)) <= len(recent_sent):
             dup = recent_sent[int(m.group(1)) - 1]
+            r.is_duplicate = True
             print(f"  [topic-dedup] ⏭ Skipping '{r.article.title[:55]}' — same as '{dup['title'][:55]}'")
             return None
         return r

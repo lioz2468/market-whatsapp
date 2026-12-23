@@ -16,6 +16,10 @@ STYLE_PROFILE_PATH = BASE_DIR.parent / "style-extractor" / "style_profile.json"
 ANTHROPIC_API_KEY        = os.getenv("ANTHROPIC_API_KEY", "")
 CLAUDE_MODEL             = os.getenv("CLAUDE_MODEL", "claude-sonnet-4-6")
 CLAUDE_CLASSIFIER_MODEL  = os.getenv("CLAUDE_CLASSIFIER_MODEL", "claude-haiku-4-5-20251001")
+# The WhatsApp bot's own models. CLAUDE_MODEL / CLAUDE_CLASSIFIER_MODEL above
+# are still what the email pool and the morning brief use.
+NEWS_CLASSIFIER_MODEL    = os.getenv("NEWS_CLASSIFIER_MODEL", "claude-haiku-5-5")
+NEWS_COMPOSER_MODEL      = os.getenv("NEWS_COMPOSER_MODEL", "claude-sonnet-5-6")
 CLASSIFIER_BATCH_SIZE    = int(os.getenv("CLASSIFIER_BATCH_SIZE", "12"))
 MAX_CONCURRENT_CLAUDE    = int(os.getenv("MAX_CONCURRENT_CLAUDE", "3"))
 
@@ -66,7 +70,7 @@ DIGEST_HOURS             = int(os.getenv("DIGEST_HOURS", "12"))
 TOPIC_DEDUP_HOURS        = int(os.getenv("TOPIC_DEDUP_HOURS", "96"))
 # Model for that check. Haiku cited the wrong article (same company / same
 # broad field) in replays of 2026-10-06; Sonnet matched every one correctly.
-TOPIC_DEDUP_MODEL        = os.getenv("TOPIC_DEDUP_MODEL", CLAUDE_MODEL)
+TOPIC_DEDUP_MODEL        = os.getenv("TOPIC_DEDUP_MODEL", "claude-sonnet-5-6")
 
 # ── Email digest pool (separate pipeline — does not affect WhatsApp sending) ─
 # Populates email_digest.json once/day for the morning email, by combining:

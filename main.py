@@ -71,6 +71,23 @@ class SentLog:
             encoding="utf-8",
         )
 
+    def mark_duplicates(self, results: list[classifier.ClassificationResult]) -> None:
+        """Remember articles rejected as duplicates, so the next runs don't
+        pay to classify and check them again. Feeds only offer articles from
+        the last few hours, so entries older than TOPIC_DEDUP_HOURS are dropped."""
+        cutoff = (datetime.now(timezone.utc) - timedelta(hours=config.TOPIC_DEDUP_HOURS)).isoformat()
+        dups   = {h: ts for h, ts in self._data.get("duplicates", {}).items() if ts >= cutoff}
+        now    = datetime.now(timezone.utc).isoformat()
+        dups.update({r.article.hash: now for r in results if r.is_duplicate})
+        self._data["duplicates"] = dups
+        config.SENT_LOG_PATH.write_text(
+            json.dumps(self._data, ensure_ascii=False, indent=2),
+            encoding="utf-8",
+        )
+
+    def is_duplicate(self, hash_: str) -> bool:
+        return hash_ in self._data.get("duplicates", {})
+
     def last_auto_run_at(self) -> datetime | None:
         """Timestamp of the last *scheduled* (non-manual) run, regardless of
         whether it ended up sending a message or bailing out early because
@@ -442,6 +459,7 @@ async def run(args: argparse.Namespace) -> None:
             recent_sent = sent_log.recent_messages(config.TOPIC_DEDUP_HOURS)
             if await classifier.topic_dedup_filter([queued], recent_sent):
                 break
+            sent_log.mark_duplicates([queued])
             dropped = pending.pop()
             print(f"  {Fore.YELLOW}⏭ Dropped duplicate pending article: {dropped.get('title', '')[:60]}{Style.RESET_ALL}")
 
@@ -480,7 +498,10 @@ async def run(args: argparse.Namespace) -> None:
         all_articles, _ = await feeds.fetch_all()
 
         # ── 2. Deduplicate ──────────────────────────────────────────────
-        new_articles = [a for a in all_articles if not sent_log.is_sent(a.hash)]
+        new_articles = [
+            a for a in all_articles
+            if not sent_log.is_sent(a.hash) and not sent_log.is_duplicate(a.hash)
+        ]
         print(f"  New (not yet sent): {len(new_articles)}")
 
         if not new_articles:
@@ -526,9 +547,10 @@ async def run(args: argparse.Namespace) -> None:
         recent_sent = sent_log.recent_messages(config.TOPIC_DEDUP_HOURS)
         if recent_sent:
             print(f"\n{Fore.CYAN}🔍 Topic dedup — checking against {len(recent_sent)} article(s) from last {config.TOPIC_DEDUP_HOURS}h…{Style.RESET_ALL}")
-            before = len(approved)
-            approved = await classifier.topic_dedup_filter(approved, recent_sent)
-            skipped = before - len(approved)
+            candidates = approved
+            approved = await classifier.topic_dedup_filter(candidates, recent_sent)
+            sent_log.mark_duplicates(candidates)
+            skipped = len(candidates) - len(approved)
             if skipped:
                 print(f"  Skipped {skipped} duplicate topic(s)")
             if not approved:
@@ -644,7 +666,8 @@ async def run(args: argparse.Namespace) -> None:
         pending_hashes = pending.hashes()
         still_unused = [
             a for a in twitter_candidates
-            if not sent_log.is_sent(a.hash) and a.hash not in pending_hashes
+            if not sent_log.is_sent(a.hash) and not sent_log.is_duplicate(a.hash)
+            and a.hash not in pending_hashes
         ]
         feeds.save_unused_twitter_articles(still_unused)
 
