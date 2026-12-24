@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T06:45:17.077389+00:00",
+  "generated_at": "2026-12-24T10:01:09.569851+00:00",
   "lookback_hours": 24,
   "world": [
     {
       "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
       "source": "Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
-      "importance": 8,
+      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+      "importance": 9,
       "topics": [
         "אוקראינה",
         "רוסיה",
@@ -16,69 +16,108 @@
       "published": "Thu, 24 Dec 2026 05:45:04 +0000"
     },
     {
-      "title": "US and China extend trade truce by 6 months",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
-      "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
+      "title": "Ukraine marks Christmas with temporary ceasefire with Russia",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6089962/ukraine-marks-christmas-with-temporary-ceasefire-with-russia",
+      "summary": "Ukraine marks Christmas Eve under a brief ceasefire -- the first of three short holiday truces with Russia -- as a pause in the fighting offers a moment of respite amid the ongoing war.",
       "importance": 8,
       "topics": [
-        "ארה״ב",
-        "סין",
-        "סחר"
+        "אוקראינה",
+        "רוסיה",
+        "מלחמה"
       ],
-      "published": "Thu, 24 Dec 2026 00:30:20 +0000"
+      "published": "Thu, 24 Dec 2026 04:46:07 -0500"
     },
     {
-      "title": "\"סופר אל-ניניו\" מטביע את דרום אמריקה: הרוגים בפרו, לכודים במכרה זהב בבוליביה",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/bjcvjckwxe",
-      "summary": "האירוע האקלימי העוצמתי, שהשנה הוא החזק ביותר שתועד אי פעם, ממשיך לגרום לשיטפונות ומפולות ברחבי היבשת, ויגיע לשיאו רק בינואר. בפרו נספו במפולת לפחות 54 בני אדם ועוד 60 נעדרים, נהר פרגוואי מטפס לשיאים היסטוריים ועשרות אלפים ברחו מבתיהם באסונסיון. גשמים כבדים הציפו מכרה צפונית-מערבית ללה פאס, 34 ניצולים טיפסו לפירי האוורור ומחכים לחילוץ",
-      "importance": 8,
-      "topics": [
-        "אקלים",
-        "אסונות טבע",
-        "דרום אמריקה"
-      ],
-      "published": "Thu, 24 Dec 2026 00:25:54 +0200"
-    },
-    {
-      "title": "הפלת המשטר האיראני OUT, אבל לא רק: כל מה שקרה בפגישת טראמפ-איזנקוט",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hjy0m9tbxx",
-      "summary": "המהלכים הבאים בעזה, הסדר ביטחוני עם סוריה, עתיד דרום לבנון וגם \"קווים אדומים\" מול משטר האייתוללות: הפגישה הראשונה בין נשיא ארה\"ב לרה\"מ הסתיימה עם אופטימיות בישראל, שחששה מהפסקה מיידית של הסיוע הביטחוני. ההתעניינות של טראמפ בהפגנות נגד הממשלה, וטענת הבכיר הישראלי: מה שיפיל את איראן הוא לחץ כלכלי, לא תקיפות מהאוויר",
-      "importance": 8,
-      "topics": [
-        "דיפלומטיה",
-        "מזרח תיכון",
-        "ארה״ב"
-      ],
-      "published": "Thu, 24 Dec 2026 00:19:07 +0200"
-    },
-    {
-      "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
       "source": "NPR World",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
       "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-      "importance": 7,
+      "importance": 8,
       "topics": [
         "סחר בינלאומי",
-        "ארה\"ב",
-        "סין"
+        "סין",
+        "ארצות הברית"
       ],
       "published": "Thu, 24 Dec 2026 01:33:05 -0500"
     },
     {
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
+        "ישראל",
+        "ארצות הברית",
+        "דיפלומטיה"
+      ],
+      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
+    },
+    {
+      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+      "summary": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+      "importance": 8,
+      "topics": [
+        "בורמה",
+        "גנוציד",
+        "משפט בינלאומי"
+      ],
+      "published": "Thu, 24 Dec 2026 07:33:27 +0000"
+    },
+    {
+      "title": "מפקד אוגדת איו\"ש הודה בכישלון בטיפול בפשיעה הלאומנית: \"צפויים חודשים אלימים עוד יותר\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/r13u3lcwme",
+      "summary": "בדיון בבג\"ץ על השתלטות פורעים יהודים על בית משפחה פלסטינית, הודה תא\"ל קובי הלר שצה\"ל נכשל בהתמודדות עם הפשיעה הלאומנית. \"אני מתבייש בזה. אירועים של יותר מ-200 פורעים ואף אחד לא נעצר\". הוא אף הזהיר מהחרפת האלימות נגד חיילי צה\"ל בחודשים הקרובים",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "ביטחון",
+        "פשיעה לאומנית"
+      ],
+      "published": "Thu, 24 Dec 2026 11:26:50 +0200"
+    },
+    {
+      "title": "\"קטע שרשרת ייצור ואספקת חומר רגיש\": פרטים חדשים מחיסול המדען האיראני",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/hyt0q4cb7l",
+      "summary": "תחקיר \"איראן אינטרנשיונל\" מעלה כי חיסול המדען רזא שהראבי פראהאני ליד טהרן, המיוחס למוסד, הסב מכה קשה לפעילות החשאית של איראן בתחומי הגרעין, הכימיה והטילים. לפי התחקיר, לחברה שהקים היו מסמכים שתיעדו את פעילות מפעילה רשמית של מתקן מים כבדים, ושהוא סייע גם בעקיפת סנקציות",
+      "importance": 8,
+      "topics": [
+        "איראן",
+        "גרעין",
         "ביטחון"
       ],
-      "published": "Thu, 24 Dec 2026 05:21:40 GMT"
+      "published": "Thu, 24 Dec 2026 10:00:08 +0200"
+    },
+    {
+      "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+      "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
+      "importance": 7,
+      "topics": [
+        "טכנולוגיה",
+        "סחר בינלאומי",
+        "סין"
+      ],
+      "published": "Thu, 24 Dec 2026 04:46:32 -0500"
+    },
+    {
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+      "importance": 7,
+      "topics": [
+        "בינה מלאכותית",
+        "אבטחה",
+        "טכנולוגיה"
+      ],
+      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
     },
     {
       "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
@@ -92,62 +131,9 @@
         "ביטחון"
       ],
       "published": "Wed, 23 Dec 2026 16:54:36 GMT"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "ארצות הברית",
-        "איראן"
-      ],
-      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
-    },
-    {
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-      "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-      "importance": 7,
-      "topics": [
-        "פינלנד",
-        "רוסיה",
-        "ביטחון"
-      ],
-      "published": "Thu, 24 Dec 2026 03:46:57 +0000"
-    },
-    {
-      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
-      "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
-      "importance": 7,
-      "topics": [
-        "אוקראינה",
-        "טכנולוגיה",
-        "מלחמה"
-      ],
-      "published": "Thu, 24 Dec 2026 02:10:17 +0000"
     }
   ],
   "business": [
-    {
-      "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-      "summary": "חוזים על המדדים יורדים הבוקר לקראת פרסום נתון האינפלציה המועדף על הפד - מדד ה-PCE.\n\nהפד הצהיר שוב ושוב שהוא מסתמך על המדד הזה יותר מכל נתון אחר כדי להחליט על הריבית. אם ה-PCE יבוא גבוה מהצפי, הציפיות להורדת ריבית ב-2025 ייסוגו עוד - וזה לא רק עניין של מניות. ריבית גבוהה לאורך זמן מייקרת משכנתאות, לחצה על שוקי אג\"ח ומקשה על חברות טכנולוגיה לגייס הון. שווה לעקוב אחרי המספר כשיצא.",
-      "importance": 9,
-      "topics": [
-        "אינפלציה",
-        "ריבית",
-        "פד",
-        "טק"
-      ],
-      "tag": "ארה\"ב"
-    },
     {
       "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
       "source": "CNBC Top News",
@@ -158,20 +144,6 @@
         "אינפלציה",
         "פד",
         "ריבית"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "מניות הצ'יפים ירדו בחדות אחרי שהקונגרס אישר את ה-MATCH Act - חקיקה שמגבילה עוד יותר את יצוא שבבים מתקדמים לסין. NVIDIA, AMD וחברות נוספות ספגו מכה ישירה.\n\nהשאלה האמיתית עכשיו היא מה סין עושה בתגובה. אנליסטים מעריכים שהיא תחכה לראות כמה בפועל האמריקאים ובעלי בריתם אוכפים את החוק לפני שהיא מגיבה. זה אומר שאי הוודאות לא נגמרת כאן.\n\nמי שפחות ברור שיושפע: חברות שמספקות ציוד לייצור שבבים - גם הן עלולות להרגיש את זה.",
-      "importance": 8,
-      "topics": [
-        "סנקציות",
-        "טק",
-        "סין",
-        "צ'יפים"
       ],
       "tag": "ארה\"ב"
     },
@@ -260,6 +232,20 @@
       "tag": "גלובלי"
     },
     {
+      "title": "Latest Oil Market News and Analysis for Dec. 24",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "הנפט יורד היום, 24.12, זה היום השני ברציפות, ופה קורה משהו מרתק. ארצות הברית נמנעה מתקיפות חדשות נגד איראן, ולדבריה משלוחי הנפט הגולמי דרך מצר הורמוז נשארים חזקים, למרות שיש יותר תקיפות על כלי שיט.\n\nכלומר, השוק מסתכל כרגע לא רק על הכותרות הביטחוניות אלא גם על השאלה אם הנפט ממשיך לזרום בפועל.\n\nויש גם מעגל שני: אם הירידה תימשך, היא יכולה להקל על חברות תעופה ותובלה, ובהמשך גם על האינפלציה. מצד שני, התקיפות בים עלולות לייקר ביטוח והובלה גם כשהנפט עצמו זול יותר.",
+      "importance": 8,
+      "topics": [
+        "נפט",
+        "איראן",
+        "הורמוז",
+        "אנרגיה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
       "title": "גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק",
       "source": "גיקטיים",
       "url": "https://www.geektime.co.il/google-deletes-cloud-blog-post-ai-search-traffic-decline/",
@@ -272,6 +258,20 @@
         "מו\"לות"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "SpaceX הצליחה לתפוס שני חלקים של אותה רקטה, צעד גדול בדרך לרקטות שאפשר להשתמש בהן שוב. לפי CNBC, בוול סטריט הגיבו בהתלהבות וכמה אנליסטים כבר פרסמו סקירות חיוביות.\n\nלמה זה מרתק: כשלא צריך לבנות חלקים יקרים מחדש לכל שיגור, העלות להגיע לחלל יכולה לרדת משמעותית.\n\nוההשפעה רחבה יותר: מי שמפעיל לוויינים, כולל חברות וסטארטאפים בישראל, עשוי ליהנות משיגורים זולים יותר. מנגד, חברות שיגור מתחרות יצטרכו להדביק פער שהולך וגדל. שווה לעקוב אם זה יהפוך לשגרה.",
+      "importance": 7,
+      "topics": [
+        "חלל",
+        "SpaceX",
+        "עלויות",
+        "חדשנות"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
@@ -282,9 +282,8 @@
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "importance": 8,
       "topics": [
-        "AI agents",
-        "Anthropic",
-        "שליטה"
+        "AI",
+        "Anthropic"
       ],
       "published": "Wed, 23 Dec 2026 18:51:10 +0000"
     },
@@ -295,9 +294,9 @@
       "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
       "importance": 8,
       "topics": [
-        "AI safety",
-        "Anthropic",
-        "בטיחות"
+        "AI",
+        "בטיחות",
+        "Anthropic"
       ],
       "published": "2026-12-23T11:07:21-05:00"
     },
@@ -310,22 +309,22 @@
       "topics": [
         "שבבים",
         "סחר",
-        "סין"
+        "כלכלה"
       ],
       "published": "Wed, 23 Dec 2026 17:22:03 +0000"
     },
     {
-      "title": "עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו",
+      "title": "באחד העדכונים החשובים שלה בשנים האחרונות, וואטסאפ עוברת להצפנה פוסט-קוונטית",
       "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/mifal-hapayis-data-breach-2026/",
-      "summary": "מפעל הפיס עדכן היום (ד') חלק מהמנויים של תוכנית ההטבות שלו בעקבות גישה בלתי מורשית לשרת של ספק חיצוני, והודיע כי הפעיל תוכנית תגובה לאירוע אבטחת מידע. על פי הממצאים בשלב זה, האירוע נוגע למאגר מידע שכולל פרטים על עסקאות שבוצעו במסגרת מועדון ההטבות של מנוי פיס במהלך 2026. מההודעה של מפעל הפיס עולה שהמידע […] The post עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו appeared first on גיקטיים .",
+      "url": "https://www.geektime.co.il/whatsapp-post-quantum-encryption/",
+      "summary": "אחרי שבמשך שנים וואטסאפ דאגה להזכיר לכם בכל שיחה חדשה שההודעות שלכם מוצפנות מקצה לקצה, היא מתחילה עכשיו לשדרג משמעותית את שכבת ההגנה הזאת. ובניגוד ללא מעט פיצ'רים חדשים שנוחתים באפליקציה, את השינוי הזה אתם כנראה בכלל לא תרגישו, אבל הוא אחד החשובים כנראה שלה בשנים הקרובות. ה\"שבת שלום\" של הדודה שלכם תוצפן פוסט-קוונטית אפליקציית […] The post באחד העדכונים החשובים שלה בשנים האחרונות, וואטסאפ עוברת להצ",
       "importance": 8,
       "topics": [
-        "אבטחה סייבר",
-        "הפרת מידע",
-        "פיס"
+        "אבטחה",
+        "הצפנה",
+        "וואטסאפ"
       ],
-      "published": "Wed, 23 Dec 2026 12:48:09 +0000"
+      "published": "Thu, 24 Dec 2026 08:03:32 +0000"
     },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
@@ -347,9 +346,8 @@
       "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
       "importance": 7,
       "topics": [
-        "AI",
-        "אבטחה סייבר",
-        "התקפות מחושבות"
+        "אבטחת סייבר",
+        "AI"
       ],
       "published": "Wed, 23 Dec 2026 16:43:29 +0000"
     },
@@ -361,22 +359,23 @@
       "importance": 7,
       "topics": [
         "AI",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "published": "2026-12-23T10:13:22-05:00"
     },
     {
-      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
+      "title": "The Waymo Wars Are Just Beginning",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
+      "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
       "importance": 7,
       "topics": [
-        "SpaceX",
-        "Starship",
-        "נאס\"א"
+        "רובוטקסי",
+        "רכבים אוטונומיים",
+        "רגולציה"
       ],
-      "published": "Wed, 23 Dec 2026 15:34:47 +0000"
+      "published": "Wed, 23 Dec 2026 11:00:00 +0000"
     }
   ]
 }
