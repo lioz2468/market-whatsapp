@@ -1,97 +1,97 @@
 {
-  "generated_at": "2026-12-23T09:45:44.811886+00:00",
+  "generated_at": "2026-12-24T06:45:17.077389+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
       "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "מלחמה"
+        "שלום"
       ],
-      "published": "Wed, 23 Dec 2026 09:23:59 GMT"
+      "published": "Thu, 24 Dec 2026 05:45:04 +0000"
     },
     {
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "title": "US and China extend trade truce by 6 months",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+      "summary": "Washington and Beijing agree to extend pause in US-China trade war to July 10, 2027.",
       "importance": 8,
       "topics": [
-        "מחקר חלל",
-        "טכנולוגיה",
-        "SpaceX"
+        "ארה״ב",
+        "סין",
+        "סחר"
       ],
-      "published": "Tue, 22 Dec 2026 20:13:34 GMT"
+      "published": "Thu, 24 Dec 2026 00:30:20 +0000"
     },
     {
-      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "ארצות הברית",
-        "דיפלומטיה"
-      ],
-      "published": "Tue, 22 Dec 2026 22:17:03 GMT"
-    },
-    {
-      "title": "קזינו בגבול סוריה? הטרייד של טראמפ בפגישה עם איזנקוט",
+      "title": "\"סופר אל-ניניו\" מטביע את דרום אמריקה: הרוגים בפרו, לכודים במכרה זהב בבוליביה",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hjc9egt11ql",
-      "summary": "החזון בקוניטרה והתקווה לשלום עם סעודיה, במקביל לסוף עידן הסיוע הביטחוני: טראמפ דיבר במאר-א-לאגו על \"שיחות נהדרות על טרייד\" - והכימיה במפגש אפשרה להניח על השולחן דילים כלכליים ענקיים שכאלה. וגם: הגבולות שהציב נשיא ארה\"ב, מרחב התמרון בעזה והמתנה המדויקת שהביא רה\"מ | פרשנות",
+      "url": "https://www.ynet.co.il/news/article/bjcvjckwxe",
+      "summary": "האירוע האקלימי העוצמתי, שהשנה הוא החזק ביותר שתועד אי פעם, ממשיך לגרום לשיטפונות ומפולות ברחבי היבשת, ויגיע לשיאו רק בינואר. בפרו נספו במפולת לפחות 54 בני אדם ועוד 60 נעדרים, נהר פרגוואי מטפס לשיאים היסטוריים ועשרות אלפים ברחו מבתיהם באסונסיון. גשמים כבדים הציפו מכרה צפונית-מערבית ללה פאס, 34 ניצולים טיפסו לפירי האוורור ומחכים לחילוץ",
       "importance": 8,
       "topics": [
-        "טראמפ",
-        "ישראל",
-        "ארה\"ב"
+        "אקלים",
+        "אסונות טבע",
+        "דרום אמריקה"
       ],
-      "published": "Wed, 23 Dec 2026 10:05:44 +0200"
+      "published": "Thu, 24 Dec 2026 00:25:54 +0200"
     },
     {
-      "title": "המחלוקות שנחשפו במאר-א-לאגו - וזו ששווה 3.8 מיליארד דולר בשנה",
+      "title": "הפלת המשטר האיראני OUT, אבל לא רק: כל מה שקרה בפגישת טראמפ-איזנקוט",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/rkpqca00117e",
-      "summary": "בזמן שהם מנסים לבנות שפה משותפת, פגישתם הראשונה של איזנקוט וטראמפ חשפה גם פערים בין ירושלים לוושינגטון: מהנוכחות בסוריה, דרך היחס לארדואן ועד להפסקת הסיוע הביטחוני ש\"תיצור בעיה קשה\". מנגד, חשף רה\"מ את הקמת הצוות להתמודדות עם איראן - וקיבל מהנשיא גיבוי פומבי לפירוק חמאס, גם בכוח",
+      "url": "https://www.ynet.co.il/news/article/hjy0m9tbxx",
+      "summary": "המהלכים הבאים בעזה, הסדר ביטחוני עם סוריה, עתיד דרום לבנון וגם \"קווים אדומים\" מול משטר האייתוללות: הפגישה הראשונה בין נשיא ארה\"ב לרה\"מ הסתיימה עם אופטימיות בישראל, שחששה מהפסקה מיידית של הסיוע הביטחוני. ההתעניינות של טראמפ בהפגנות נגד הממשלה, וטענת הבכיר הישראלי: מה שיפיל את איראן הוא לחץ כלכלי, לא תקיפות מהאוויר",
       "importance": 8,
       "topics": [
-        "טראמפ",
-        "ישראל",
+        "דיפלומטיה",
+        "מזרח תיכון",
+        "ארה״ב"
+      ],
+      "published": "Thu, 24 Dec 2026 00:19:07 +0200"
+    },
+    {
+      "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+      "importance": 7,
+      "topics": [
+        "סחר בינלאומי",
+        "ארה\"ב",
+        "סין"
+      ],
+      "published": "Thu, 24 Dec 2026 01:33:05 -0500"
+    },
+    {
+      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+      "importance": 7,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
         "ביטחון"
       ],
-      "published": "Wed, 23 Dec 2026 09:01:15 +0200"
+      "published": "Thu, 24 Dec 2026 05:21:40 GMT"
     },
     {
-      "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-      "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "איראן",
-        "ארצות הברית"
+        "רוסיה",
+        "פינלנד",
+        "ביטחון"
       ],
-      "published": "Wed, 23 Dec 2026 01:11:14 -0500"
-    },
-    {
-      "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
-      "summary": "The year-end party meeting follows an active year of North Korean military demonstrations including tests of intermediate-range missiles designed to overwhelm missile defenses in South Korea and Japan.",
-      "importance": 7,
-      "topics": [
-        "צפון קוריאה",
-        "כוח גרעיני",
-        "דרום קוריאה"
-      ],
-      "published": "Tue, 22 Dec 2026 08:13:23 -0500"
+      "published": "Wed, 23 Dec 2026 16:54:36 GMT"
     },
     {
       "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
@@ -102,103 +102,38 @@
       "topics": [
         "ישראל",
         "ארצות הברית",
-        "דיפלומטיה"
+        "איראן"
       ],
-      "published": "Wed, 23 Dec 2026 06:15:28 GMT"
+      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
     },
     {
-      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+      "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
       "importance": 7,
       "topics": [
+        "פינלנד",
         "רוסיה",
-        "סרביה",
-        "דיפלומטיה"
+        "ביטחון"
       ],
-      "published": "Tue, 22 Dec 2026 12:57:35 GMT"
+      "published": "Thu, 24 Dec 2026 03:46:57 +0000"
     },
     {
-      "title": "What we know about Ukraine's new ballistic missile",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
       "importance": 7,
       "topics": [
         "אוקראינה",
-        "רוסיה",
-        "צבא"
+        "טכנולוגיה",
+        "מלחמה"
       ],
-      "published": "Tue, 22 Dec 2026 20:04:03 GMT"
+      "published": "Thu, 24 Dec 2026 02:10:17 +0000"
     }
   ],
   "business": [
-    {
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "summary": "ירידות בחברות השבבים אחרי שהבית הלבן אישר הצעת חוק להחמרת בקרות הייצוא של AI.\n\nASML - חברת הציוד לייצור שבבים - הזהירה שהחוק החדש עלול לפגוע ביכולת שלה לתחזק מכונות בסין, להחמיר מחסורי שבבים ולדחוף את הסינים לפתח חלופות עצמאיות. זה בדיוק ההפך ממה שרגולציה כזו אמורה להשיג.\n\nמה שפחות ברור: כשסין מאיצה פיתוח עצמאי בתגובה לסנקציות, זה לא רק אתגר לחברות ציוד אמריקאיות - זה גם לחץ על כל מי שתלוי בשרשרת אספקה גלובלית של שבבים. כולל חברות רכב, ענקיות צריכת אנרגיה ואפילו חברות ביטוח שמבטחות מפעלים.",
-      "importance": 9,
-      "topics": [
-        "סנקציות",
-        "צ'יפים",
-        "סחר בין לאומי"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "summary": "מניות השבבים יורדות לפני פתיחת המסחר אחרי שהקונגרס אישר את ה-MATCH Act - חוק שמרחיב את מגבלות הייצוא לסין. NVIDIA ו-ASML ספגו ירידות חדות, וזה לא מפתיע: חלק משמעותי מהכנסותיהן מגיע מהשוק הסיני.\n\nמה שמעניין יותר - האנליסטים מעריכים שסין תחכה לפני שתגיב. זה לא חולשה, זה טקטיקה. בינתיים, חברות שמייצרות ציוד לייצור שבבים בתוך ארה\"ב עלולות דווקא להרוויח מהמהלך הזה.",
-      "importance": 9,
-      "topics": [
-        "סנקציות",
-        "סטארטאפים",
-        "גיאופוליטיקה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "There’s a $2.1 Trillion Squeeze Coming for the Weakest Borrowers",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "2.1 טריליון דולר של חוב חלש - זה הנתון שצריך לשים לב אליו עכשיו.\n\nכשהפד התחיל להעלות ריבית לפני כמעט חמש שנים, כולם - חברות השקעה, מלווים, לווים - בחרו לדחות את הכאב. ההימור היה שהריבית תרד מהר. היא לא ירדה מספיק.\n\nעכשיו הדחייה הזו מגיעה לנקודת שבירה. מי שיספוג ראשון הם הלווים החלשים, אבל ההשפעה תגיע גם לשוקי האשראי הרחבים - ומשם לחברות שנשענות על מימון זול לצמיחה.",
-      "importance": 9,
-      "topics": [
-        "חוב",
-        "ריבית",
-        "פד"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-      "summary": "קרן הביטוח הלאומי האמריקני עלולה להתרוקן מוקדם מהצפוי - וזה כבר לא תרחיש תיאורטי. התחזית החדשה מדברת על קיצוץ של 25% בקצבאות, כלומר יותר מ-500 דולר פחות בחודש לכל מקבל.\n\nמה שפחות מדברים עליו: כ-70 מיליון אמריקנים מסתמכים על הכסף הזה, וצמצום בהוצאות שלהם ירגש ישירות בצריכה הפרטית - שהיא 70% מהכלכלה האמריקנית. תחושת הביטחון הפיננסי של הדור המתבגר כולו נמצאת עכשיו בסימן שאלה.",
-      "importance": 9,
-      "topics": [
-        "סוציאל סקיוריטי",
-        "דמוגרפיה",
-        "מדיניות חברתית"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "הקונגרס אישר הצעת חוק להידוק פיקוח על ייצוא שבבים - וזה עלול להיות הצעד שיגרום לסין לצאת מהכפפות. הפעם לא רק בטכנולוגיה.\n\nהסיפור האמיתי הוא כלי ייצור השבבים. ב-2027 ייכנסו הגבלות על הציוד שמאפשר לסין לייצר שבבים מתקדמים - ואם זה יקרה, הסינים ציינו שהם ישקלו תגמול שיכול לגעת בתחומים אחרים לגמרי: מינרלים, תרופות, תעשיות שנראות רחוקות מהסיפור הזה.\n\nשווה לעקוב איך זה מתפתח - אנחנו עוד לא ב-2027.",
-      "importance": 9,
-      "topics": [
-        "שבבים",
-        "סחר",
-        "סין"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
       "source": "CNBC Top News",
@@ -214,43 +149,17 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
       "source": "CNBC Top News",
-      "url": "",
-      "summary": "תשואת האג\"ח האמריקאי ל-10 שנים נשארת מעל 5% - רמה שלא ראינו הרבה מאז 2007. המשקיעים ממתינים לנתון האינפלציה הקרוב שיכול לנענע את השווקים לכל כיוון.\n\nלמה זה חשוב גם מחוץ לשוק האג\"ח: כשהתשואות גבוהות כאלה, כסף זורם מחוץ למניות לכיוון אג\"ח \"בטוח\". זה לחץ אמיתי על חברות טכנולוגיה שנסחרות לפי ציפיות עתידיות, וגם על שוק הנדל\"ן - משכנתאות רק מתייקרות מכאן.",
-      "importance": 8,
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "summary": "אינפלציית הליבה בארה\"ב (בלי מזון ואנרגיה) האיצה בנובמבר לשיא של שלוש שנים, לפי המדד שהבנק המרכזי, ה-Fed, הכי אוהב לעקוב אחריו (PCE). לקראת הפרסום, הכלכלנים ציפו לקצב שנתי של 3.7% במדד הזה, הרבה מעל היעד של 2%.\n\nזה חשוב כי אינפלציה עיקשת מקשה להוריד ריבית, ואולי אפילו תחזיר לשולחן דיבורים על העלאה.\n\nומי עוד מרגיש את זה: מניות צמיחה, שרגישות במיוחד לריבית, וגם ישראלים עם חשיפה לדולר. ציפיות לריבית גבוהה בארה\"ב יכולות לחזק אותו, וזה כבר מגיע לכיס שלנו.",
+      "importance": 9,
       "topics": [
-        "ריבית",
         "אינפלציה",
-        "פד"
+        "פד",
+        "ריבית"
       ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "America’s Adversaries Are Building an Economy Beyond U.S. Reach",
-      "source": "WSJ Markets",
-      "url": "",
-      "summary": "כלכלה מקבילה לדולר - זה לא תיאוריה, זה פרויקט עבודה.\n\nרוסיה, סין, איראן ועוד מדינות עובדות ברצינות על מערכת פיננסית שעוקפת את הדולר, את SWIFT ואת סנקציות האוצר האמריקאי. לא בבת אחת, לא בשלמות - אבל הכיוון ברור.\n\nמה שמעניין: כל עוד הדולר שולט, ארה\"ב יכולה להעניש כלכלית כל מדינה בעולם. אם המערכת הזו תצבור משקל - הקלף הזה נחלש. זה משנה את כללי המשחק הגיאופוליטי הרבה מעבר לשוק המט\"ח.",
-      "importance": 8,
-      "topics": [
-        "סנקציות",
-        "גיאופוליטיקה",
-        "סחר בינלאומי"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Investors are bullish on AI returns — even as 73% think spending peaks in two years",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "סקר של ברקליס בין כ-300 משקיעים מגלה: 73% מאמינים שגל ההשקעות בתשתיות AI יגיע לשיאו עד 2028. זה לא אומר שהמסיבה נגמרת - אבל זה אומר שהיא לא אינסופית.\n\nמי שצריך לשים לב לזה הם לא רק חברות כמו NVIDIA ו-Microsoft. ספקיות חשמל, יצרניות ציוד קירור לאולמות שרתים, וחברות נדל\"ן תעשייתי שבונות מרכזי נתונים - כולן פועלות על ציר זמן שעכשיו מקבל תאריך פקיעה מוגדר יותר.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "השקעות",
-        "שיאים כלכליים"
-      ],
-      "tag": "גלובלי"
+      "tag": "ארה\"ב"
     },
     {
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
@@ -265,111 +174,209 @@
         "צ'יפים"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "ב-2026 Nvidia מתכננת להשקיע 70 מיליארד דולר - סכום שהופך אותה, לפי CNBC, ל\"בנק המרכזי של ה-AI\".\n\nהמשמעות: כל חברת AI גדולה כבר תלויה ב-Nvidia לא רק לשבבים, אלא לתשתית, למימון ולכיוון. זה לא עוד ספק - זה שחקן שמעצב את כל התעשייה.\n\nמי שצריך לשים לב: מתחרים כמו AMD ו-Intel, וגם ספקי ענן שמנסים לפתח שבבים בעצמם כדי לצמצם את התלות הזו.",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "שיבוש תעשייה",
+        "השקעות",
+        "ריכוז שוק"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
+      "summary": "ל-PJM, מפעילת רשת החשמל הגדולה בארה\"ב, חסרים 16.3 ג'יגה-וואט מול היעד לשנים 2029-2030. בערך כמו 16 כורים גרעיניים גדולים.\n\nוזו לא הפעם הראשונה. במכרז שבו היא מבטיחה מראש מספיק תחנות כוח, רואים שהביקוש, בעיקר בגלל AI, גדל בקצב כפול מההיצע החדש.\n\nפה זה נהיה מעניין: המרוץ על AI כבר לא תלוי רק בשבבים, אלא גם בשאלה מי מצליח לחבר אותם לחשמל. זה עלול להגיע לחשבון החשמל של משקי בית ועסקים באזור, ולדחוף חברות טכנולוגיה להשקיע בייצור חשמל משלהן. גם יצרניות טורבינות וציוד לרשת נכנסות חזק לתמונה.",
+      "importance": 8,
+      "topics": [
+        "חשמל",
+        "בינה מלאכותית",
+        "תשתיות",
+        "רשת החשמל"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Trump’s insistence on end to aid leaves Israel billions short",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "6 מיליארד דולר: זה היקף החוזים שכבר חתומים עם חברות ביטחוניות אמריקאיות לשנתיים הקרובות, ושישראל תצטרך עכשיו לממן לגמרי לבד, בגלל שטראמפ מתעקש לסיים את הסיוע.\n\nמה שמעניין פה זה שמדובר בהתחייבויות קיימות, כך שהכסף צריך להגיע ממקום כלשהו. האפשרויות הרגילות הן תקציב, חוב, מסים או קיצוץ בדברים אחרים, וכל אחת מהן מורגשת.\n\nויש גם מעגל שני: לחץ על תקציב המדינה יכול להגיע לתשואות האג\"ח ולשקל, ואולי לדחוף ליותר ייצור ביטחוני מקומי. שווה לעקוב איך האוצר בונה את זה.",
+      "importance": 8,
+      "topics": [
+        "סיוע צבאי",
+        "תקציב",
+        "ביטחון",
+        "ארה\"ב-ישראל"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+      "source": "CNBC World",
+      "url": "",
+      "summary": "לפי הדיווחים, טראמפ מזהיר שחקיקה חדשה שתגביל יצוא של שבבי AI מתקדמים לסין עלולה להוביל ל\"מלחמת סחר בהיקף גדול\".\n\nמה שמעניין פה הוא מי מזהיר. הנשיא עצמו מסמן שהמאבק על השבבים הוא כבר לא רק עניין טכנולוגי, אלא קלף מרכזי ביחסים בין ארה\"ב לסין.\n\nוזה לא נגמר ב-NVIDIA ו-AMD. אם סין תגיב, למשל דרך חומרי גלם קריטיים שהיא שולטת בהם, זה יכול להגיע ליצרניות רכב, לאלקטרוניקה ולתעשייה הביטחונית. גם חברות שבבים בישראל, שחלק מהן חשופות לשוק הסיני, עשויות להרגיש את זה.",
+      "importance": 8,
+      "topics": [
+        "שבבים",
+        "סחר",
+        "סין",
+        "רגולציה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "BoI plan ranges from ending Friday school to nuclear power",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "מביטול הלימודים בימי שישי ועד כוח גרעיני: נגיד בנק ישראל אמיר ירון הציג תוכנית אסטרטגית לממשלה החדשה, והטווח שלה מרתק.\n\nהרקע הוא הוצאות ביטחון גבוהות, והמטרה היא לספוג אותן ובמקביל להאיץ את הצמיחה. כלומר, הדיון הוא לא רק כמה להוציא, אלא איך המשק גדל מספיק כדי לעמוד בזה.\n\nשווה לשים לב למעגל הרחב: שינוי בימי שישי נוגע גם להורים, למעסיקים ולעסקים שבנויים על סוף השבוע. וגרעין הוא כבר שאלה ארוכת טווח על מחיר החשמל ועל תעשיות זוללות אנרגיה, כמו חוות שרתים.",
+      "importance": 8,
+      "topics": [
+        "בנק ישראל",
+        "תקציב ביטחון",
+        "אנרגיה גרעינית",
+        "צמיחה"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "summary": "ארה\"ב וסין האריכו את הפסקת האש במלחמת הסחר בשישה חודשים, אבל מתחת לפני השטח המתח רק עולה.\n\nברקע נמצאת הצעת חוק אמריקאית להגבלת יצוא שבבים, ולפי הדיווחים סין מאיימת בתגובה לצמצם מכירות של מתכות נדירות. זה קלף חזק, כי סין שולטת ברוב העיבוד שלהן בעולם.\n\nוזה הרבה מעבר לשבבים: המתכות האלה נמצאות במנועים של רכבים חשמליים, בטורבינות רוח ובמערכות נשק. יצרניות בתחומים האלה, גם באירופה וביפן, עלולות למצוא את עצמן באמצע מאבק שהן בכלל לא צד בו.\n\nשווה לעקוב.",
+      "importance": 8,
+      "topics": [
+        "סחר בינלאומי",
+        "שבבים",
+        "מתכות נדירות",
+        "סין"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/google-deletes-cloud-blog-post-ai-search-traffic-decline/",
+      "summary": "לפי דיווח בגיקטיים, גוגל הודתה בטעות במה שהכחישה שוב ושוב בנוגע להשפעות ה-AI שלה, ואז מיהרה למחוק.\n\nברקע: אתרי תוכן ויוצרים מזהירים כבר שנים שסיכומי ה-AI בחיפוש פוגעים קשות בתנועה אליהם. הגולש מקבל תשובה ישר בגוגל, ולא תמיד צריך להקליק הלאה.\n\nזה מרתק כי מדובר במודל ההכנסות של חצי אינטרנט. מעבר למו\"לים, זה יכול לפגוע גם בחברות קידום אתרים ובעסקים שבנויים על תנועה מחיפוש. ובטווח הארוך אפילו בגוגל עצמה: אם לאתרים לא משתלם לייצר תוכן, ל-AI יהיה פחות ממה לסכם.",
+      "importance": 7,
+      "topics": [
+        "גוגל",
+        "בינה מלאכותית",
+        "תעבורת חיפוש",
+        "מו\"לות"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
     {
-      "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-      "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-      "importance": 9,
-      "topics": [
-        "SpaceX",
-        "אווירוקוסמוס",
-        "טכנולוגיה"
-      ],
-      "published": "Tue, 22 Dec 2026 22:30:19 +0000"
-    },
-    {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources […]",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "importance": 8,
       "topics": [
-        "AI",
-        "Google",
-        "חיפוש"
+        "AI agents",
+        "Anthropic",
+        "שליטה"
       ],
-      "published": "2026-12-22T08:27:18-05:00"
+      "published": "Wed, 23 Dec 2026 18:51:10 +0000"
     },
     {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "importance": 8,
+      "topics": [
+        "AI safety",
+        "Anthropic",
+        "בטיחות"
+      ],
+      "published": "2026-12-23T11:07:21-05:00"
+    },
+    {
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "importance": 8,
+      "topics": [
+        "שבבים",
+        "סחר",
+        "סין"
+      ],
+      "published": "Wed, 23 Dec 2026 17:22:03 +0000"
+    },
+    {
+      "title": "עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/mifal-hapayis-data-breach-2026/",
+      "summary": "מפעל הפיס עדכן היום (ד') חלק מהמנויים של תוכנית ההטבות שלו בעקבות גישה בלתי מורשית לשרת של ספק חיצוני, והודיע כי הפעיל תוכנית תגובה לאירוע אבטחת מידע. על פי הממצאים בשלב זה, האירוע נוגע למאגר מידע שכולל פרטים על עסקאות שבוצעו במסגרת מועדון ההטבות של מנוי פיס במהלך 2026. מההודעה של מפעל הפיס עולה שהמידע […] The post עליתם בגורל? מספרי אשראי ותעודות זהות של מנויי פיס דלפו appeared first on גיקטיים .",
+      "importance": 8,
+      "topics": [
+        "אבטחה סייבר",
+        "הפרת מידע",
+        "פיס"
+      ],
+      "published": "Wed, 23 Dec 2026 12:48:09 +0000"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "רגולציה",
+        "OpenAI"
+      ],
+      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "אבטחה סייבר",
+        "התקפות מחושבות"
+      ],
+      "published": "Wed, 23 Dec 2026 16:43:29 +0000"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Anthropic"
+      ],
+      "published": "2026-12-23T10:13:22-05:00"
+    },
+    {
+      "title": "Starship’s triumph in Texas this week is a victory for NASA, too",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "summary": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
       "importance": 7,
       "topics": [
         "SpaceX",
-        "חלל",
-        "משימות חלל"
+        "Starship",
+        "נאס\"א"
       ],
-      "published": "Tue, 22 Dec 2026 20:30:12 +0000"
-    },
-    {
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
-        "FTC",
-        "בטיחות ילדים"
-      ],
-      "published": "Tue, 22 Dec 2026 16:36:21 +0000"
-    },
-    {
-      "title": "Mathematicians challenge OpenAI to show its receipts",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest […]",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "OpenAI",
-        "שקיפות"
-      ],
-      "published": "2026-12-22T14:43:10-05:00"
-    },
-    {
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, […]",
-      "importance": 7,
-      "topics": [
-        "רגולציה",
-        "פרטיות",
-        "בטיחות ילדים"
-      ],
-      "published": "2026-12-22T10:19:40-05:00"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "Anthropic",
-        "אבטחה"
-      ],
-      "published": "Tue, 22 Dec 2026 18:00:43 +0000"
-    },
-    {
-      "title": "לא כל דבר צריך LLM: הארכיטקטורה שחסכה לנו 94% מעלויות הטוקנים",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/llm-architecture-reducing-token-usage/",
-      "summary": "מאת אורי אליש השאלה הארכיטקטונית המרכזית שמטרידה כיום צוותי הנדסה ומוצר היא מתי נכון להשתמש ב-LLMs, ומתי עדיף להסתמך על קוד מסורתי, דטרמיניסטי ואמין? זאת השאלה שהובילה גם אותנו כשהחלטנו לבנות סוכנים אוטונומיים שעובדים על ניהול תקציבי קמפיינים ב-Meta, ועל פענוח קריאייטיבים מורכבים במודלים מולטי-מודאליים. בהרצאה שהעברנו במיטאפ משותף של פאפאיה גיימינג וגיקטיים, הצגנו את […] The post לא כל דבר צריך LL",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "אדריכלות"
-      ],
-      "published": "Tue, 22 Dec 2026 12:02:14 +0000"
+      "published": "Wed, 23 Dec 2026 15:34:47 +0000"
     }
   ]
 }
