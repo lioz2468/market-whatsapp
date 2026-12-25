@@ -1,236 +1,139 @@
 {
-  "generated_at": "2026-12-24T10:01:09.569851+00:00",
+  "generated_at": "2026-12-25T06:45:09.445965+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+      "importance": 8,
+      "topics": [
+        "פקיסטן",
+        "טרור",
+        "ביטחון"
+      ],
+      "published": "Thu, 24 Dec 2026 06:13:06 -0500"
+    },
+    {
+      "title": "US and China agree to extend trade truce by six months",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "importance": 8,
+      "topics": [
+        "סחר בינלאומי",
+        "USA",
+        "סין"
+      ],
+      "published": "Thu, 24 Dec 2026 14:25:11 GMT"
+    },
+    {
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
-      "importance": 9,
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+      "importance": 8,
+      "topics": [
+        "טראמפ",
+        "סין",
+        "סחר"
+      ],
+      "published": "Fri, 25 Dec 2026 04:52:42 +0000"
+    },
+    {
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "importance": 8,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
+        "טראמפ"
+      ],
+      "published": "Fri, 25 Dec 2026 03:58:01 +0000"
+    },
+    {
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "importance": 7,
       "topics": [
         "אוקראינה",
         "רוסיה",
         "שלום"
       ],
-      "published": "Thu, 24 Dec 2026 05:45:04 +0000"
+      "published": "Thu, 24 Dec 2026 09:40:34 -0500"
     },
     {
-      "title": "Ukraine marks Christmas with temporary ceasefire with Russia",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+      "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+      "importance": 7,
+      "topics": [
+        "בנגלדש",
+        "משבר פוליטי",
+        "זכויות אדם"
+      ],
+      "published": "Fri, 25 Dec 2026 00:22:28 GMT"
+    },
+    {
+      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+      "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "ארה\"ב",
+        "גזה"
+      ],
+      "published": "Fri, 25 Dec 2026 03:07:41 +0000"
+    },
+    {
+      "title": "נחטף בחיים, ונהרג מתקיפת צה\"ל | הושלם תחקיר מותו של סמ\"ר תמיר נמרודי",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sjzxvyi11me",
+      "summary": "צה\"ל פרסם לראשונה את ממצאי התחקיר, שלפיהם סמ\"ר תמיר נמרודי בן ה-18 נהרג \"בסבירות גבוהה\" בתקיפה אווירית של הצבא - יומיים לאחר שנחטף לרצועת עזה. בצה\"ל ציינו כי לא היה בידיהם מידע על הימצאות חטופים במבנה שהותקף",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "חטופים",
+        "עזה"
+      ],
+      "published": "Fri, 25 Dec 2026 08:08:16 +0200"
+    },
+    {
+      "title": "הפערים בין הצהרות נתניהו על עזה למזכר שעליו חתם, והכעס בארה\"ב: \"הטעיית הציבור\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/yokra15001761",
+      "summary": "בלעדי: בכירים אמריקנים המעורים במזכר ההבנות שנחתם לפני כשנה בין נתניהו לטראמפ, ונחשף כעת, זועמים על רה\"מ לשעבר: \"מנסה לערער את מעמדו של איזנקוט\". ynet חושף את תוכן המזכר - ואלו הפערים העולים מול הצהרות ראש האופוזיציה. לשכת נתניהו: \"המזכר מגדיר עקרונות ולא סדר פעולות\"",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "ארה\"ב",
+        "דיפלומטיה"
+      ],
+      "published": "Fri, 25 Dec 2026 03:08:11 +0200"
+    },
+    {
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6089962/ukraine-marks-christmas-with-temporary-ceasefire-with-russia",
-      "summary": "Ukraine marks Christmas Eve under a brief ceasefire -- the first of three short holiday truces with Russia -- as a pause in the fighting offers a moment of respite amid the ongoing war.",
-      "importance": 8,
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+      "importance": 6,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "מלחמה"
+        "אסון טבע"
       ],
-      "published": "Thu, 24 Dec 2026 04:46:07 -0500"
-    },
-    {
-      "title": "U.S. and China agree to extend their trade truce for 6 months",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
-      "importance": 8,
-      "topics": [
-        "סחר בינלאומי",
-        "סין",
-        "ארצות הברית"
-      ],
-      "published": "Thu, 24 Dec 2026 01:33:05 -0500"
-    },
-    {
-      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "ארצות הברית",
-        "דיפלומטיה"
-      ],
-      "published": "Wed, 23 Dec 2026 15:26:37 GMT"
-    },
-    {
-      "title": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
-      "summary": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
-      "importance": 8,
-      "topics": [
-        "בורמה",
-        "גנוציד",
-        "משפט בינלאומי"
-      ],
-      "published": "Thu, 24 Dec 2026 07:33:27 +0000"
-    },
-    {
-      "title": "מפקד אוגדת איו\"ש הודה בכישלון בטיפול בפשיעה הלאומנית: \"צפויים חודשים אלימים עוד יותר\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/r13u3lcwme",
-      "summary": "בדיון בבג\"ץ על השתלטות פורעים יהודים על בית משפחה פלסטינית, הודה תא\"ל קובי הלר שצה\"ל נכשל בהתמודדות עם הפשיעה הלאומנית. \"אני מתבייש בזה. אירועים של יותר מ-200 פורעים ואף אחד לא נעצר\". הוא אף הזהיר מהחרפת האלימות נגד חיילי צה\"ל בחודשים הקרובים",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "ביטחון",
-        "פשיעה לאומנית"
-      ],
-      "published": "Thu, 24 Dec 2026 11:26:50 +0200"
-    },
-    {
-      "title": "\"קטע שרשרת ייצור ואספקת חומר רגיש\": פרטים חדשים מחיסול המדען האיראני",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hyt0q4cb7l",
-      "summary": "תחקיר \"איראן אינטרנשיונל\" מעלה כי חיסול המדען רזא שהראבי פראהאני ליד טהרן, המיוחס למוסד, הסב מכה קשה לפעילות החשאית של איראן בתחומי הגרעין, הכימיה והטילים. לפי התחקיר, לחברה שהקים היו מסמכים שתיעדו את פעילות מפעילה רשמית של מתקן מים כבדים, ושהוא סייע גם בעקיפת סנקציות",
-      "importance": 8,
-      "topics": [
-        "איראן",
-        "גרעין",
-        "ביטחון"
-      ],
-      "published": "Thu, 24 Dec 2026 10:00:08 +0200"
-    },
-    {
-      "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
-      "summary": "A new legislative package aimed at further restricting semiconductor exports to China and other countries of concern has drawn pushback from allies and adversaries alike.",
-      "importance": 7,
-      "topics": [
-        "טכנולוגיה",
-        "סחר בינלאומי",
-        "סין"
-      ],
-      "published": "Thu, 24 Dec 2026 04:46:32 -0500"
-    },
-    {
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "importance": 7,
-      "topics": [
-        "בינה מלאכותית",
-        "אבטחה",
-        "טכנולוגיה"
-      ],
-      "published": "Wed, 23 Dec 2026 12:36:17 GMT"
-    },
-    {
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "importance": 7,
-      "topics": [
-        "רוסיה",
-        "פינלנד",
-        "ביטחון"
-      ],
-      "published": "Wed, 23 Dec 2026 16:54:36 GMT"
+      "published": "Thu, 24 Dec 2026 06:30:18 -0500"
     }
   ],
   "business": [
-    {
-      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "summary": "אינפלציית הליבה בארה\"ב (בלי מזון ואנרגיה) האיצה בנובמבר לשיא של שלוש שנים, לפי המדד שהבנק המרכזי, ה-Fed, הכי אוהב לעקוב אחריו (PCE). לקראת הפרסום, הכלכלנים ציפו לקצב שנתי של 3.7% במדד הזה, הרבה מעל היעד של 2%.\n\nזה חשוב כי אינפלציה עיקשת מקשה להוריד ריבית, ואולי אפילו תחזיר לשולחן דיבורים על העלאה.\n\nומי עוד מרגיש את זה: מניות צמיחה, שרגישות במיוחד לריבית, וגם ישראלים עם חשיפה לדולר. ציפיות לריבית גבוהה בארה\"ב יכולות לחזק אותו, וזה כבר מגיע לכיס שלנו.",
-      "importance": 9,
-      "topics": [
-        "אינפלציה",
-        "פד",
-        "ריבית"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "ב-2026 Nvidia מתכננת להשקיע 70 מיליארד דולר - סכום שהופך אותה, לפי CNBC, ל\"בנק המרכזי של ה-AI\".\n\nהמשמעות: כל חברת AI גדולה כבר תלויה ב-Nvidia לא רק לשבבים, אלא לתשתית, למימון ולכיוון. זה לא עוד ספק - זה שחקן שמעצב את כל התעשייה.\n\nמי שצריך לשים לב: מתחרים כמו AMD ו-Intel, וגם ספקי ענן שמנסים לפתח שבבים בעצמם כדי לצמצם את התלות הזו.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "שיבוש תעשייה",
-        "השקעות",
-        "ריכוז שוק"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Largest U.S. grid operator misses power target again as AI demand outpaces new supply 2-to-1",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/largest-u-s-grid-operator-misses-power-target-again-as-ai-demand-outpaces-new-supply-2-to-1-e491d5d5?mod=mw_rss_topstories",
-      "summary": "ל-PJM, מפעילת רשת החשמל הגדולה בארה\"ב, חסרים 16.3 ג'יגה-וואט מול היעד לשנים 2029-2030. בערך כמו 16 כורים גרעיניים גדולים.\n\nוזו לא הפעם הראשונה. במכרז שבו היא מבטיחה מראש מספיק תחנות כוח, רואים שהביקוש, בעיקר בגלל AI, גדל בקצב כפול מההיצע החדש.\n\nפה זה נהיה מעניין: המרוץ על AI כבר לא תלוי רק בשבבים, אלא גם בשאלה מי מצליח לחבר אותם לחשמל. זה עלול להגיע לחשבון החשמל של משקי בית ועסקים באזור, ולדחוף חברות טכנולוגיה להשקיע בייצור חשמל משלהן. גם יצרניות טורבינות וציוד לרשת נכנסות חזק לתמונה.",
-      "importance": 8,
-      "topics": [
-        "חשמל",
-        "בינה מלאכותית",
-        "תשתיות",
-        "רשת החשמל"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Trump’s insistence on end to aid leaves Israel billions short",
-      "source": "גלובס כללי",
-      "url": "",
-      "summary": "6 מיליארד דולר: זה היקף החוזים שכבר חתומים עם חברות ביטחוניות אמריקאיות לשנתיים הקרובות, ושישראל תצטרך עכשיו לממן לגמרי לבד, בגלל שטראמפ מתעקש לסיים את הסיוע.\n\nמה שמעניין פה זה שמדובר בהתחייבויות קיימות, כך שהכסף צריך להגיע ממקום כלשהו. האפשרויות הרגילות הן תקציב, חוב, מסים או קיצוץ בדברים אחרים, וכל אחת מהן מורגשת.\n\nויש גם מעגל שני: לחץ על תקציב המדינה יכול להגיע לתשואות האג\"ח ולשקל, ואולי לדחוף ליותר ייצור ביטחוני מקומי. שווה לעקוב איך האוצר בונה את זה.",
-      "importance": 8,
-      "topics": [
-        "סיוע צבאי",
-        "תקציב",
-        "ביטחון",
-        "ארה\"ב-ישראל"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
-      "source": "CNBC World",
-      "url": "",
-      "summary": "לפי הדיווחים, טראמפ מזהיר שחקיקה חדשה שתגביל יצוא של שבבי AI מתקדמים לסין עלולה להוביל ל\"מלחמת סחר בהיקף גדול\".\n\nמה שמעניין פה הוא מי מזהיר. הנשיא עצמו מסמן שהמאבק על השבבים הוא כבר לא רק עניין טכנולוגי, אלא קלף מרכזי ביחסים בין ארה\"ב לסין.\n\nוזה לא נגמר ב-NVIDIA ו-AMD. אם סין תגיב, למשל דרך חומרי גלם קריטיים שהיא שולטת בהם, זה יכול להגיע ליצרניות רכב, לאלקטרוניקה ולתעשייה הביטחונית. גם חברות שבבים בישראל, שחלק מהן חשופות לשוק הסיני, עשויות להרגיש את זה.",
-      "importance": 8,
-      "topics": [
-        "שבבים",
-        "סחר",
-        "סין",
-        "רגולציה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "BoI plan ranges from ending Friday school to nuclear power",
-      "source": "גלובס כללי",
-      "url": "",
-      "summary": "מביטול הלימודים בימי שישי ועד כוח גרעיני: נגיד בנק ישראל אמיר ירון הציג תוכנית אסטרטגית לממשלה החדשה, והטווח שלה מרתק.\n\nהרקע הוא הוצאות ביטחון גבוהות, והמטרה היא לספוג אותן ובמקביל להאיץ את הצמיחה. כלומר, הדיון הוא לא רק כמה להוציא, אלא איך המשק גדל מספיק כדי לעמוד בזה.\n\nשווה לשים לב למעגל הרחב: שינוי בימי שישי נוגע גם להורים, למעסיקים ולעסקים שבנויים על סוף השבוע. וגרעין הוא כבר שאלה ארוכת טווח על מחיר החשמל ועל תעשיות זוללות אנרגיה, כמו חוות שרתים.",
-      "importance": 8,
-      "topics": [
-        "בנק ישראל",
-        "תקציב ביטחון",
-        "אנרגיה גרעינית",
-        "צמיחה"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "summary": "ארה\"ב וסין האריכו את הפסקת האש במלחמת הסחר בשישה חודשים, אבל מתחת לפני השטח המתח רק עולה.\n\nברקע נמצאת הצעת חוק אמריקאית להגבלת יצוא שבבים, ולפי הדיווחים סין מאיימת בתגובה לצמצם מכירות של מתכות נדירות. זה קלף חזק, כי סין שולטת ברוב העיבוד שלהן בעולם.\n\nוזה הרבה מעבר לשבבים: המתכות האלה נמצאות במנועים של רכבים חשמליים, בטורבינות רוח ובמערכות נשק. יצרניות בתחומים האלה, גם באירופה וביפן, עלולות למצוא את עצמן באמצע מאבק שהן בכלל לא צד בו.\n\nשווה לעקוב.",
-      "importance": 8,
-      "topics": [
-        "סחר בינלאומי",
-        "שבבים",
-        "מתכות נדירות",
-        "סין"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "Latest Oil Market News and Analysis for Dec. 24",
       "source": "Bloomberg Markets",
@@ -246,16 +149,15 @@
       "tag": "גלובלי"
     },
     {
-      "title": "גוגל הודתה בטעות ששיקרה על השפעות ה-AI. ואז מיהרה למחוק",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/google-deletes-cloud-blog-post-ai-search-traffic-decline/",
-      "summary": "לפי דיווח בגיקטיים, גוגל הודתה בטעות במה שהכחישה שוב ושוב בנוגע להשפעות ה-AI שלה, ואז מיהרה למחוק.\n\nברקע: אתרי תוכן ויוצרים מזהירים כבר שנים שסיכומי ה-AI בחיפוש פוגעים קשות בתנועה אליהם. הגולש מקבל תשובה ישר בגוגל, ולא תמיד צריך להקליק הלאה.\n\nזה מרתק כי מדובר במודל ההכנסות של חצי אינטרנט. מעבר למו\"לים, זה יכול לפגוע גם בחברות קידום אתרים ובעסקים שבנויים על תנועה מחיפוש. ובטווח הארוך אפילו בגוגל עצמה: אם לאתרים לא משתלם לייצר תוכן, ל-AI יהיה פחות ממה לסכם.",
-      "importance": 7,
+      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+      "summary": "סם אלטמן, מנכ\"ל OpenAI, מזהיר שהבינה המלאכותית נעשית חכמה יותר מבני אדם, ומציע סוכנות פדרלית שתצטרך להגביל כמה חכמה היא יכולה להיות ביחס אלינו.\n\nזה מרתק, כי מי שמבקש את הגבולות עומד בראש אחת החברות המובילות בתחום. העיתוי גם מעניין: בארה\"ב קונגרס חדש עומד להיכנס לתפקיד. בשלב הזה מדובר בחזון שהוא מציג.\n\nההשפעה יכולה להגיע רחוק מעבר ל-OpenAI. אם יהיו מגבלות כאלה, ייתכן שגם יצרניות שבבים ומי שבונות חוות שרתים ירגישו את זה. ומצד שני, רגולציה כבדה עלולה להקשות דווקא על שחקנים קטנים ולחזק את הגדולים.",
+      "importance": 8,
       "topics": [
-        "גוגל",
         "בינה מלאכותית",
-        "תעבורת חיפוש",
-        "מו\"לות"
+        "רגולציה",
+        "קונגרס"
       ],
       "tag": "ארה\"ב"
     },
@@ -272,46 +174,113 @@
         "חדשנות"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/why-this-years-blockbuster-ipos-werent-a-win-for-public-markets-5663b844?mod=rss_markets_main",
+      "summary": "ההנפקות הגדולות של השנה עשו הרבה רעש, אבל לפי WSJ הן לא ממש בשורה לשוק הציבורי: מספר החברות שנסחרות בבורסה ממשיך להתכווץ, והגדולות ביותר דוחקות את כל השאר.\n\nזה מרתק, כי זו מגמה מבנית שיכולה לשנות את שוק ההון לטווח ארוך. יותר ויותר כסף מתרכז בפחות שמות.\n\nומי עוד מרגיש את זה. גם מי שרק חוסך דרך קרן מחקה מדד עלול לגלות שהפיזור שלו תלוי יותר בכמה ענקיות. ולחברות קטנות, כולל ישראליות, הדרך לבורסה עשויה להיות קשה יותר.",
+      "importance": 7,
+      "topics": [
+        "הנפקות",
+        "שוק ההון",
+        "חברות ציבוריות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Israel’s tech workforce shrinks by 12,000 in two years",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "ההייטק הישראלי הצטמצם ב-12,000 עובדים בתוך שנתיים, לפי דוח סוף שנה של חברת ההשמה אתוסיה שהגיע לגלובס.\n\nמה שמרתק כאן הוא הפער: בענף יש התאוששות, אבל היא לא מחלחלת לשוק העבודה. כלומר, חדשות טובות על חברות הטק לא בהכרח אומרות שקל יותר למצוא בו עבודה.\n\nוזה נוגע גם למי שלא עובד בהייטק. פחות עובדים בענף שמשלם שכר גבוה יכולים להשפיע על הכנסות המדינה ממסים, על הביקוש לדירות ועל עסקים שנשענים על הכסף הזה, ממסעדות ועד חופשות.\n\nשווה לשים לב אם 2027 תשנה את הכיוון.",
+      "importance": 7,
+      "topics": [
+        "הייטק",
+        "תעסוקה",
+        "שוק העבודה"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין את מכונת הגילוח",
+      "source": "גיקטיים",
+      "url": "",
+      "summary": "טסלה מסרה את ה-Cybercab הראשון ללקוח פרטי. מדובר במונית האוטונומית שלה, וזה קורה ממש רגע לפני סוף 2026.\n\nיש פה גם סיפור צדדי משעשע: היוטיובר MKBHD התערב בזמנו שיגלח את הראש אם זה יקרה לפני 2027, במחיר של עד 30 אלף דולר. עכשיו הוא כבר מכין את המכונה.\n\nמה שמרתק הוא הרעיון של רכב פרטי שיכול לעבוד כמונית. אם זה יתפוס, זה לא ייגע רק בנהגי מוניות: גם ביטוח רכב, חניונים ואפילו ההחלטה של משפחה אם להחזיק רכב שני. מסירה אחת היא עדיין רחוקה ממהפכה, אבל שווה לעקוב.",
+      "importance": 7,
+      "topics": [
+        "רכב אוטונומי",
+        "תחבורה",
+        "טסלה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+      "summary": "אנבידיה ירדה מהמקום הראשון ברשימת החברות השוות ביותר בעולם. ב-MarketWatch שמו את המניה לאורך השנתיים האחרונות על גרף אחד, לצד האירועים המרכזיים בדרך.\n\nמה שמרתק פה זה שמירוץ ה-AI כבר לא נראה כמו סיפור של מנצחת אחת. התחרות היא גם בין המרוויחות הגדולות עצמן, על הכסף של המשקיעים.\n\nוזה נוגע גם למי שלא קנה מניה אחת של אנבידיה: יש לה משקל גדול במדדים כמו S&P 500, שהרבה ישראלים מחזיקים דרך הפנסיה וקרן ההשתלמות. ויש גם את ההייטק המקומי, עם אלפי העובדים שלה בארץ, שחלק מהתגמול שלהם קשור למניה.",
+      "importance": 7,
+      "topics": [
+        "נבידיה",
+        "שבבים",
+        "שווי שוק"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Rail workers leader vows to fight privatization",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "ליאב אליהו, שמוביל את עובדי הרכבת, מודיע שיילחם בהפרטה. לטענתו היא תפגע בבטיחות, בשירות ובביטחון התעסוקתי של העובדים. מנגד, באוצר מצביעים על גידול לא מוצדק בהוצאות ובכוח האדם.\n\nזה מרתק כי מתחת לוויכוח על הרכבת יושבת שאלה רחבה יותר: איך מייעלים שירות ציבורי חיוני בלי לפגוע באיכות שלו.\n\nומעבר לנוסעים, שווה לשים לב למעגלים הרחבים. אם המאבק יסלים לשיבושים, מעסיקים ועסקים שתלויים בהגעה של עובדים ברכבת עלולים להרגיש את זה, וגם הכבישים. ולתוצאה יכולה להיות השפעה על מאבקים דומים בגופים ציבוריים אחרים.",
+      "importance": 7,
+      "topics": [
+        "רכבת",
+        "הפרטה",
+        "תחבורה ציבורית"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "בית משפט בהולנד הורה היום ל-Meta להפסיק מיד את מכירת המשקפיים החכמים שלה במדינה.\n\nזה מרתק כי Meta משקיעה הרבה במשקפיים האלה, מתוך תקווה שיהיו הדבר הגדול הבא אחרי הטלפון. ופתאום יש מדינה באירופה שבה אסור לה למכור אותם.\n\nמעבר ל-Meta, שווה לשים לב ל-EssilorLuxottica, החברה שמאחורי Ray-Ban ושותפה שלה בתחום. גם מתחרות שמפתחות משקפיים דומים יעקבו מקרוב, וכך גם חברות טכנולוגיה קטנות שבונות מוצרים סביב העולם הזה. אם מדינות נוספות ילכו בכיוון דומה, זה כבר יכול להשפיע על קצב ההתפתחות של כל התחום.",
+      "importance": 6,
+      "topics": [
+        "רגולציה",
+        "מטא",
+        "משקפי חכם",
+        "טכנולוגיה"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "Anthropic"
-      ],
-      "published": "Wed, 23 Dec 2026 18:51:10 +0000"
-    },
-    {
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
       "importance": 8,
       "topics": [
-        "AI",
-        "בטיחות",
-        "Anthropic"
+        "Meta",
+        "רגולציה",
+        "פרטיות"
       ],
-      "published": "2026-12-23T11:07:21-05:00"
+      "published": "2026-12-24T07:34:55-05:00"
     },
     {
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
+      "title": "טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין את מכונת הגילוח",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/tesla-delivered-first-cybercab-and-mkbhd-might-go-bald/",
+      "summary": "בזמן שבישראל אנחנו עדיין תלויים בנהגי המוניות שמחליטים אם בא להם להסיע אתכם ממקום למקום ומתי ובאיזה תעריף ואם לקבל אשראי או שהמסופון ממש במקרה הפסיק לפעול… בעולם כבר מתקדמים לסוג אחר לחלוטין של תחבורה שיתופית אוטונומית: טסלה הגיעה אתמול לסוג של הישג משמעותי, כשהלקוח הפרטי הראשון קיבל את ה-Cybercab, המונית האוטונומית הפרטית הראשונה שלה. […] The post טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין",
       "importance": 8,
       "topics": [
-        "שבבים",
-        "סחר",
-        "כלכלה"
+        "טסלה",
+        "רכבים אוטונומיים",
+        "AI"
       ],
-      "published": "Wed, 23 Dec 2026 17:22:03 +0000"
+      "published": "Thu, 24 Dec 2026 09:11:51 +0000"
     },
     {
       "title": "באחד העדכונים החשובים שלה בשנים האחרונות, וואטסאפ עוברת להצפנה פוסט-קוונטית",
@@ -322,60 +291,74 @@
       "topics": [
         "אבטחה",
         "הצפנה",
-        "וואטסאפ"
+        "WhatsApp"
       ],
       "published": "Thu, 24 Dec 2026 08:03:32 +0000"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
       "importance": 7,
       "topics": [
-        "AI",
+        "Meta",
         "רגולציה",
-        "OpenAI"
+        "פרטיות"
       ],
-      "published": "Wed, 23 Dec 2026 22:19:38 +0000"
+      "published": "Thu, 24 Dec 2026 13:45:26 +0000"
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
       "importance": 7,
       "topics": [
-        "אבטחת סייבר",
-        "AI"
+        "Meta",
+        "AI",
+        "זכויות יוצרים"
       ],
-      "published": "Wed, 23 Dec 2026 16:43:29 +0000"
+      "published": "2026-12-24T08:08:03-05:00"
     },
     {
-      "title": "Claude is refusing to do a ton of math now",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
       "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
       "importance": 7,
       "topics": [
         "AI",
-        "Anthropic",
-        "Claude"
+        "OpenAI",
+        "בטיחות"
       ],
-      "published": "2026-12-23T10:13:22-05:00"
+      "published": "2026-12-24T05:50:37-05:00"
     },
     {
-      "title": "The Waymo Wars Are Just Beginning",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/",
-      "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+      "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/securing-undiscovered-ai-agents/",
+      "summary": "מאת איתן מכטינגר כמעט כל ארגון מריץ היום אייג'נטים בפרודקשן, ומעניק להם גישה ל-LLMs ול-tools כמו דאטה בייסים, מייל וחשבונות ענן. אבל כשזה מגיע לאבטחה, צריך להבין שאייג'נט הוא לא עוד מיקרוסרוויס – הוא מקבל החלטות בזמן ריצה על סמך קלט שאף אחד לא שולט בו עד הסוף, ופרומפט אחד שנשתל במסמך או במייל עלול […] The post זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים? appeared first on",
       "importance": 7,
       "topics": [
-        "רובוטקסי",
-        "רכבים אוטונומיים",
-        "רגולציה"
+        "AI",
+        "אבטחה",
+        "LLM"
       ],
-      "published": "Wed, 23 Dec 2026 11:00:00 +0000"
+      "published": "Thu, 24 Dec 2026 10:24:24 +0000"
+    },
+    {
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "importance": 6,
+      "topics": [
+        "רגולציה",
+        "Meta",
+        "בטיחות ילדים"
+      ],
+      "published": "Thu, 24 Dec 2026 15:40:17 +0000"
     }
   ]
 }
