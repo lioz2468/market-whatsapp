@@ -1,20 +1,7 @@
 {
-  "generated_at": "2026-12-25T06:45:09.445965+00:00",
+  "generated_at": "2026-12-25T10:06:59.752618+00:00",
   "lookback_hours": 24,
   "world": [
-    {
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-      "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
-      "importance": 8,
-      "topics": [
-        "פקיסטן",
-        "טרור",
-        "ביטחון"
-      ],
-      "published": "Thu, 24 Dec 2026 06:13:06 -0500"
-    },
     {
       "title": "US and China agree to extend trade truce by six months",
       "source": "BBC World",
@@ -22,37 +9,37 @@
       "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "importance": 8,
       "topics": [
-        "סחר בינלאומי",
-        "USA",
+        "מסחר",
+        "ארה\"ב",
         "סין"
       ],
       "published": "Thu, 24 Dec 2026 14:25:11 GMT"
     },
     {
-      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
-      "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
-      "importance": 8,
-      "topics": [
-        "טראמפ",
-        "סין",
-        "סחר"
-      ],
-      "published": "Fri, 25 Dec 2026 04:52:42 +0000"
-    },
-    {
-      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-      "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
       "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "טראמפ"
+        "מלחמה"
       ],
-      "published": "Fri, 25 Dec 2026 03:58:01 +0000"
+      "published": "Fri, 25 Dec 2026 07:26:31 +0000"
+    },
+    {
+      "title": "נחטף בחיים, ונהרג מתקיפת צה\"ל | הושלם תחקיר מותו של סמ\"ר תמיר נמרודי",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sjzxvyi11me",
+      "summary": "צה\"ל פרסם לראשונה את ממצאי התחקיר, שלפיהם סמ\"ר תמיר נמרודי בן ה-18 נהרג \"בסבירות גבוהה\" בתקיפה אווירית של הצבא - יומיים לאחר שנחטף לרצועת עזה. בצה\"ל ציינו כי לא היה בידיהם מידע על הימצאות חטופים במבנה שהותקף",
+      "importance": 8,
+      "topics": [
+        "עזה",
+        "חטופים",
+        "צבא"
+      ],
+      "published": "Fri, 25 Dec 2026 08:08:16 +0200"
     },
     {
       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
@@ -63,9 +50,22 @@
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "שלום"
+        "הפוגה"
       ],
       "published": "Thu, 24 Dec 2026 09:40:34 -0500"
+    },
+    {
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "summary": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+      "importance": 7,
+      "topics": [
+        "פקיסטן",
+        "טרור",
+        "ביטחון"
+      ],
+      "published": "Thu, 24 Dec 2026 06:13:06 -0500"
     },
     {
       "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
@@ -75,79 +75,64 @@
       "importance": 7,
       "topics": [
         "בנגלדש",
-        "משבר פוליטי",
-        "זכויות אדם"
+        "משבר פוליטי"
       ],
       "published": "Fri, 25 Dec 2026 00:22:28 GMT"
     },
     {
-      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-      "summary": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
       "importance": 7,
       "topics": [
-        "ישראל",
         "ארה\"ב",
-        "גזה"
+        "סין",
+        "טכנולוגיה"
       ],
-      "published": "Fri, 25 Dec 2026 03:07:41 +0000"
+      "published": "Fri, 25 Dec 2026 08:54:51 +0000"
     },
     {
-      "title": "נחטף בחיים, ונהרג מתקיפת צה\"ל | הושלם תחקיר מותו של סמ\"ר תמיר נמרודי",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sjzxvyi11me",
-      "summary": "צה\"ל פרסם לראשונה את ממצאי התחקיר, שלפיהם סמ\"ר תמיר נמרודי בן ה-18 נהרג \"בסבירות גבוהה\" בתקיפה אווירית של הצבא - יומיים לאחר שנחטף לרצועת עזה. בצה\"ל ציינו כי לא היה בידיהם מידע על הימצאות חטופים במבנה שהותקף",
+      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "חטופים",
-        "עזה"
-      ],
-      "published": "Fri, 25 Dec 2026 08:08:16 +0200"
-    },
-    {
-      "title": "הפערים בין הצהרות נתניהו על עזה למזכר שעליו חתם, והכעס בארה\"ב: \"הטעיית הציבור\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra15001761",
-      "summary": "בלעדי: בכירים אמריקנים המעורים במזכר ההבנות שנחתם לפני כשנה בין נתניהו לטראמפ, ונחשף כעת, זועמים על רה\"מ לשעבר: \"מנסה לערער את מעמדו של איזנקוט\". ynet חושף את תוכן המזכר - ואלו הפערים העולים מול הצהרות ראש האופוזיציה. לשכת נתניהו: \"המזכר מגדיר עקרונות ולא סדר פעולות\"",
-      "importance": 7,
-      "topics": [
-        "ישראל",
+        "יפן",
         "ארה\"ב",
-        "דיפלומטיה"
+        "אסיה"
       ],
-      "published": "Fri, 25 Dec 2026 03:08:11 +0200"
+      "published": "Fri, 25 Dec 2026 07:47:58 +0000"
     },
     {
-      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
-      "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
-      "importance": 6,
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+      "importance": 7,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "אסון טבע"
+        "איראן",
+        "ארה\"ב",
+        "סנקציות"
       ],
-      "published": "Thu, 24 Dec 2026 06:30:18 -0500"
+      "published": "Fri, 25 Dec 2026 06:47:54 +0000"
+    },
+    {
+      "title": "איראן ניסתה להצית מהומה בטייבה? הכרזה החשודה, והשיחה במבטא כבד לאימאם: \"רוצה לשרוף את המסגד שלך\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/hj4000qi11mg",
+      "summary": "בשב\"כ בודקים אם סוכני השפעה איראנים יזמו או תדלקו את הקריאה להפגין מול ביתו של ח\"כ טיבי, שהובילה להתקהלות של כ-2,000 מתושבי העיר ולהיערכות משטרתית מתוגברת. כרזה רצופת שגיאות, תיעוד מזויף של תקיפת רכב ושיחת איומים לאימאם מקומי מעלים חשד לניסיון לזרוע כאוס בין יהודים לערבים. חוקר איראן בני סבטי: \"ישר מזהים בהקלטה מבטא פרסי, זה מראה שהמשטר במצוקה\"",
+      "importance": 7,
+      "topics": [
+        "אירוע ביטחוני",
+        "איראן",
+        "ביטחון פנים"
+      ],
+      "published": "Fri, 25 Dec 2026 09:46:43 +0200"
     }
   ],
   "business": [
-    {
-      "title": "Latest Oil Market News and Analysis for Dec. 24",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "הנפט יורד היום, 24.12, זה היום השני ברציפות, ופה קורה משהו מרתק. ארצות הברית נמנעה מתקיפות חדשות נגד איראן, ולדבריה משלוחי הנפט הגולמי דרך מצר הורמוז נשארים חזקים, למרות שיש יותר תקיפות על כלי שיט.\n\nכלומר, השוק מסתכל כרגע לא רק על הכותרות הביטחוניות אלא גם על השאלה אם הנפט ממשיך לזרום בפועל.\n\nויש גם מעגל שני: אם הירידה תימשך, היא יכולה להקל על חברות תעופה ותובלה, ובהמשך גם על האינפלציה. מצד שני, התקיפות בים עלולות לייקר ביטוח והובלה גם כשהנפט עצמו זול יותר.",
-      "importance": 8,
-      "topics": [
-        "נפט",
-        "איראן",
-        "הורמוז",
-        "אנרגיה"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
       "source": "MarketWatch",
@@ -162,18 +147,17 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
       "source": "CNBC Top News",
-      "url": "",
-      "summary": "SpaceX הצליחה לתפוס שני חלקים של אותה רקטה, צעד גדול בדרך לרקטות שאפשר להשתמש בהן שוב. לפי CNBC, בוול סטריט הגיבו בהתלהבות וכמה אנליסטים כבר פרסמו סקירות חיוביות.\n\nלמה זה מרתק: כשלא צריך לבנות חלקים יקרים מחדש לכל שיגור, העלות להגיע לחלל יכולה לרדת משמעותית.\n\nוההשפעה רחבה יותר: מי שמפעיל לוויינים, כולל חברות וסטארטאפים בישראל, עשוי ליהנות משיגורים זולים יותר. מנגד, חברות שיגור מתחרות יצטרכו להדביק פער שהולך וגדל. שווה לעקוב אם זה יהפוך לשגרה.",
-      "importance": 7,
+      "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "summary": "צריך 332 מיליארד דולר של השקעות במכרות חדשים כדי לסגור את פער ההיצע שצפוי בנחושת עד 2050, וזה בזמן שהמחיר שלה ירד באמצע דצמבר לשפל של שנה.\n\nפה קורה משהו מרתק: בטווח הקצר השוק חלש, אבל בטווח הארוך מסתמן מחסור. מחירים נמוכים עלולים להקשות על חברות הכרייה להתחייב להשקעות כאלה, ומכרה חדש לוקח שנים להקים.\n\nוזה לא רק עניין של כורים. נחושת נמצאת ברשתות חשמל, ברכבים חשמליים ובמרכזי נתונים. אם הפער לא ייסגר, גם המעבר לאנרגיה נקייה והמרוץ ל-AI עלולים להתייקר.",
+      "importance": 8,
       "topics": [
-        "חלל",
-        "SpaceX",
-        "עלויות",
-        "חדשנות"
+        "נחושת",
+        "כרייה",
+        "מחסור באספקה"
       ],
-      "tag": "ארה\"ב"
+      "tag": "גלובלי"
     },
     {
       "title": "Why This Year’s Blockbuster IPOs Weren’t a Win for Public Markets",
@@ -253,6 +237,19 @@
         "טכנולוגיה"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "ריבית המשכנתאות בארה\"ב ממשיכה לטפס קצת ונמצאת מעל 7%. כבר כמה חודשים שהיא תקועה בטווח צר ברמה הזו, כך שמי שרוצה לקנות בית נכנס ל-2027 בלי שום הקלה באופק כרגע.\n\nמה שמרתק כאן הוא תגובת השרשרת. כשהמשכנתא יקרה, גם בעלי בתים שלקחו בעבר הלוואה זולה לא ממהרים למכור, וההיצע נשאר מוגבל. מזה יכולים להיות מושפעים קבלנים, חנויות רהיטים וחומרי בניין, וגם ישראלים שמושקעים בנדל\"ן אמריקאי. שווה לשים לב איך שוק הדיור שם יפתח את השנה.",
+      "importance": 6,
+      "topics": [
+        "משכנתאות",
+        "ריבית",
+        "שוק הדיור"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
@@ -270,30 +267,17 @@
       "published": "2026-12-24T07:34:55-05:00"
     },
     {
-      "title": "טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין את מכונת הגילוח",
+      "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
       "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/tesla-delivered-first-cybercab-and-mkbhd-might-go-bald/",
-      "summary": "בזמן שבישראל אנחנו עדיין תלויים בנהגי המוניות שמחליטים אם בא להם להסיע אתכם ממקום למקום ומתי ובאיזה תעריף ואם לקבל אשראי או שהמסופון ממש במקרה הפסיק לפעול… בעולם כבר מתקדמים לסוג אחר לחלוטין של תחבורה שיתופית אוטונומית: טסלה הגיעה אתמול לסוג של הישג משמעותי, כשהלקוח הפרטי הראשון קיבל את ה-Cybercab, המונית האוטונומית הפרטית הראשונה שלה. […] The post טסלה מסרה את ה-Cybercab הראשונה, ו-MKBHD כבר מכין",
+      "url": "https://www.geektime.co.il/securing-undiscovered-ai-agents/",
+      "summary": "מאת איתן מכטינגר כמעט כל ארגון מריץ היום אייג'נטים בפרודקשן, ומעניק להם גישה ל-LLMs ול-tools כמו דאטה בייסים, מייל וחשבונות ענן. אבל כשזה מגיע לאבטחה, צריך להבין שאייג'נט הוא לא עוד מיקרוסרוויס – הוא מקבל החלטות בזמן ריצה על סמך קלט שאף אחד לא שולט בו עד הסוף, ופרומפט אחד שנשתל במסמך או במייל עלול […] The post זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים? appeared first on",
       "importance": 8,
       "topics": [
-        "טסלה",
-        "רכבים אוטונומיים",
-        "AI"
-      ],
-      "published": "Thu, 24 Dec 2026 09:11:51 +0000"
-    },
-    {
-      "title": "באחד העדכונים החשובים שלה בשנים האחרונות, וואטסאפ עוברת להצפנה פוסט-קוונטית",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/whatsapp-post-quantum-encryption/",
-      "summary": "אחרי שבמשך שנים וואטסאפ דאגה להזכיר לכם בכל שיחה חדשה שההודעות שלכם מוצפנות מקצה לקצה, היא מתחילה עכשיו לשדרג משמעותית את שכבת ההגנה הזאת. ובניגוד ללא מעט פיצ'רים חדשים שנוחתים באפליקציה, את השינוי הזה אתם כנראה בכלל לא תרגישו, אבל הוא אחד החשובים כנראה שלה בשנים הקרובות. ה\"שבת שלום\" של הדודה שלכם תוצפן פוסט-קוונטית אפליקציית […] The post באחד העדכונים החשובים שלה בשנים האחרונות, וואטסאפ עוברת להצ",
-      "importance": 8,
-      "topics": [
+        "AI",
         "אבטחה",
-        "הצפנה",
-        "WhatsApp"
+        "agents"
       ],
-      "published": "Thu, 24 Dec 2026 08:03:32 +0000"
+      "published": "Thu, 24 Dec 2026 10:24:24 +0000"
     },
     {
       "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
@@ -335,17 +319,17 @@
       "published": "2026-12-24T05:50:37-05:00"
     },
     {
-      "title": "זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים?",
+      "title": "הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מעט מאוד אתרים יהיו מיועדים לבני אדם\"",
       "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/securing-undiscovered-ai-agents/",
-      "summary": "מאת איתן מכטינגר כמעט כל ארגון מריץ היום אייג'נטים בפרודקשן, ומעניק להם גישה ל-LLMs ול-tools כמו דאטה בייסים, מייל וחשבונות ענן. אבל כשזה מגיע לאבטחה, צריך להבין שאייג'נט הוא לא עוד מיקרוסרוויס – הוא מקבל החלטות בזמן ריצה על סמך קלט שאף אחד לא שולט בו עד הסוף, ופרומפט אחד שנשתל במסמך או במייל עלול […] The post זה דבר אחד לאבטח אייג'נט, אבל איך מאבטחים אייג'נטים שלא ידעתם שקיימים? appeared first on",
+      "url": "https://www.geektime.co.il/israeli-captcha-inventor-returns-with-alignment-captcha/",
+      "summary": "עד לפני כמה שנים, מנגנוני CAPTCHA היו הדרך של אתרים ופלטפורמות לבלום בוטים למיניהם מלהציף אותם בעזרת בקשות כמו סמנו באילו תמונות יש אופניים, גשרים, סטארטאפים ישראליים שמצטלמים עם כלבים או רמזורים. עכשיו, בין פיתוחים מטורפים כמו Skydive של OpenAI והיכולות הבסיסיות של כל אייג'נט, די ברור לכולם ש\"האתגר\" של \"האם אתה רובוט\" פשוט לא […] The post הישראלי שיצר את הקאפצ'ה ממציא אותה מחדש: \"בעוד חמש שנים מע",
       "importance": 7,
       "topics": [
         "AI",
         "אבטחה",
-        "LLM"
+        "agents"
       ],
-      "published": "Thu, 24 Dec 2026 10:24:24 +0000"
+      "published": "Fri, 25 Dec 2026 09:35:59 +0000"
     },
     {
       "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
@@ -355,10 +339,23 @@
       "importance": 6,
       "topics": [
         "רגולציה",
-        "Meta",
-        "בטיחות ילדים"
+        "Roblox",
+        "בטיחות"
       ],
       "published": "Thu, 24 Dec 2026 15:40:17 +0000"
+    },
+    {
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall […]",
+      "importance": 6,
+      "topics": [
+        "רגולציה",
+        "דרונים",
+        "FCC"
+      ],
+      "published": "2026-12-24T06:27:03-05:00"
     }
   ]
 }
