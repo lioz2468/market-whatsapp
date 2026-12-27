@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-26T09:39:14.620863+00:00",
+  "generated_at": "2026-12-27T06:45:01.264488+00:00",
   "lookback_hours": 24,
   "world": [
+    {
+      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+      "summary": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
+      "importance": 9,
+      "topics": [
+        "ישראל",
+        "חיזבאללה",
+        "לבנון"
+      ],
+      "published": "Sun, 27 Dec 2026 00:00:00 +0000"
+    },
     {
       "title": "Russia hits Kyiv with missiles after Christmas truce ends",
       "source": "NPR World",
@@ -11,206 +24,179 @@
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "קונפליקט"
+        "מלחמה"
       ],
       "published": "Sat, 26 Dec 2026 04:09:57 -0500"
     },
     {
-      "title": "הנקמה נגד ארה\"ב במפרץ, \"איום חג המולד\" של טראמפ - והופעת הבכיר בחגיגות בטהרן",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sks6gl3117e",
-      "summary": "מיליציית \"גדודי חיזבאללה\" בעיראק הודיעה שנקמה על המתקפה האמריקנית שבה חוסלו מפקד שלה לצד 3 איראנים, וטענה שתקפה בסיס בכוויית. בכיכר המהפכה בטהרן צץ מפקד כוח קודס קאאני לחגיגות \"300 ימי הפגנות תמיכה במשטר\". משמרות המהפכה טענו שעוד 4 מכליות \"התפוצצו\" בהורמוז, טראמפ איים בהשמדה לצד רעייתו מלניה ועץ אשוח: \"זה דבר נורא לומר בחג המולד\", הודה",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "importance": 8,
       "topics": [
-        "איראן",
-        "ארה\"ב",
-        "מפרץ"
+        "ישראל",
+        "חזבאללה",
+        "לבנון"
       ],
-      "published": "Sat, 26 Dec 2026 00:36:16 +0200"
+      "published": "Sun, 27 Dec 2026 05:17:18 GMT"
     },
     {
-      "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "לבנון",
+        "חיזבאללה"
+      ],
+      "published": "Sun, 27 Dec 2026 03:21:40 +0000"
+    },
+    {
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+      "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "לבנון",
+        "חיזבאללה"
+      ],
+      "published": "Sun, 27 Dec 2026 03:11:59 +0000"
+    },
+    {
+      "title": "חיזבאללה אישר את החיסול: זה רמטכ\"ל הארגון שנהרג בתקיפת צה\"ל",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/by1v6o611qg",
+      "summary": "חיזבאללה אישר כי בילאל אבו עיסא, הרמטכ\"ל הרביעי של הארגון מתחילת המלחמה, חוסל בתקיפה הישראלית מדרום לביירות. הוא היה בעבר האחראי על \"הכוח המיוחד\" בדרום, איש הקשר מול הפלסטינים וסגן מפקד יחידת רדואן, לפני שהחליף את קודמו שחוסל. נקודת הזמן הדרמטית שבה אירעה התקיפה - והמבחן של ישראל",
+      "importance": 8,
+      "topics": [
+        "חיזבאללה",
+        "צה\"ל",
+        "לבנון"
+      ],
+      "published": "Sun, 27 Dec 2026 06:13:57 +0200"
+    },
+    {
+      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-      "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
       "importance": 7,
       "topics": [
-        "USA",
-        "סין",
-        "טכנולוגיה"
+        "עזה",
+        "ישראל",
+        "לבנון"
       ],
-      "published": "Fri, 25 Dec 2026 05:56:42 -0500"
+      "published": "Sat, 26 Dec 2026 12:13:16 -0500"
     },
     {
-      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-      "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-      "importance": 7,
-      "topics": [
-        "סודאן",
-        "אתיופיה",
-        "גיאופוליטיקה"
-      ],
-      "published": "Sat, 26 Dec 2026 07:55:15 +0000"
-    },
-    {
-      "title": "US warship spotted near Cuba as military tensions escalate",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-      "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-      "importance": 7,
-      "topics": [
-        "ארה\"ב",
-        "קובה",
-        "ביטחון"
-      ],
-      "published": "Sat, 26 Dec 2026 05:16:38 +0000"
-    },
-    {
-      "title": "ברקע המתיחות: ספינת מלחמה אמריקנית נצפתה מול חופי קובה | צפו",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/bk3tlep11qg",
-      "summary": "בזמן שממשל טראמפ שוקל מבצע \"בסגנון מדורו\" נגד בכירי המשטר בקובה, וימים אחרי שצבא ארה\"ב פתח באימונים בים הקריבי סמוך למפרץ גואנטנמו שבדרום-מזרח האי, ספינת מלחמה של הצי האמריקני נצפתה במרחק של 12 ק\"מ מחופי קובה - ועל סיפונה מסוקים",
-      "importance": 7,
-      "topics": [
-        "ארה\"ב",
-        "קובה",
-        "ביטחון"
-      ],
-      "published": "Sat, 26 Dec 2026 11:29:58 +0200"
-    },
-    {
-      "title": "הוצאות להורג, עינויים ורשת מרגלים: כך המשטר באיראן מדכא את המחאות | עדויות נדירות",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/s1wagdhwml",
-      "summary": "כשנה חלפה מאז המחאות, עם מלחמה מתישה באמצע, ומשטר האייתוללות עדיין עומד על הרגליים - ופועל בכל הכוח למניעת חידושן: \"המפגינים הם האיום המרכזי על השלטון באיראן, לא הפצצות של ארה\"ב או ישראל\". בפנים גלויות, עצורים לשעבר ובני משפחותיהם סיפרו על הזוועות ל\"וול סטריט ג'ורנל\": המכות באלות ובכבלים, כדורי הטשטוש - ומנגנון הדיכוי שכולל רשת מרגלים עצומה",
-      "importance": 7,
-      "topics": [
-        "איראן",
-        "המחאות",
-        "זכויות אדם"
-      ],
-      "published": "Sat, 26 Dec 2026 09:27:12 +0200"
-    },
-    {
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "importance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "importance": 7,
       "topics": [
-        "אפריקה",
-        "ביטחון",
-        "טרור"
+        "אוקראינה",
+        "רוסיה",
+        "מלחמה"
       ],
-      "published": "Sat, 26 Dec 2026 08:34:20 GMT"
+      "published": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
-      "title": "Al Jazeera network banned from operating in Pakistan",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-      "importance": 6,
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "importance": 7,
       "topics": [
-        "פקיסטן",
-        "חופש עיתונות",
-        "גיאופוליטיקה"
+        "לבנון",
+        "חזבאללה",
+        "משבר"
       ],
-      "published": "Sat, 26 Dec 2026 07:05:51 GMT"
+      "published": "Sat, 26 Dec 2026 23:03:13 GMT"
     },
     {
-      "title": "Chad says 56 soldiers killed in Boko Haram attack",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-      "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
-      "importance": 6,
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+      "importance": 7,
       "topics": [
-        "טריטוריאליות",
-        "ביטחון"
+        "ניגריה",
+        "אסון"
       ],
-      "published": "Sat, 26 Dec 2026 09:08:28 +0000"
+      "published": "Sat, 26 Dec 2026 20:45:16 GMT"
     }
   ],
-  "business": [
-    {
-      "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-      "summary": "תחזית של נפט מעל 150 דולר לחבית בגלל מלחמה ממושכת באיראן לא התממשה, ופה קורה משהו מרתק. אחת הסיבות המרכזיות היא מאגרי החירום: מדינות מחזיקות נפט בצד בדיוק לרגעים כאלה, והוא עוזר לרסן את המחיר בשנה של אינפלציה משתוללת.\n\nההשפעה הרחבה: נפט רגוע יותר מקל על עלויות התעופה, ההובלה והייצור, ויכול להוריד קצת לחץ מהריבית. מצד שני, מאגר שמשתמשים בו צריך בסוף למלא מחדש. זה ביקוש עתידי שיכול להקשות על ירידת מחירים בהמשך, ושווה לשים לב אליו.",
-      "importance": 8,
-      "topics": [
-        "נפט",
-        "אינפלציה",
-        "גיאופוליטיקה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "China Pledges Faster Fiscal Spending in 2027 to Bolster Economy",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "סין מודיעה שבשנה הבאה, 2027, היא תאיץ את ההוצאה הממשלתית. לפי משרד האוצר, המטרה היא להפוך את המדיניות התקציבית ליעילה יותר.\n\nההקשר מרתק: השנה הממשלה הוציאה כסף בקצב איטי, וזה הפך את התקציב לאחד הדברים שהכי בלמו את הצמיחה. עכשיו מנסים להפוך את זה למנוע.\n\nשווה לשים לב גם מעבר לסין. אם הכסף באמת יזרום, זה יכול להגיע לביקוש לסחורות כמו נחושת וברזל, ליצואניות שמוכרות לסינים (כולל ישראליות), ולמדינות שהכלכלה שלהן נשענת על הקניות של בייג'ינג. מעניין לראות כמה מהר זה יקרה בפועל.",
-      "importance": 7,
-      "topics": [
-        "סין",
-        "מדיניות פיסקלית",
-        "צמיחה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "לפי מקור שמצוטט ב-CNBC, ה\"שייח' המרגלים\" מאיחוד האמירויות מוותר על 49% בבנק הקריפטו שמשפחת טראמפ מתכננת להקים.\n\nהתזמון מרתק: הדמוקרטים מתכוננים לחקור את ההשקעה האמירתית בחברת הקריפטו של טראמפ, World Liberty Financial, ואת החלטות המדיניות האמריקאיות שהגיעו אחריה.\n\nוזה לא נוגע רק לקריפטו. חקירה כזו עלולה להקשות גם על השקעות אחרות מהמפרץ בטכנולוגיה אמריקאית, במיוחד בתחומים רגישים כמו AI. גם חברות קריפטו שמחכות לרישיון בנקאי עשויות להרגיש יותר זהירות מצד הרגולטורים.\n\nשווה לשים לב לאן החקירה תתפתח.",
-      "importance": 6,
-      "topics": [
-        "קריפטו",
-        "השקעות זרות",
-        "רגולציה"
-      ],
-      "tag": "ארה\"ב"
-    }
-  ],
+  "business": [],
   "tech": [
     {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "importance": 8,
+      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
+      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "importance": 7,
       "topics": [
-        "NVIDIA",
-        "הנהלה"
+        "Meta",
+        "רגולציה",
+        "מדיה חברתית"
       ],
-      "published": "2026-12-25T07:00:00-05:00"
+      "published": "Sat, 26 Dec 2026 11:00:00 +0000"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "importance": 7,
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "importance": 6,
       "topics": [
         "AI",
-        "בטיחות",
-        "רגולציה"
+        "אבטחה",
+        "קריפטו"
       ],
-      "published": "Fri, 25 Dec 2026 23:25:29 +0000"
+      "published": "Sat, 26 Dec 2026 21:30:32 +0000"
     },
     {
-      "title": "Folding Phones Finally Broke Through in 2026",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-foldable-phones/",
-      "summary": "Apple’s iPhone Duo finally made folding phones impossible to ignore—and gave Android rivals a sudden boost.",
-      "importance": 7,
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "importance": 6,
       "topics": [
-        "Apple",
-        "סמארטפון",
-        "אינוובציה"
+        "AI",
+        "בטיחות"
       ],
-      "published": "Fri, 25 Dec 2026 11:00:00 +0000"
+      "published": "Sat, 26 Dec 2026 18:25:12 +0000"
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "importance": 6,
+      "topics": [
+        "AI",
+        "אבטחה",
+        "עדכונים תוכנה"
+      ],
+      "published": "Sat, 26 Dec 2026 10:00:00 +0000"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "importance": 5,
+      "topics": [
+        "AI",
+        "Google",
+        "Gemini"
+      ],
+      "published": "Sat, 26 Dec 2026 10:30:00 +0000"
     }
   ]
 }
