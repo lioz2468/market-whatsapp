@@ -1,33 +1,7 @@
 {
-  "generated_at": "2026-12-27T06:45:01.264488+00:00",
+  "generated_at": "2026-12-27T09:59:51.139604+00:00",
   "lookback_hours": 24,
   "world": [
-    {
-      "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-      "summary": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
-      "importance": 9,
-      "topics": [
-        "ישראל",
-        "חיזבאללה",
-        "לבנון"
-      ],
-      "published": "Sun, 27 Dec 2026 00:00:00 +0000"
-    },
-    {
-      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-      "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "מלחמה"
-      ],
-      "published": "Sat, 26 Dec 2026 04:09:57 -0500"
-    },
     {
       "title": "Hezbollah's top military commander killed in Israeli air strike",
       "source": "BBC World",
@@ -35,50 +9,49 @@
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "importance": 8,
       "topics": [
-        "ישראל",
+        "לבנון",
         "חזבאללה",
-        "לבנון"
+        "ישראל"
       ],
-      "published": "Sun, 27 Dec 2026 05:17:18 GMT"
+      "published": "Sun, 27 Dec 2026 06:48:17 GMT"
     },
     {
-      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+      "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
       "importance": 8,
       "topics": [
-        "ישראל",
-        "לבנון",
-        "חיזבאללה"
+        "ניגריה",
+        "אסון"
       ],
-      "published": "Sun, 27 Dec 2026 03:21:40 +0000"
+      "published": "Sun, 27 Dec 2026 08:36:45 +0000"
     },
     {
-      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-      "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
-      "importance": 8,
-      "topics": [
-        "ישראל",
-        "לבנון",
-        "חיזבאללה"
-      ],
-      "published": "Sun, 27 Dec 2026 03:11:59 +0000"
-    },
-    {
-      "title": "חיזבאללה אישר את החיסול: זה רמטכ\"ל הארגון שנהרג בתקיפת צה\"ל",
+      "title": "אחרי חיסול רמטכ\"ל חיזבאללה: צה\"ל פרסם אזהרת פינוי חריגה - גל תקיפות בעומק לבנון",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/by1v6o611qg",
-      "summary": "חיזבאללה אישר כי בילאל אבו עיסא, הרמטכ\"ל הרביעי של הארגון מתחילת המלחמה, חוסל בתקיפה הישראלית מדרום לביירות. הוא היה בעבר האחראי על \"הכוח המיוחד\" בדרום, איש הקשר מול הפלסטינים וסגן מפקד יחידת רדואן, לפני שהחליף את קודמו שחוסל. נקודת הזמן הדרמטית שבה אירעה התקיפה - והמבחן של ישראל",
+      "url": "https://www.ynet.co.il/news/article/bkhgi4aw7g",
+      "summary": "שעות לאחר התקיפה מדרום לביירות שבה חוסל בילאל אבו עיסא, בלבנון מדווחים על כ-15 תקיפות באזור אל-בקעה. לפני כן, פרסם צה\"ל אזהרת פינוי חריגה - לראשונה מספטמבר - לתושבי הכפר א-נבי שית הסמוך לגבול סוריה. ליברמן: \"עבדנו קשה בסופ\"ש\"",
       "importance": 8,
       "topics": [
+        "לבנון",
         "חיזבאללה",
-        "צה\"ל",
-        "לבנון"
+        "ישראל"
       ],
-      "published": "Sun, 27 Dec 2026 06:13:57 +0200"
+      "published": "Sun, 27 Dec 2026 08:56:46 +0200"
+    },
+    {
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "summary": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+      "importance": 7,
+      "topics": [
+        "סרביה",
+        "בחירות",
+        "פוליטיקה"
+      ],
+      "published": "Sun, 27 Dec 2026 02:31:29 -0500"
     },
     {
       "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
@@ -87,9 +60,9 @@
       "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
       "importance": 7,
       "topics": [
-        "עזה",
-        "ישראל",
-        "לבנון"
+        "גזה",
+        "מזרח תיכון",
+        "ביטחון"
       ],
       "published": "Sat, 26 Dec 2026 12:13:16 -0500"
     },
@@ -107,17 +80,17 @@
       "published": "Sat, 26 Dec 2026 13:05:14 GMT"
     },
     {
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
       "importance": 7,
       "topics": [
-        "לבנון",
-        "חזבאללה",
-        "משבר"
+        "ישראל",
+        "חמאס",
+        "טורקיה"
       ],
-      "published": "Sat, 26 Dec 2026 23:03:13 GMT"
+      "published": "Sat, 26 Dec 2026 19:03:59 GMT"
     },
     {
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
@@ -130,9 +103,62 @@
         "אסון"
       ],
       "published": "Sat, 26 Dec 2026 20:45:16 GMT"
+    },
+    {
+      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+      "summary": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "חזבאללה",
+        "לבנון"
+      ],
+      "published": "Sun, 27 Dec 2026 09:15:20 +0000"
+    },
+    {
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+      "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "importance": 7,
+      "topics": [
+        "ישראל",
+        "סוריה",
+        "ביטחון"
+      ],
+      "published": "Sun, 27 Dec 2026 04:11:01 +0000"
     }
   ],
-  "business": [],
+  "business": [
+    {
+      "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "הבנק המרכזי של סין מסמן נורה אדומה בשוק האג\"ח. אחרי גל קניות שהוריד את התשואות לשפל של כל הזמנים, הוא מודיע שיעקוב מקרוב אחרי מסחר לא רציונלי של משקיעים גדולים.\n\nלמה זה מרתק: כשמשקיעים רצים לאג\"ח ממשלתיות ומוכנים לקבל תשואה כל כך נמוכה, זה בדרך כלל אומר שהם לא בונים על צמיחה חזקה.\n\nויש גם השפעות עקיפות. בנקים וחברות ביטוח בסין שמחזיקים הרבה אג\"ח חשופים לתיקון חד, וחולשה בכלכלה הסינית יכולה להגיע גם למחירי הסחורות ולחברות בעולם שמוכרות לשוק הסיני.",
+      "importance": 7,
+      "topics": [
+        "אג\"ח",
+        "סין",
+        "בנק מרכזי"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "This Year’s Market Swings Were So Wild That Even Weatherproof Hedge Funds Were Hit",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "גם הקרנות שנבנו לעבור כל מזג אוויר חטפו השנה. לפי ה-WSJ, התנודות בשוק ב-2026 היו כל כך חדות שהן תפסו לא מוכנות קרנות כמו Balyasny, Hudson Bay ו-Walleye, שמדווחות למשקיעים שהן כבר מגיבות.\n\nזה מרתק כי מדובר בקרנות מרובות מנהלים: הרבה צוותי השקעה שפועלים במקביל, בדיוק כדי לפזר סיכונים.\n\nומעבר לזה, גופים מוסדיים שמשקיעים בקרנות כאלה עשויים לבדוק מחדש כמה הפיזור הזה באמת מגן. וכשקרנות גדולות מקטינות סיכון יחד, זה יכול להגביר תנודות גם אצל משקיעים רגילים.",
+      "importance": 6,
+      "topics": [
+        "קרנות גידור",
+        "תנודתיות",
+        "שווקים"
+      ],
+      "tag": "ארה\"ב"
+    }
+  ],
   "tech": [
     {
       "title": "Social Media Is Experiencing Its Big Tobacco Moment",
@@ -154,9 +180,9 @@
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "importance": 6,
       "topics": [
+        "אבטחה סייבר",
         "AI",
-        "אבטחה",
-        "קריפטו"
+        "הקריפטו"
       ],
       "published": "Sat, 26 Dec 2026 21:30:32 +0000"
     },
@@ -181,22 +207,9 @@
       "topics": [
         "AI",
         "אבטחה",
-        "עדכונים תוכנה"
+        "מערכות הפעלה"
       ],
       "published": "Sat, 26 Dec 2026 10:00:00 +0000"
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "importance": 5,
-      "topics": [
-        "AI",
-        "Google",
-        "Gemini"
-      ],
-      "published": "Sat, 26 Dec 2026 10:30:00 +0000"
     }
   ]
 }
