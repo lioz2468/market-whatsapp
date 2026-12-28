@@ -1,44 +1,58 @@
 {
-  "generated_at": "2026-12-27T09:59:51.139604+00:00",
+  "generated_at": "2026-12-28T06:45:06.392656+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+      "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+      "importance": 9,
+      "topics": [
+        "ישראל",
+        "חזבולה",
+        "לבנון"
+      ],
+      "published": "Sun, 27 Dec 2026 09:56:47 -0500"
+    },
+    {
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+      "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+      "importance": 8,
+      "topics": [
+        "אבולה",
+        "קונגו",
+        "משבר בריאות"
+      ],
+      "published": "Sun, 27 Dec 2026 14:07:38 -0500"
+    },
+    {
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
       "importance": 8,
       "topics": [
-        "לבנון",
-        "חזבאללה",
-        "ישראל"
+        "אוקראינה",
+        "רוסיה",
+        "טילים"
       ],
-      "published": "Sun, 27 Dec 2026 06:48:17 GMT"
+      "published": "Sun, 27 Dec 2026 23:05:52 GMT"
     },
     {
-      "title": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-      "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
-      "importance": 8,
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+      "importance": 7,
       "topics": [
-        "ניגריה",
-        "אסון"
+        "קובה",
+        "ארה\"ב",
+        "דיפלומטיה"
       ],
-      "published": "Sun, 27 Dec 2026 08:36:45 +0000"
-    },
-    {
-      "title": "אחרי חיסול רמטכ\"ל חיזבאללה: צה\"ל פרסם אזהרת פינוי חריגה - גל תקיפות בעומק לבנון",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/bkhgi4aw7g",
-      "summary": "שעות לאחר התקיפה מדרום לביירות שבה חוסל בילאל אבו עיסא, בלבנון מדווחים על כ-15 תקיפות באזור אל-בקעה. לפני כן, פרסם צה\"ל אזהרת פינוי חריגה - לראשונה מספטמבר - לתושבי הכפר א-נבי שית הסמוך לגבול סוריה. ליברמן: \"עבדנו קשה בסופ\"ש\"",
-      "importance": 8,
-      "topics": [
-        "לבנון",
-        "חיזבאללה",
-        "ישראל"
-      ],
-      "published": "Sun, 27 Dec 2026 08:56:46 +0200"
+      "published": "Sun, 27 Dec 2026 16:12:10 -0500"
     },
     {
       "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
@@ -49,89 +63,117 @@
       "topics": [
         "סרביה",
         "בחירות",
-        "פוליטיקה"
+        "תנועה סטודנטית"
       ],
       "published": "Sun, 27 Dec 2026 02:31:29 -0500"
     },
     {
-      "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-      "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-      "importance": 7,
-      "topics": [
-        "גזה",
-        "מזרח תיכון",
-        "ביטחון"
-      ],
-      "published": "Sat, 26 Dec 2026 12:13:16 -0500"
-    },
-    {
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "importance": 7,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "מלחמה"
-      ],
-      "published": "Sat, 26 Dec 2026 13:05:14 GMT"
-    },
-    {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "importance": 7,
       "topics": [
         "ישראל",
-        "חמאס",
-        "טורקיה"
-      ],
-      "published": "Sat, 26 Dec 2026 19:03:59 GMT"
-    },
-    {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "importance": 7,
-      "topics": [
-        "ניגריה",
-        "אסון"
-      ],
-      "published": "Sat, 26 Dec 2026 20:45:16 GMT"
-    },
-    {
-      "title": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-      "summary": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
-      "importance": 7,
-      "topics": [
-        "ישראל",
-        "חזבאללה",
+        "חזבולה",
         "לבנון"
       ],
-      "published": "Sun, 27 Dec 2026 09:15:20 +0000"
+      "published": "Sun, 27 Dec 2026 17:51:10 GMT"
     },
     {
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-      "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "importance": 7,
       "topics": [
-        "ישראל",
-        "סוריה",
-        "ביטחון"
+        "ארה\"ב",
+        "קובה",
+        "גיאופוליטיקה"
       ],
-      "published": "Sun, 27 Dec 2026 04:11:01 +0000"
+      "published": "Sun, 27 Dec 2026 08:33:11 GMT"
+    },
+    {
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "importance": 7,
+      "topics": [
+        "סעודיה",
+        "חות'ים",
+        "קונפליקט"
+      ],
+      "published": "Sun, 27 Dec 2026 12:01:12 GMT"
+    },
+    {
+      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+      "summary": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism.",
+      "importance": 7,
+      "topics": [
+        "כלכלה",
+        "סין",
+        "סחר בעולם"
+      ],
+      "published": "Mon, 28 Dec 2026 02:04:35 +0000"
+    },
+    {
+      "title": "LIVE: Sheikh Hasina arrives at India border as she plans Bangladesh return",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+      "summary": "Authorities say the ousted PM, who faces death sentence, will be immediately arrested if she returns.",
+      "importance": 7,
+      "topics": [
+        "בנגלדש",
+        "דיפלומטיה",
+        "אסיה"
+      ],
+      "published": "Mon, 28 Dec 2026 02:00:39 +0000"
     }
   ],
   "business": [
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "מלחמת העולם השלישית: זה התרחיש שעליו הזהיר מסר שנשלח בשם טראמפ לרפובליקנים בקונגרס, לפי הדיווחים, בגלל הצעת חוק שמגבילה יצוא שבבים. לפי האזהרה, החוק יהפוך תקיפה על טייוואן לבלתי נמנעת.\n\nפה קורה משהו מרתק. טייוואן היא הלב של ייצור השבבים המתקדמים בעולם, ולכן ויכוח על יצוא הופך מהר לשאלה של ביטחון עולמי.\n\nוההשפעה לא נעצרת אצל NVIDIA ו-AMD. גם יצרניות הציוד לשבבים, ענקיות הענן ותעשיית השבבים בישראל תלויות בשרשרת האספקה הזאת, וכל זעזוע בה יכול להגיע עד למחירי האלקטרוניקה שכולנו קונים.",
+      "importance": 9,
+      "topics": [
+        "שבבים",
+        "רגולציה",
+        "טייוואן",
+        "בקרת יצוא"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "China completes U.S. trade barrier probes, holds back findings",
+      "source": "CNBC World",
+      "url": "https://www.cnbc.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings.html",
+      "summary": "ארה\"ב וסין האריכו בשבוע שעבר את הפסקת האש במלחמת הסחר בחצי שנה, עד 10 ביולי 2027, ועכשיו יש פרט מרתק: סין השלימה את הבדיקות שלה לגבי חסמי סחר אמריקאיים, אבל בינתיים לא מפרסמת את הממצאים.\n\nזה נראה כמו קלף שבייג'ינג שומרת ביד להמשך השיחות. יש שקט, אבל המחלוקות עצמן עוד על השולחן.\n\nוההשפעה לא נעצרת בשתי המדינות. יבואנים, יצרנים וחברות טכנולוגיה, גם בישראל, תלויים בשרשראות אספקה שעוברות דרכן. מבחינתם יש עכשיו קצת יותר ודאות לתכנון, אבל עם תאריך תפוגה.",
+      "importance": 8,
+      "topics": [
+        "מכסים",
+        "סחר בינלאומי",
+        "ארה\"ב-סין"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Bank of Israel Governor Amir Yaron unexpectedly resigns",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "נגיד בנק ישראל, פרופ' אמיר ירון, מתפטר שנתיים לפני סוף הקדנציה. הוא עדכן את ראש הממשלה איזנקוט, ומוכן להישאר אם יהיה צורך עד סוף מרץ 2027.\n\nזה מפתיע, ושווה לשים לב. הנגיד מוביל את החלטות הריבית ומשמש עוגן של אמון מול משקיעים בארץ ובעולם. מעכשיו השאלה הגדולה היא מי יחליף אותו ואיזה קו יביא.\n\nוזה לא עניין רק לשוק ההון: ציפיות לגבי הריבית משפיעות על משכנתאות, על השקל ועל איגרות החוב. גם עסקים שתלויים באשראי או בשער הדולר יעקבו מקרוב אחרי המינוי.",
+      "importance": 8,
+      "topics": [
+        "בנק ישראל",
+        "מדיניות מוניטרית",
+        "ריבית"
+      ],
+      "tag": "ישראל"
+    },
     {
       "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
       "source": "Bloomberg Markets",
@@ -142,6 +184,61 @@
         "אג\"ח",
         "סין",
         "בנק מרכזי"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "summary": "היצרניות הסיניות כבר לא מתחרות רק במחיר, אלא גם על העיצוב. בבריטניה, BYD מאתגרת משפטית את זכויות העיצוב של לנד רובר על הדיפנדר. במקביל, Jaecoo 7 של Chery, שמזכיר מאוד את האיווק, כבר הגיע לראש טבלת מכירות הרכב החדש במדינה.\n\nזה מרתק, כי המערביות נלחמות עכשיו בשתי חזיתות: על הלקוחות, וגם על המראה שמבדל אותן.\n\nההשפעה יכולה להגיע רחוק יותר. אם קשה להגן על עיצוב מוכר, גם מותגים בתחומים אחרים עלולים להרגיש את זה. וגם בישראל, שבה רכבים סיניים כבר נפוצים, שווה לעקוב אחרי מה שזה יעשה לערך של מותגי יוקרה.",
+      "importance": 7,
+      "topics": [
+        "רכב חשמלי",
+        "סין",
+        "תחרות גלובלית",
+        "זכויות עיצוב"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Hapoalim expands retirement plan to 1,450 employees",
+      "source": "גלובס כללי",
+      "url": "",
+      "summary": "בנק הפועלים מרחיב את תוכנית הפרישה ל-1,450 עובדים, ועד סוף 2028 מצבת כוח האדם שלו צפויה לרדת ב-17%. ההסבר של הבנק: אימוץ כלי AI.\n\nמה שמרתק כאן זה שאחד הבנקים הגדולים בארץ קושר באופן ישיר בין בינה מלאכותית לצמצום משמעותי. זה כבר לא רק דיבור על התייעלות, אלא תוכנית עם מספרים ולוח זמנים.\n\nההשפעות יכולות להגיע רחוק: בנקים וחברות ביטוח אחרים עשויים לבחון מהלכים דומים, ספקיות טכנולוגיה יכולות להרוויח מהביקוש, ושוק העבודה יצטרך לקלוט אנשים עם ניסיון בנקאי, שחלקם אולי יצטרכו הכשרה מחדש.",
+      "importance": 7,
+      "topics": [
+        "בינה מלאכותית",
+        "בנקאות",
+        "תעסוקה",
+        "הפועלים"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Private Credit Wants to Back Cult Movies, Garbage Trucks and Whiskey",
+      "source": "WSJ Markets",
+      "url": "",
+      "summary": "קרנות אשראי פרטי מחפשות להלוות כנגד סרטי קאלט, משאיות זבל וויסקי. לפי WSJ, הלוואות מגובות נכסים הפכו לאחרונה למנוע צמיחה שלהן.\n\nהרעיון פשוט: גוף שאינו בנק מלווה כסף, והבטוחה היא נכס מסוים או ההכנסות שהוא מייצר (asset-backed lending). זה מרתק, כי עסקים בנישות די נידחות מקבלים עוד מקור מימון.\n\nההשפעה העקיפה: הבנקים עשויים לפגוש יותר תחרות, וגם חוסכים לפנסיה צריכים לשים לב, כי גופים מוסדיים משקיעים לא מעט באשראי פרטי. ככל שהבטוחות חריגות יותר, קשה יותר לדעת כמה הן שוות ביום רע.",
+      "importance": 7,
+      "topics": [
+        "אשראי פרטי",
+        "זרימת הון",
+        "בנקאות צללים"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Botswana Minister on De Beers and Diamond Outlook",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "בוטסואנה רוצה להגדיל את האחזקה שלה בחברת היהלומים דה בירס, דווקא כשהענף עובר שינוי עמוק בגלל יהלומי מעבדה זולים יותר. שרת האנרגיה והמינרלים אומרת שהממשלה מבינה ששוק היהלומים כבר לא יחזור להיות מה שהיה, אבל עדיין רואה בו חלק חשוב מעתיד הכלכלה.\n\nזה מרתק, כי כשמדינה מגדילה הימור על ענף בתקופה כזו, הגורל של שניהם נקשר עוד יותר.\n\nוזה נוגע גם אלינו: בורסת היהלומים ברמת גן והסוחרים המקומיים מושפעים ישירות מהשאלה כמה הקונים יהיו מוכנים לשלם על יהלום טבעי.",
+      "importance": 7,
+      "topics": [
+        "יהלומים",
+        "דה בירס",
+        "בוטסוואנה",
+        "תחרות"
       ],
       "tag": "גלובלי"
     },
@@ -157,59 +254,113 @@
         "שווקים"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "בסין מדברים על רשת ביטחון מסודרת יותר לבורסה. דוח של איגוד חברות ניירות הערך מציע לתאם טוב יותר בין קרנות הייצוב הממשלתיות לבין כלי הנזילות של הבנק המרכזי, לתקופות של תנודתיות חריגה.\n\nבשלב הזה זו רק הצעה, אבל היא מרתקת: בסין המדינה היא שחקנית פעילה בשוק, וכאן רוצים שהתמיכה תעבוד בצורה מתואמת.\n\nזה נוגע גם למי שמחזיק קרן על שווקים מתעוררים, שבה לסין יש לרוב משקל משמעותי. ואם התנודתיות שם תירגע, זה עשוי להשפיע גם על מצב הרוח בשאר שווקי אסיה.",
+      "importance": 6,
+      "topics": [
+        "בורסה סינית",
+        "רגולציה",
+        "נזילות",
+        "בנק מרכזי"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-      "summary": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
+      "title": "How China’s EVs became an existential threat to the US",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+      "importance": 8,
+      "topics": [
+        "EV",
+        "סין",
+        "תעשייה אוטומוטיבית"
+      ],
+      "published": "2026-12-27T07:00:00-05:00"
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "importance": 7,
       "topics": [
-        "Meta",
-        "רגולציה",
-        "מדיה חברתית"
+        "שבבים",
+        "פוליטיקה טכנולוגיה",
+        "ניירוקנסותירת סחר"
       ],
-      "published": "Sat, 26 Dec 2026 11:00:00 +0000"
+      "published": "Sun, 27 Dec 2026 22:15:00 +0000"
     },
     {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "importance": 6,
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "importance": 7,
       "topics": [
-        "אבטחה סייבר",
+        "בטיחות",
         "AI",
-        "הקריפטו"
+        "סייבר אטאק"
       ],
-      "published": "Sat, 26 Dec 2026 21:30:32 +0000"
+      "published": "Sun, 27 Dec 2026 17:00:00 +0000"
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "title": "יותר מ-100 אפליקציות Vibe Coding ישראליות הדליפו מספרי זהות, דרכונים ושמות",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/vibe-coding-israel-paperdoor/",
+      "summary": "בניתם אפליקציה קטנה לעסק או לבית הספר בעזרת כלי Vibe Coding? מחקר חדש בדק אלפי אפליקציות בעברית ומצא שבעשרות מהן \"מסך הסיסמה\" הוא… ובכן, סוג של קישוט. התוצאה: מאות תעודות זהות, דרכונים, הערות על מועמדים לעבודה ואפילו יומן רחפנים שנשארו חשופים לכל גולש. רוצים להיכנס? הנה הסיסמה \"יש מסך כניסה, יש סיסמה והכול נראה תקין. […] The post יותר מ-100 אפליקציות Vibe Coding ישראליות הדליפו מספרי זהות, דרכונים",
+      "importance": 7,
+      "topics": [
+        "אבטחה",
+        "דליפת מידע",
+        "פרטיות"
+      ],
+      "published": "Sun, 27 Dec 2026 15:00:14 +0000"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "importance": 6,
       "topics": [
         "AI",
+        "Google",
         "בטיחות"
       ],
-      "published": "Sat, 26 Dec 2026 18:25:12 +0000"
+      "published": "Sun, 27 Dec 2026 19:32:22 +0000"
     },
     {
-      "title": "You’ll Need to Update Your Phone More Often Now",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "importance": 6,
+      "topics": [
+        "בטיחות",
+        "סייבר אטאק",
+        "Vodafone"
+      ],
+      "published": "Sun, 27 Dec 2026 17:18:49 +0000"
+    },
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
       "source": "Wired",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
       "importance": 6,
       "topics": [
         "AI",
-        "אבטחה",
-        "מערכות הפעלה"
+        "ייצור",
+        "טכנולוגיה"
       ],
-      "published": "Sat, 26 Dec 2026 10:00:00 +0000"
+      "published": "Sun, 27 Dec 2026 11:00:00 +0000"
     }
   ]
 }
