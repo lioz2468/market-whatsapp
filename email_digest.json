@@ -1,32 +1,45 @@
 {
-  "generated_at": "2026-12-29T06:45:04.122510+00:00",
+  "generated_at": "2026-12-29T10:42:00.794310+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Cuba vows defiance after U.S. military strikes",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-      "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
+      "importance": 9,
+      "topics": [
+        "ישראל",
+        "חמאס",
+        "עזה"
+      ],
+      "published": "Tue, 29 Dec 2026 01:57:28 -0500"
+    },
+    {
+      "title": "\"טייוואן חלק מסין, הפלישה בלתי נמנעת\". ההצהרה הדרמטית של טראמפ - והתקדים המסוכן בקובה",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sjdipplz7x",
+      "summary": "נשיא ארה\"ב זעזע את טייוואן כשהצהיר 3 פעמים החודש כי האי הוא \"חלק מסין\". מדובר בסטייה ממדיניות \"העמימות האסטרטגית\" ארוכת השנים: \"זה חסר תקדים, עברנו לאבסורד אסטרטגי\". החשש: סין תפרש את האמירה כ\"אור ירוק\" לפלישה, או לפחות להגברת הלחץ ב\"שיטת הסלמי\" עם תרגילים צבאיים. המתקפה על קובה - גם הוא אי השוכן סמוך למעצמה גדולה - מגבירה את החשש, וסנאטור רפובליקני מזהיר: \"מי שלא רואה את קווי הדמיון עיוור. טראמפ ",
+      "importance": 9,
+      "topics": [
+        "טייוואן",
+        "סין",
+        "דיפלומטיה"
+      ],
+      "published": "Tue, 29 Dec 2026 11:24:47 +0200"
+    },
+    {
+      "title": "U.S. strike on Cuba draws global criticism",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
+      "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
       "importance": 8,
       "topics": [
         "קובה",
         "ארה\"ב",
-        "ביטחון"
+        "גיאופוליטיקה"
       ],
-      "published": "Mon, 28 Dec 2026 16:59:07 -0500"
-    },
-    {
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-      "importance": 8,
-      "topics": [
-        "קובה",
-        "ארה״ב",
-        "סכסוך"
-      ],
-      "published": "Tue, 29 Dec 2026 01:01:47 GMT"
+      "published": "Tue, 29 Dec 2026 04:44:45 -0500"
     },
     {
       "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
@@ -36,101 +49,88 @@
       "importance": 8,
       "topics": [
         "איראן",
-        "ארה״ב",
-        "גיאופוליטיקה"
+        "מצר הורמוז",
+        "ביטחון"
       ],
       "published": "Tue, 29 Dec 2026 05:45:00 +0000"
     },
     {
-      "title": "האי שכמעט הצית מלחמה גרעינית: מה ארה\"ב רוצה מקובה?",
+      "title": "\"חיזבאללה גייס את מומחי הנשק הכימי של אסד - והקים כוח צללים מתחת לרדאר\"",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sybdrwxg7e",
-      "summary": "המהפכה הקומוניסטית של פידל קסטרו, הפלישה הכושלת במפרץ החזירים, 13 הימים שבהם העולם עצר את נשימתו - ועשרות שנים של סנקציות שלא הצליחו להכריע את המשטר בהוואנה. לפני עשור הגיע נשיא ארה\"ב דאז ברק אובמה לקובה כדי \"לקבור את השריד האחרון של המלחמה הקרה ביבשת אמריקה\" - וכעת שלח הנשיא הנוכחי טראמפ מטוסי קרב להפציץ אותה. כך הפך האי הקריבי, במרחק 145 ק\"מ בלבד מחופי פלורידה, לאחד מאויביה המרים של המעצמה הגדול",
+      "url": "https://www.ynet.co.il/news/article/bkpbv0gfxx",
+      "summary": "לפי \"ניו יורק טיימס\", ארגון הטרור ניצל את קריסת משטר אסד בסוריה, בזז בסיסים, גייס המוני חיילים ושיקם רשתות הברחה מאיראן. על כוונת הגיוס: מומחי סייבר ומפתחי נשק כימי. בחסות הכאוס, כך הצליח חיזבאללה לשקם חלק מכוחו: \"היה בלגן גדול, לא הייתה מדינה, לא היו גבולות\"",
       "importance": 8,
       "topics": [
-        "קובה",
-        "ארה\"ב",
-        "ביטחון"
-      ],
-      "published": "Tue, 29 Dec 2026 07:08:20 +0200"
-    },
-    {
-      "title": "בין איילון להר המכוש והדאחייה: האזהרה של איזנקוט והחזיתות הבוערות",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/s11t0mlgqx",
-      "summary": "ראש הממשלה הזהיר שאויבי ישראל מזהים בשסע הפנימי את נקודת התורפה שלה. הצפון דרוך אחרי חיסול רמטכ\"ל חיזבאללה, וטראמפ שוב אותת על אפשרות לפגיעה בהר המכוש: \"יש פעילות מועטה מאוד, גם זה לא טוב\". בעזה נערך צה\"ל לחידוש אפשרי של האש - וביו\"ש טרם נעצרו חשודים בתכנון הפיגוע",
-      "importance": 8,
-      "topics": [
-        "ישראל",
+        "סוריה",
         "חיזבאללה",
         "ביטחון"
       ],
-      "published": "Tue, 29 Dec 2026 00:39:30 +0200"
+      "published": "Tue, 29 Dec 2026 09:06:38 +0200"
     },
     {
-      "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-      "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+      "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
+      "importance": 7,
+      "topics": [
+        "רוסיה",
+        "פינלנד",
+        "בטחון"
+      ],
+      "published": "Tue, 29 Dec 2026 01:29:50 -0500"
+    },
+    {
+      "title": "Cuba vows defiance after U.S. military strikes",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+      "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
       "importance": 7,
       "topics": [
         "קובה",
         "ארה\"ב",
-        "מדיניות חו\"ל"
+        "בטחון"
       ],
-      "published": "Mon, 28 Dec 2026 18:12:47 -0500"
+      "published": "Mon, 28 Dec 2026 16:59:07 -0500"
     },
     {
-      "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-      "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
       "importance": 7,
       "topics": [
         "קובה",
         "ארה\"ב",
-        "מדיניות בינלאומית"
+        "פוליטיקה"
       ],
-      "published": "Mon, 28 Dec 2026 14:34:09 -0500"
-    },
-    {
-      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-      "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-      "importance": 7,
-      "topics": [
-        "קובה",
-        "ארה\"ב",
-        "דיפלומטיה"
-      ],
-      "published": "Mon, 28 Dec 2026 10:00:24 -0500"
-    },
-    {
-      "title": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability",
-      "summary": "Sudan accuses neighboring Ethiopia of involvement in its devastating civil war, raising fears of a dangerous new regional conflict in the Horn of Africa.",
-      "importance": 7,
-      "topics": [
-        "סודאן",
-        "אתיופיה",
-        "אבטחה אזורית"
-      ],
-      "published": "Mon, 28 Dec 2026 04:46:18 -0500"
+      "published": "Tue, 29 Dec 2026 01:41:10 GMT"
     },
     {
       "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
       "importance": 7,
       "topics": [
-        "סודאן",
+        "סודן",
         "אתיופיה",
-        "משבר אنساني"
+        "משבר הומניטרי"
       ],
       "published": "Tue, 29 Dec 2026 05:11:42 GMT"
+    },
+    {
+      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+      "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+      "importance": 7,
+      "topics": [
+        "מצר הורמוז",
+        "ביטחון ימי",
+        "קטר"
+      ],
+      "published": "Tue, 29 Dec 2026 06:37:58 +0000"
     }
   ],
   "business": [
@@ -149,31 +149,18 @@
       "tag": "גלובלי"
     },
     {
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
       "source": "CNBC Top News",
-      "url": "",
-      "summary": "טראמפ קרא להוריד את הריבית, ואמר שהאויב הגדול והמסוכן ביותר של ארה\"ב הוא לא סין ולא רוסיה, אלא הבנק המרכזי שלה, הפדרל ריזרב.\n\nפה שווה לשים לב: הפד אמור לקבוע ריבית בלי לקבל הוראות מפוליטיקאים, ולחץ פומבי כזה מעמיד את העצמאות הזו למבחן.\n\nההשפעה הפחות מובנת מאליה: אם המשקיעים יחששו שהריבית נקבעת לפי פוליטיקה, הם עלולים לדרוש תשואה גבוהה יותר על אג\"ח לטווח ארוך, גם אם הריבית קצרת הטווח יורדת. זה יכול לייקר משכנתאות בארה\"ב, להשפיע על הדולר, ודרכו גם על שער השקל ועל החסכונות שלנו שמושקעים בחו\"ל.",
-      "importance": 8,
+      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+      "summary": "8 גרפים ש-CNBC בחרה לסיכום 2026 מספרים שנה שעיצבו שני כוחות גדולים: המלחמה באיראן ובום ה-AI.\n\nמה שמרתק פה זה הטווח. הסיפור עובר מנפט ומהמחסור בדלק למטוסים, דרך Nvidia, ועד זהב ואג\"ח ממשלתיות. כלומר, זה הרבה מעבר לסקטור אחד.\n\nוההשפעות העקיפות מגיעות רחוק: דלק למטוסים יכול להתגלגל למחיר כרטיס הטיסה ולענף התיירות. תנועות באג\"ח ממשלתיות משפיעות על עלות ההלוואות, וגם על חסכונות הפנסיה של מי שבכלל לא עוקב אחרי השוק.\n\nשווה לשים לב איך הכל מתחבר.",
+      "importance": 9,
       "topics": [
-        "פד",
-        "ריבית",
-        "מדיניות מוניטרית"
+        "נפט",
+        "בינה מלאכותית",
+        "אג\"ח",
+        "זהב"
       ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Trump says he will let export-control bill become law without his signature",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "summary": "טראמפ אומר שייתן לחוק הפיקוח על ייצוא שבבים להפוך לחוק בלי לחתום עליו, וזה קורה אוטומטית אם תוך 10 ימים מקבלת החוק הוא לא חותם וגם לא מטיל וטו.\n\nפה קורה משהו מעניין: הוא לא עוצר את החוק, אבל גם לא שם עליו את השם שלו. הכל סובב סביב השאלה איזו טכנולוגיה אמריקאית תגיע לסין.\n\nומעבר ליצרניות השבבים, שווה לעקוב אחרי ספקיות הציוד וכל שרשרת האספקה שנשענת על לקוחות סינים, כולל חברות ישראליות בתחום. גם התגובה של בייג'ינג יכולה להשפיע על תעשיות שנראות רחוקות מהסיפור.",
-      "importance": 8,
-      "topics": [
-        "שבבים",
-        "רגולציה",
-        "סין",
-        "ייצוא"
-      ],
-      "tag": "ארה\"ב"
+      "tag": "גלובלי"
     },
     {
       "title": "Up to 15,000 bank and insurance employees seen losing jobs",
@@ -246,15 +233,30 @@
       "tag": "ארה\"ב"
     },
     {
-      "title": "Latest Oil Market News and Analysis for Dec. 28",
-      "source": "Bloomberg Markets",
+      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
+      "source": "WSJ Markets",
       "url": "",
-      "summary": "הנפט התייצב היום, למרות שהתקיפות על מכליות במזרח התיכון נמשכות והמתח העולמי עולה, כולל תקיפה אווירית אמריקאית על אתרים צבאיים בקובה.\n\nמה שמרתק כאן הוא שהנפט מהמפרץ ממשיך לזרום יפה. כלומר, כרגע השוק מפריד בין הכותרות המלחיצות לבין האספקה בפועל.\n\nאיפה זה עוד יכול לפגוש אותנו: גם בלי פגיעה באספקה, תקיפות על מכליות עלולות לייקר ביטוח והובלה ימית. אם זה יימשך, זה יכול לחלחל למחירי הטיסות, לדלק ולאינפלציה, ומשם גם להחלטות הריבית.\n\nשווה לשים לב אם הזרימה תמשיך להחזיק.",
+      "summary": "קניית חברות מסורתיות הייתה במשך שנים המגרש של קרנות ההשקעה הפרטיות (private equity). עכשיו, לפי ה-WSJ, שחקנים לא צפויים מובילים שורה של רכישות כאלה, ומבטיחים \"הון קבוע\" כדי להאיץ בהן את הטמעת ה-AI.\n\nלמה זה מרתק: קרן קלאסית קונה, משביחה ומוכרת תוך כמה שנים. הון בלי תאריך יציאה נותן זמן לשנות חברה מהיסוד.\n\nההשפעה יכולה להגיע רחוק: הקרנות הוותיקות עשויות לפגוש יותר תחרות על עסקאות, עובדים בחברות הנרכשות אולי יראו את התפקיד שלהם משתנה, וחברות ישראליות שמוכרות פתרונות AI לארגונים יכולות להרוויח קהל לקוחות חדש.",
+      "importance": 7,
+      "topics": [
+        "private equity",
+        "AI",
+        "השקעות",
+        "רכישות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+      "source": "Bloomberg Markets",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+      "summary": "עיראק מחפשת דרך לעקוף את הורמוז, ושלחה מסוריה מטען נפט גולמי שני בתוך כמה שבועות. הנפט עושה את הדרך ביבשה ובכך מדלג על המפרץ הפרסי, שם תקיפות חוזרות על כלי שיט מאיימות על ההתאוששות ביצוא מהאזור.\n\nזה מרתק כי כשנתיב ימי נהפך למסוכן, מפת הסחר מתחילה להשתנות.\n\nומעבר לנפט עצמו: אם המסלול הזה יתפוס, סוריה עשויה לקבל תפקיד חדש כמדינת מעבר, ממש בשכונה שלנו. גם מחירי הדלק, הביטוח הימי והאינפלציה מושפעים מהשאלה כמה בטוח להוציא נפט מהמפרץ. שווה לשים לב אם יגיעו מטענים נוספים.",
       "importance": 7,
       "topics": [
         "נפט",
-        "מפרץ פרסי",
-        "שרשראות אספקה"
+        "הורמוז",
+        "שרשראות אספקה",
+        "עיראק"
       ],
       "tag": "גלובלי"
     }
@@ -268,23 +270,10 @@
       "importance": 8,
       "topics": [
         "רגולציה",
-        "סחר",
-        "AI"
+        "AI",
+        "סחר צ'יפים"
       ],
       "published": "2026-12-28T10:13:10-05:00"
-    },
-    {
-      "title": "אנת'רופיק מודה שהסתירה כלי מעקב בקלוד",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/claude-desktop-umber-finch/",
-      "summary": "אפליקציית הדסקטופ של קלוד אמורה לעזור לכם לכתוב קוד או לסכם מסמכים, אבל מתברר שבחצי הדקה הראשונה אחרי ההתחברות היא הייתה עסוקה בדברים אחרים לגמרי. מפתחים שחפרו בקוד גילו קובץ מוצפן שאסף נתונים על המחשב שלכם – בלי אפשרות כיבוי. מה קורה חצי דקה אחרי שאתם מתחברים לקלוד? בסוף השבוע פרסמו המפתחים שמאחורי LiteLoaderCC, פרויקט […] The post אנת'רופיק מודה שהסתירה כלי מעקב בקלוד appeared first on גיקטיים .",
-      "importance": 8,
-      "topics": [
-        "AI",
-        "אבטחה",
-        "פרטיות"
-      ],
-      "published": "Mon, 28 Dec 2026 11:43:45 +0000"
     },
     {
       "title": "Megaspeed now faces criminal charges in Singapore",
@@ -295,34 +284,22 @@
       "topics": [
         "NVIDIA",
         "רגולציה",
-        "סחר ממזרח"
+        "סחר צ'יפים"
       ],
       "published": "Mon, 28 Dec 2026 21:24:37 +0000"
     },
     {
-      "title": "Carbon Removal’s New Hero? Big Oil",
+      "title": "The Worst Hacks of 2026",
       "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/",
-      "summary": "Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
       "importance": 7,
       "topics": [
-        "Big Tech",
-        "סביבה"
-      ],
-      "published": "Mon, 28 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "ה-AI של מס הכנסה יסרוק 100% מהדוחות: מה זה אומר לכיס שלכם?",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/israeli-tax-authority-100-percent/",
-      "summary": "אחת ההבטחות הגדולות ביותר שענקיות ה-AI מפמפמות יומם וליל היא שבזכות הפיתוחים שלהן, אנחנו נצטרך להתעסק פחות בעבודה השחורה של היומיום. אתם יודעים, פורנו בירוקרטי כמו איסוף קבלות ומסמכים, קטלוג, מילוי טפסים וכדומה. אבל לא רק אנחנו מקבלים את היכולות הללו, אלא גם רשויות החוק והמדינה. כעת, נראה שזה עומד להתחיל להגיע לכיס שלנו דרך […] The post ה-AI של מס הכנסה יסרוק 100% מהדוחות: מה זה אומר לכיס שלכם? ap",
-      "importance": 7,
-      "topics": [
+        "אבטחה סייבר",
         "AI",
-        "רגולציה",
-        "ממשל"
+        "Infrastructure"
       ],
-      "published": "Mon, 28 Dec 2026 09:28:27 +0000"
+      "published": "Tue, 29 Dec 2026 10:00:00 +0000"
     },
     {
       "title": "Springer Nature’s websites have been offline for days after a cyberattack",
@@ -332,7 +309,8 @@
       "importance": 6,
       "topics": [
         "אבטחה",
-        "התקרית סייבר"
+        "התקפה סייבר",
+        "Springer Nature"
       ],
       "published": "2026-12-28T10:46:39-05:00"
     },
@@ -343,8 +321,8 @@
       "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
       "importance": 6,
       "topics": [
-        "אבטחה",
-        "サイバר"
+        "אבטחה סייבר",
+        "Cybersecurity"
       ],
       "published": "Mon, 28 Dec 2026 15:13:05 +0000"
     },
@@ -356,7 +334,7 @@
       "importance": 6,
       "topics": [
         "AI",
-        "השפעה כלכלית"
+        "משוק העבודה"
       ],
       "published": "Mon, 28 Dec 2026 11:00:00 +0000"
     }
