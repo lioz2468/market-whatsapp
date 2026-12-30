@@ -1,153 +1,139 @@
 {
-  "generated_at": "2026-12-29T10:42:00.794310+00:00",
+  "generated_at": "2026-12-30T06:45:13.682620+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+      "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
       "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
-      "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire violations.",
-      "importance": 9,
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+      "importance": 8,
       "topics": [
-        "ישראל",
-        "חמאס",
-        "עזה"
+        "דיפלומטיה",
+        "או\"ם",
+        "קוביה"
       ],
-      "published": "Tue, 29 Dec 2026 01:57:28 -0500"
+      "published": "Tue, 29 Dec 2026 06:20:54 -0500"
     },
     {
-      "title": "\"טייוואן חלק מסין, הפלישה בלתי נמנעת\". ההצהרה הדרמטית של טראמפ - והתקדים המסוכן בקובה",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sjdipplz7x",
-      "summary": "נשיא ארה\"ב זעזע את טייוואן כשהצהיר 3 פעמים החודש כי האי הוא \"חלק מסין\". מדובר בסטייה ממדיניות \"העמימות האסטרטגית\" ארוכת השנים: \"זה חסר תקדים, עברנו לאבסורד אסטרטגי\". החשש: סין תפרש את האמירה כ\"אור ירוק\" לפלישה, או לפחות להגברת הלחץ ב\"שיטת הסלמי\" עם תרגילים צבאיים. המתקפה על קובה - גם הוא אי השוכן סמוך למעצמה גדולה - מגבירה את החשש, וסנאטור רפובליקני מזהיר: \"מי שלא רואה את קווי הדמיון עיוור. טראמפ ",
-      "importance": 9,
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "importance": 8,
       "topics": [
-        "טייוואן",
-        "סין",
+        "קוביה",
+        "ארה\"ב",
+        "אירן"
+      ],
+      "published": "Wed, 30 Dec 2026 06:20:15 GMT"
+    },
+    {
+      "title": "Cuba backlash puts distance between US and European allies",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "importance": 8,
+      "topics": [
+        "דיפלומטיה",
+        "אתحול",
+        "קוביה"
+      ],
+      "published": "Wed, 30 Dec 2026 01:33:11 GMT"
+    },
+    {
+      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+      "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "importance": 8,
+      "topics": [
+        "סודאן",
+        "משבר הומניטרי",
+        "מלחמה"
+      ],
+      "published": "Wed, 30 Dec 2026 05:46:39 +0000"
+    },
+    {
+      "title": "קובה על הכוונת: ההרפתקה החדשה של טראמפ",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/theheadline/article/8bev1nxlm",
+      "summary": "ארצות הברית תקפה בהוואנה, וטראמפ מקווה שהמהלך יביא לשינוי המשטר. התקיפה התחילה כמהלך טקטי, אבל מאחוריה עומדת שאיפה אמריקנית בת כ-200 שנה לשלוט באי. ד\"ר מרגלית בז'רנו מהאוניברסיטה העברית מסבירה מה וושינגטון רוצה מקובה, ולמה קשה לדעת לאן זה יתגלגל",
+      "importance": 8,
+      "topics": [
+        "ארצות הברית",
+        "קובה",
         "דיפלומטיה"
       ],
-      "published": "Tue, 29 Dec 2026 11:24:47 +0200"
+      "published": "Wed, 30 Dec 2026 05:00:00 +0200"
     },
     {
-      "title": "U.S. strike on Cuba draws global criticism",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism",
-      "summary": "The U.S. attack on Cuba is drawing widespread international criticism and calls for restraint.",
-      "importance": 8,
-      "topics": [
-        "קובה",
-        "ארה\"ב",
-        "גיאופוליטיקה"
-      ],
-      "published": "Tue, 29 Dec 2026 04:44:45 -0500"
-    },
-    {
-      "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-      "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
-      "importance": 8,
-      "topics": [
-        "איראן",
-        "מצר הורמוז",
-        "ביטחון"
-      ],
-      "published": "Tue, 29 Dec 2026 05:45:00 +0000"
-    },
-    {
-      "title": "\"חיזבאללה גייס את מומחי הנשק הכימי של אסד - והקים כוח צללים מתחת לרדאר\"",
+      "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/bkpbv0gfxx",
-      "summary": "לפי \"ניו יורק טיימס\", ארגון הטרור ניצל את קריסת משטר אסד בסוריה, בזז בסיסים, גייס המוני חיילים ושיקם רשתות הברחה מאיראן. על כוונת הגיוס: מומחי סייבר ומפתחי נשק כימי. בחסות הכאוס, כך הצליח חיזבאללה לשקם חלק מכוחו: \"היה בלגן גדול, לא הייתה מדינה, לא היו גבולות\"",
+      "url": "https://www.ynet.co.il/news/article/hjjggvbfxe",
+      "summary": "ההערכה היא שבישראל מכירים את ניסיונות חיזבאללה לגייס מומחי פיתוח נשק כימי ששרדו את הפלת המשטר בסוריה. למרות העמימות כלפי חוץ, בצה\"ל מנהלים מערכה נגד התעצמות הארגון השיעי עם סיכולים ותקיפות עומק. הקשר האיראני, שאלת התזמון והקו האדום - שישפיע גם על לבנון: \"כל איום מתהווה יותקף\"",
       "importance": 8,
       "topics": [
-        "סוריה",
         "חיזבאללה",
+        "לבנון",
+        "ישראל"
+      ],
+      "published": "Wed, 30 Dec 2026 00:40:46 +0200"
+    },
+    {
+      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+      "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+      "importance": 7,
+      "topics": [
+        "גיאופוליטיקה",
+        "סין",
+        "טיבט"
+      ],
+      "published": "Tue, 29 Dec 2026 12:36:55 -0500"
+    },
+    {
+      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
+      "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
+      "importance": 7,
+      "topics": [
+        "סין",
+        "ארה\"ב",
+        "מסחר וטכנולוגיה"
+      ],
+      "published": "Tue, 29 Dec 2026 05:00:00 -0500"
+    },
+    {
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "importance": 7,
+      "topics": [
+        "קובה",
+        "ארצות הברית",
         "ביטחון"
       ],
-      "published": "Tue, 29 Dec 2026 09:06:38 +0200"
+      "published": "Tue, 29 Dec 2026 21:34:32 GMT"
     },
     {
-      "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
-      "summary": "Russia's President Vladimir Putin said the missile crossed into Finland last week due to a \"technical malfunction\" in a rare admission for the usually defiant Russian leader.",
-      "importance": 7,
-      "topics": [
-        "רוסיה",
-        "פינלנד",
-        "בטחון"
-      ],
-      "published": "Tue, 29 Dec 2026 01:29:50 -0500"
-    },
-    {
-      "title": "Cuba vows defiance after U.S. military strikes",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-      "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-      "importance": 7,
-      "topics": [
-        "קובה",
-        "ארה\"ב",
-        "בטחון"
-      ],
-      "published": "Mon, 28 Dec 2026 16:59:07 -0500"
-    },
-    {
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "importance": 7,
-      "topics": [
-        "קובה",
-        "ארה\"ב",
-        "פוליטיקה"
-      ],
-      "published": "Tue, 29 Dec 2026 01:41:10 GMT"
-    },
-    {
-      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-      "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-      "importance": 7,
-      "topics": [
-        "סודן",
-        "אתיופיה",
-        "משבר הומניטרי"
-      ],
-      "published": "Tue, 29 Dec 2026 05:11:42 GMT"
-    },
-    {
-      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-      "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+      "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
       "importance": 7,
       "topics": [
-        "מצר הורמוז",
-        "ביטחון ימי",
-        "קטר"
+        "ארה״ב",
+        "קובה",
+        "דיפלומטיה"
       ],
-      "published": "Tue, 29 Dec 2026 06:37:58 +0000"
+      "published": "Wed, 30 Dec 2026 05:30:00 +0000"
     }
   ],
   "business": [
-    {
-      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
-      "summary": "עשרות כלי שיט הותקפו בהורמוז ובסביבתו החל מ-14 בדצמבר, ובמקביל טראמפ טוען שלארה\"ב יש \"שליטה מוחלטת\" במצר. איראן מצידה מטילה ספק במחויבות של וושינגטון לשיחות, ואומרת ששיחות ישירות תלויות בהיענות לדרישות שלה.\n\nפה שווה לשים לב: הורמוז הוא צוואר בקבוק קריטי לנפט העולמי, אז הפער בין ההצהרות למה שקורה במים חשוב מאוד.\n\nוההשפעה לא נעצרת בנפט. ביטוח והובלה ימית עלולים להתייקר, וזה יכול לחלחל למחירי טיסות ומוצרים מיובאים, וגם לאינפלציה ולריבית. כלכלות באסיה שתלויות בנפט מהמפרץ חשופות במיוחד.",
-      "importance": 9,
-      "topics": [
-        "הורמוז",
-        "נפט",
-        "איראן",
-        "גיאופוליטיקה"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
       "source": "CNBC Top News",
@@ -163,74 +149,32 @@
       "tag": "גלובלי"
     },
     {
-      "title": "Up to 15,000 bank and insurance employees seen losing jobs",
-      "source": "גלובס כללי",
-      "url": "https://en.globes.co.il/en/article-1001569225#utm_source=RSS",
-      "summary": "עד 15 אלף עובדים בבנקים ובחברות הביטוח בישראל עלולים לאבד את עבודתם בשנים הקרובות בגלל בינה מלאכותית. לפי ההערכה של חברת ההשמה אתוסיה, מדובר בקיצוץ של עד 15% מהמשרות בענף.\n\nזה מרתק, כי אלה מקומות שהרבה ישראלים ראו בהם עבודה יציבה לשנים.\n\nההשפעה יכולה להגיע גם רחוק יותר: אם יצטמצמו תפקידי הכניסה, לצעירים יהיה קשה יותר להתחיל קריירה בפיננסים. וגם מי שלא עובד בענף עשוי להרגיש את זה, אם יותר מהשירות בבנק ובביטוח יעבור למערכות אוטומטיות. שווה לעקוב איך הוועדים והמעסיקים יתמודדו עם זה.",
+      "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
+      "source": "WSJ Markets",
+      "url": "https://www.wsj.com/finance/investing/the-wall-street-capital-bonanza-is-about-to-get-more-intense-b6ff3cb6?mod=rss_markets_main",
+      "summary": "השוק בוול סטריט בלע טריליוני דולרים במניות, באג\"ח של חברות ובאג\"ח ממשלת ארה\"ב, הרבה בזכות גל ה-AI. עכשיו, לפי ה-WSJ, בדרך עוד מבול של הנפקות שיבחן כמה הוא מסוגל לספוג.\n\nזה מרתק, כי מאחורי ההתלהבות מהטכנולוגיה יש שאלה פשוטה של היצע וביקוש: כמה כסף פנוי יש למשקיעים.\n\nההשפעה העקיפה: כשכל כך הרבה גופים מתחרים על אותו כסף, גיוס חוב עלול להתייקר גם לחברות שאין להן שום קשר ל-AI. וגם מי שרק מחזיק קרן שעוקבת אחרי מדד או אג\"ח בפנסיה יכול להרגיש את זה.",
       "importance": 8,
       "topics": [
+        "הנפקות",
         "בינה מלאכותית",
-        "תעסוקה",
-        "בנקאות",
-        "ביטוח"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "US Strikes on Cuba Lift Dollar, Sink Emerging-Market Assets",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
-      "summary": "תקיפה אמריקאית בקובה הקפיצה את הדולר והפילה נכסים בשווקים מתעוררים. ובאותה נשימה, הנשיא טראמפ אותת שייתן לחוק שמגביל את הגישה של סין לשבבי AI להיכנס לתוקף, ומתח הסחר חוזר לשולחן.\n\nמה שמעניין פה הוא השילוב: כשגם הגיאופוליטיקה וגם הסחר מתחממים, משקיעים נוטים לברוח מסיכון ולחפש מקלט בדולר.\n\nההשפעה יכולה להגיע רחוק מקובה. דולר חזק מכביד על מדינות ועסקים עם חוב דולרי, ומייקר יבוא. וההגבלות על שבבים עלולות לגעת לא רק ב-NVIDIA, אלא בכל שרשרת האספקה סביבה, כולל ספקיות ציוד ויצרניות זיכרון.",
-      "importance": 8,
-      "topics": [
-        "שווקים מתעוררים",
-        "דולר",
-        "סין",
-        "שבבים"
+        "אג\"ח קונצרניות",
+        "שוק ההון"
       ],
       "tag": "ארה\"ב"
     },
     {
-      "title": "בשורה לענקיות הטק בישראל: אושרו תקנות פילאר 2",
-      "source": "גיקטיים",
-      "url": "",
-      "summary": "15% הוא מס המינימום שענקיות רב-לאומיות אמורות לשלם לפי \"פילאר 2\", והיום ועדת הכספים אישרה את התקנות המשלימות לחוק הישראלי, שנכנס לתוקף בתחילת השנה.\n\nלמה זה מעניין: אם חברה כזו משלמת כאן פחות מהמינימום, מדינה אחרת יכולה לגבות את ההפרש. עכשיו המטרה היא שהכסף הזה יישאר בישראל.\n\nופה הסיפור הרחב יותר: הטבות מס היו שנים קלף חזק של ישראל במשיכת חברות טק. כשיש רצפה עולמית, הקלף הזה נחלש, והתחרות עשויה לעבור למענקים, לתשתיות ולכוח אדם איכותי. זה נוגע גם לעובדים ולספקים שחיים סביב מרכזי הפיתוח האלה.",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Nvidia השקיעה מאז 2023 ביותר מ-100 סטארטאפים בתחום ה-AI, ממעבדות מחקר ועד רובוטיקה. זה מרתק, כי היא כבר מזמן לא רק מוכרת את השבבים שמריצים את המהפכה, אלא גם עוזרת לממן את מי שבונה אותה. הכסף שלה הוא גם רמז טוב לכיוון שאליו היא חושבת שהתחום הולך.\n\nויש פה השפעה פחות ברורה: חלק מהחברות האלה עשויות להיות גם לקוחות שלה, כך שחלק מהכסף יכול לחזור אליה. מתחרות כמו AMD ו-Intel עלולות לגלות שהקרב הוא לא רק על שבב טוב יותר, אלא גם על קשרים.",
       "importance": 8,
       "topics": [
-        "מס בינלאומי",
-        "רגולציה",
-        "פילאר 2",
-        "חברות טכנולוגיה"
+        "נווידיה",
+        "AI",
+        "השקעות הון סיכון",
+        "רובוטיקה"
       ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-      "summary": "גולדמן זאקס מציב על השולחן תרחיש של שתי העלאות ריבית בארה\"ב, ואז הורדה עד סוף 2027. זה מרתק, כי המסלול לשנה הבאה נראה הרבה פחות כמו קו ישר. במקביל, בבנק פחות אופטימיים לגבי שוק העבודה ושוק הדיור האמריקאי.\n\nההשפעה לא נעצרת בוול סטריט. ריבית גבוהה יותר בארה\"ב יכולה להכביד על קבלנים, על ספקים של חומרי בניין ועל חברות שחיות מאשראי. גם אצלנו שווה לשים לב, כי פער הריביות משפיע על הדולר-שקל, ודרכו על חסכונות שמושקעים בחו\"ל.",
-      "importance": 8,
-      "topics": [
-        "פד",
-        "ריבית",
-        "גולדמן זקס",
-        "שוק העבודה"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "מכס של 50% על רכבים וחלקי חילוף מקנדה יכול להיכנס לתוקף כבר ב-1 בינואר, בעוד ארבעה ימים. טראמפ הציב את הדדליין הזה באוגוסט, על רקע שיחות סחר שלא התקדמו.\n\nלמה זה מרתק: תעשיית הרכב בצפון אמריקה בנויה כמעט כמו מפעל אחד גדול, וחלקים חוצים את הגבול שוב ושוב בדרך לרכב המוגמר.\n\nלכן הפגיעה לא תיעצר בקנדה. גם יצרניות אמריקאיות כמו GM ו-Ford חשופות, יחד עם ספקי חלקים משני הצדדים. ואם רכבים חדשים יתייקרו בארה\"ב, הביקוש למשומשים עשוי לעלות ולייקר גם אותם.",
-      "importance": 8,
-      "topics": [
-        "מכסים",
-        "סחר",
-        "רכב",
-        "קנדה"
-      ],
-      "tag": "ארה\"ב"
+      "tag": "גלובלי"
     },
     {
       "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
@@ -259,84 +203,179 @@
         "עיראק"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "סין קנתה בן לילה יותר מ-700 אלף טון סויה מארה\"ב, לפי רויטרס, ומתקרבת ליעד השנתי שלה: 25 מיליון טון.\n\nזה מרתק, כי סויה היא הרבה יותר מחקלאות. היא אחד הקלפים המרכזיים ביחסי הסחר בין וושינגטון לבייג'ינג, וקצב הקניות הוא מדד טוב לכמה ההבנות ביניהן מחזיקות.\n\nומי עוד מושפע מזה: ברזיל, המתחרה הגדולה של החקלאים האמריקאים בשוק הסיני. וגם מחירי המזון לבעלי חיים, שמשפיעים בהמשך הדרך על עוף, ביצים וחלב, גם אצלנו.",
+      "importance": 7,
+      "topics": [
+        "סחר בינלאומי",
+        "סין",
+        "חקלאות"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "‘Easy Short’ Is Wrong Call for Crude as Risks Persist, Sen Says",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "כמעט כל וול סטריט נכנסת ל-2027 בציפייה לירידות בנפט, ואמריטה סן מחברת המחקר Energy Aspects מזהירה שהתמונה חד-צדדית בצורה מסוכנת. לדבריה, מי שרואה בהימור על ירידה כסף קל טועה, כי הסיכונים עוד כאן.\n\nלמה זה מרתק: כשכולם יושבים באותו צד, כל הפתעה יכולה לגרום להרבה שחקנים לשנות כיוון בבת אחת, והתנודות מתחזקות.\n\nוזה לא רק עניין של חברות אנרגיה. זינוק בנפט יכול להתגלגל למחירי הדלק והטיסות, ללחוץ על האינפלציה, ומשם גם להשפיע על החלטות הריבית. שווה לשים לב בשנה הקרובה.",
+      "importance": 7,
+      "topics": [
+        "נפט",
+        "אנרגיה",
+        "אינפלציה",
+        "תחזיות"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Credit Traders to Traverse a Minefield of Imperiled Debt in 2027",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "2027 מתחילה בעוד כמה ימים, ובשוק האשראי כבר מסמנים אותה כשנה לא פשוטה לחברות ממונפות.\n\nלפי Bloomberg, משקיעים רבים מודאגים משילוב של שלושה דברים: מימון שמתייקר, תחרות חזקה על כסף, והר של חוב שמועד הפירעון שלו מתקרב. חברות שכבר נמצאות על סף חדלות פירעון יצטרכו למחזר חוב בתנאים קשים בהרבה.\n\nלמה זה נוגע גם למי שלא סוחר באג\"ח: כשהאשראי מתייקר, זה עלול לחלחל לפיטורים, לקיצוץ בהשקעות ולקושי של סטארטאפים לגייס. גם קרנות פנסיה שמחזיקות חוב בסיכון גבוה יכולות להרגיש את זה.\n\nשווה לשים לב איך זה יתפתח.",
+      "importance": 7,
+      "topics": [
+        "אשראי",
+        "חוב",
+        "ריביות",
+        "ברירת מחדל"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "American Airlines משהה את הטיסות לקובה לפחות עד 2 בינואר, בעקבות איסור שהטילה רשות התעופה האמריקאית (FAA) אחרי תקיפה.\n\nזה משמעותי כי מדובר בחברה האמריקאית עם הכי הרבה טיסות בין ארה\"ב לקובה, ו\"לפחות\" אומר שההשהיה יכולה גם להתארך.\n\nמעניין לשים לב למעגל הרחב: משפחות שמחולקות בין שתי המדינות, והתיירות בקובה, שנשענת על מטבע זר, עלולות להרגיש את זה. וגם אצלנו מכירים איך אירוע ביטחוני אחד משנה בן לילה לוחות טיסות. שווה לעקוב אם האיסור יוארך אחרי תחילת ינואר.",
+      "importance": 6,
+      "topics": [
+        "תעופה",
+        "גיאופוליטיקה",
+        "קובה"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Alwaleed Firm Sells $2 Billion of Stocks Including Citi, Meta",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "הנסיך הסעודי אלוויד בן טלאל מממש חלק מההחזקות הגלובליות שלו. חברת Kingdom Holding שבשליטתו גייסה 2 מיליארד דולר מצמצום אחזקות, בין היתר ב-Citi וב-Meta.\n\nמה שמעניין זה ההקשר: סעודיה דוחפת יותר ויותר להשקעות בתוך הבית, והתיק של אלוויד, מהמשקיעים המוכרים בעולם הערבי, משתנה בהתאם.\n\nההשפעה הפחות ברורה: אם המגמה הזו תתרחב, חברות וקרנות בעולם שרגילות לגייס כסף מהמפרץ עלולות לגלות שהתחרות עליו קשה יותר. גם קרנות טכנולוגיה, שחלקן משקיעות בישראל, יכולות להרגיש את זה בעקיפין.",
+      "importance": 6,
+      "topics": [
+        "קרנות ריבוניות",
+        "סעודיה",
+        "השקעות"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "importance": 8,
       "topics": [
-        "רגולציה",
         "AI",
-        "סחר צ'יפים"
+        "תמחור",
+        "בחירות השקעה"
       ],
-      "published": "2026-12-28T10:13:10-05:00"
+      "published": "Tue, 29 Dec 2026 15:45:00 +0000"
     },
     {
-      "title": "Megaspeed now faces criminal charges in Singapore",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "importance": 8,
+      "topics": [
+        "AI",
+        "Meta",
+        "ניהול"
+      ],
+      "published": "2026-12-29T17:44:41-05:00"
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "Meta",
+        "ניהול"
+      ],
+      "published": "Wed, 30 Dec 2026 00:02:26 +0000"
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "importance": 7,
       "topics": [
         "NVIDIA",
-        "רגולציה",
-        "סחר צ'יפים"
+        "AI",
+        "השקעות"
       ],
-      "published": "Mon, 28 Dec 2026 21:24:37 +0000"
+      "published": "Tue, 29 Dec 2026 16:05:00 +0000"
     },
     {
-      "title": "The Worst Hacks of 2026",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-      "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
       "importance": 7,
       "topics": [
-        "אבטחה סייבר",
         "AI",
-        "Infrastructure"
+        "פרטיות",
+        "סוני"
       ],
-      "published": "Tue, 29 Dec 2026 10:00:00 +0000"
+      "published": "2026-12-29T08:57:14-05:00"
     },
     {
-      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
-      "importance": 6,
-      "topics": [
-        "אבטחה",
-        "התקפה סייבר",
-        "Springer Nature"
-      ],
-      "published": "2026-12-28T10:46:39-05:00"
-    },
-    {
-      "title": "Big scientific publisher down for five days due to cybersecurity incident",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-      "importance": 6,
-      "topics": [
-        "אבטחה סייבר",
-        "Cybersecurity"
-      ],
-      "published": "Mon, 28 Dec 2026 15:13:05 +0000"
-    },
-    {
-      "title": "Math Drama Is Officially the Sexiest Drama",
+      "title": "Get Ready for AI in Your Brain",
       "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
-      "importance": 6,
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+      "importance": 7,
       "topics": [
         "AI",
-        "משוק העבודה"
+        "BCI",
+        "חדשנות"
       ],
-      "published": "Mon, 28 Dec 2026 11:00:00 +0000"
+      "published": "Tue, 29 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "אנת'רופיק מתנצלת על כלי המעקב שהחביאה בקלוד וחושפת עליו פרטים חדשים",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/anthropic-claude-tracking-android-ios/",
+      "summary": "חשבתם שברחתם מכלי המעקב של אנת'רופיק כשאתם משתמשים בקלוד בסמארטפון? תחשבו שוב. אחרי הסערה סביב Umber Finch בדסקטופ, החברה יוצאת בהודעה חריגה, מתנצלת וחושפת שגם אפליקציות המובייל לא נשארו מחוץ ל\"ניסוי\" שלה – אבל משאירה לא מעט שאלות פתוחות. ומה בדיוק אספתם מהטלפון שלנו? אחרי שעובד באנת'רופיק הגיב ב-X לסערה הראשונית סביב גילויו של Umber […] The post אנת'רופיק מתנצלת על כלי המעקב שהחביאה בקלוד וחושפת ",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "פרטיות",
+        "Anthropic"
+      ],
+      "published": "Tue, 29 Dec 2026 12:00:25 +0000"
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "importance": 6,
+      "topics": [
+        "רובוטיקה",
+        "XPeng",
+        "AI"
+      ],
+      "published": "Tue, 29 Dec 2026 20:15:00 +0000"
     }
   ]
 }
