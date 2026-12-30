@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:45:13.682620+00:00",
+  "generated_at": "2026-12-30T10:29:49.885221+00:00",
   "lookback_hours": 24,
   "world": [
     {
@@ -9,76 +9,63 @@
       "summary": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
       "importance": 8,
       "topics": [
-        "דיפלומטיה",
-        "או\"ם",
-        "קוביה"
+        "קובה",
+        "ארה״ב",
+        "או״ם"
       ],
       "published": "Tue, 29 Dec 2026 06:20:54 -0500"
     },
     {
-      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+      "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
       "importance": 8,
       "topics": [
-        "קוביה",
-        "ארה\"ב",
-        "אירן"
+        "קובה",
+        "ארה״ב",
+        "דין בינלאומי"
       ],
-      "published": "Wed, 30 Dec 2026 06:20:15 GMT"
+      "published": "Wed, 30 Dec 2026 07:34:28 GMT"
     },
     {
-      "title": "Cuba backlash puts distance between US and European allies",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-      "importance": 8,
-      "topics": [
-        "דיפלומטיה",
-        "אתحול",
-        "קוביה"
-      ],
-      "published": "Wed, 30 Dec 2026 01:33:11 GMT"
-    },
-    {
-      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-      "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "summary": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
       "importance": 8,
       "topics": [
-        "סודאן",
-        "משבר הומניטרי",
+        "אוקראינה",
+        "רוסיה",
         "מלחמה"
       ],
-      "published": "Wed, 30 Dec 2026 05:46:39 +0000"
+      "published": "Wed, 30 Dec 2026 09:10:03 +0000"
     },
     {
-      "title": "קובה על הכוונת: ההרפתקה החדשה של טראמפ",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/theheadline/article/8bev1nxlm",
-      "summary": "ארצות הברית תקפה בהוואנה, וטראמפ מקווה שהמהלך יביא לשינוי המשטר. התקיפה התחילה כמהלך טקטי, אבל מאחוריה עומדת שאיפה אמריקנית בת כ-200 שנה לשלוט באי. ד\"ר מרגלית בז'רנו מהאוניברסיטה העברית מסבירה מה וושינגטון רוצה מקובה, ולמה קשה לדעת לאן זה יתגלגל",
+      "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+      "summary": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
       "importance": 8,
       "topics": [
-        "ארצות הברית",
+        "עזה",
+        "משבר הומניטרי",
+        "אקלים"
+      ],
+      "published": "Wed, 30 Dec 2026 08:56:02 +0000"
+    },
+    {
+      "title": "UN Condemns U.S. Strikes while Miami cheers",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+      "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
+      "importance": 7,
+      "topics": [
         "קובה",
-        "דיפלומטיה"
+        "ארה״ב",
+        "תגובה בינלאומית"
       ],
-      "published": "Wed, 30 Dec 2026 05:00:00 +0200"
-    },
-    {
-      "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hjjggvbfxe",
-      "summary": "ההערכה היא שבישראל מכירים את ניסיונות חיזבאללה לגייס מומחי פיתוח נשק כימי ששרדו את הפלת המשטר בסוריה. למרות העמימות כלפי חוץ, בצה\"ל מנהלים מערכה נגד התעצמות הארגון השיעי עם סיכולים ותקיפות עומק. הקשר האיראני, שאלת התזמון והקו האדום - שישפיע גם על לבנון: \"כל איום מתהווה יותקף\"",
-      "importance": 8,
-      "topics": [
-        "חיזבאללה",
-        "לבנון",
-        "ישראל"
-      ],
-      "published": "Wed, 30 Dec 2026 00:40:46 +0200"
+      "published": "Tue, 29 Dec 2026 17:11:00 -0500"
     },
     {
       "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
@@ -87,67 +74,66 @@
       "summary": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
       "importance": 7,
       "topics": [
-        "גיאופוליטיקה",
+        "מונגוליה",
         "סין",
-        "טיבט"
+        "בודהיזם טיבטי"
       ],
       "published": "Tue, 29 Dec 2026 12:36:55 -0500"
     },
     {
-      "title": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response",
-      "summary": "A long-time former Chinese envoy to the U.S. tells NPR that Beijing may push back against U.S. tech export controls, while preserving stability in relationship.",
-      "importance": 7,
-      "topics": [
-        "סין",
-        "ארה\"ב",
-        "מסחר וטכנולוגיה"
-      ],
-      "published": "Tue, 29 Dec 2026 05:00:00 -0500"
-    },
-    {
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "title": "Cuba backlash puts distance between US and European allies",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
       "importance": 7,
       "topics": [
         "קובה",
-        "ארצות הברית",
-        "ביטחון"
+        "ארה״ב",
+        "אירופה"
       ],
-      "published": "Tue, 29 Dec 2026 21:34:32 GMT"
+      "published": "Wed, 30 Dec 2026 01:33:11 GMT"
     },
     {
-      "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
-      "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
       "importance": 7,
       "topics": [
-        "ארה״ב",
-        "קובה",
-        "דיפלומטיה"
+        "תקיפת סייבר",
+        "AI",
+        "Google"
       ],
-      "published": "Wed, 30 Dec 2026 05:30:00 +0000"
+      "published": "Wed, 30 Dec 2026 03:43:45 GMT"
+    },
+    {
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+      "importance": 7,
+      "topics": [
+        "אלימות",
+        "ארה״ב",
+        "סיקים"
+      ],
+      "published": "Tue, 29 Dec 2026 14:27:41 GMT"
+    },
+    {
+      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+      "summary": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
+      "importance": 7,
+      "topics": [
+        "עזה",
+        "משבר הומניטרי",
+        "אסון טבע"
+      ],
+      "published": "Wed, 30 Dec 2026 09:16:55 +0000"
     }
   ],
   "business": [
-    {
-      "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
-      "summary": "8 גרפים ש-CNBC בחרה לסיכום 2026 מספרים שנה שעיצבו שני כוחות גדולים: המלחמה באיראן ובום ה-AI.\n\nמה שמרתק פה זה הטווח. הסיפור עובר מנפט ומהמחסור בדלק למטוסים, דרך Nvidia, ועד זהב ואג\"ח ממשלתיות. כלומר, זה הרבה מעבר לסקטור אחד.\n\nוההשפעות העקיפות מגיעות רחוק: דלק למטוסים יכול להתגלגל למחיר כרטיס הטיסה ולענף התיירות. תנועות באג\"ח ממשלתיות משפיעות על עלות ההלוואות, וגם על חסכונות הפנסיה של מי שבכלל לא עוקב אחרי השוק.\n\nשווה לשים לב איך הכל מתחבר.",
-      "importance": 9,
-      "topics": [
-        "נפט",
-        "בינה מלאכותית",
-        "אג\"ח",
-        "זהב"
-      ],
-      "tag": "גלובלי"
-    },
     {
       "title": "The Wall Street Capital Bonanza Is About to Get More Intense",
       "source": "WSJ Markets",
@@ -175,20 +161,6 @@
         "רובוטיקה"
       ],
       "tag": "גלובלי"
-    },
-    {
-      "title": "A New Breed of Firms Is Encroaching on Private Equity’s Turf",
-      "source": "WSJ Markets",
-      "url": "",
-      "summary": "קניית חברות מסורתיות הייתה במשך שנים המגרש של קרנות ההשקעה הפרטיות (private equity). עכשיו, לפי ה-WSJ, שחקנים לא צפויים מובילים שורה של רכישות כאלה, ומבטיחים \"הון קבוע\" כדי להאיץ בהן את הטמעת ה-AI.\n\nלמה זה מרתק: קרן קלאסית קונה, משביחה ומוכרת תוך כמה שנים. הון בלי תאריך יציאה נותן זמן לשנות חברה מהיסוד.\n\nההשפעה יכולה להגיע רחוק: הקרנות הוותיקות עשויות לפגוש יותר תחרות על עסקאות, עובדים בחברות הנרכשות אולי יראו את התפקיד שלהם משתנה, וחברות ישראליות שמוכרות פתרונות AI לארגונים יכולות להרוויח קהל לקוחות חדש.",
-      "importance": 7,
-      "topics": [
-        "private equity",
-        "AI",
-        "השקעות",
-        "רכישות"
-      ],
-      "tag": "ארה\"ב"
     },
     {
       "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
@@ -246,6 +218,34 @@
       "tag": "גלובלי"
     },
     {
+      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+      "summary": "ראשי חברות ה-AI הגדולות צפויים להתייצב לשימועים מול הקונגרס החדש בארה\"ב, בהובלה דמוקרטית, סביב נושא הבטיחות.\n\nיש מומחים שרואים בזה בעיקר \"תיאטרון פוליטי\", אבל פה זה נהיה מרתק: כללי בטיחות חדשים יכולים דווקא לעזור לענקיות הטק. עמידה ברגולציה עולה הרבה כסף, ולחברה ענקית קל לספוג את זה הרבה יותר מאשר למתחרה קטנה.\n\nומי עוד עשוי להרגיש את זה: סטארטאפים ישראליים בתחום, שאולי יצטרכו להשקיע יותר בעמידה בדרישות כדי למכור בארה\"ב. מצד שני, לחברות שמפתחות כלי בטיחות ובקרה ל-AI זה יכול לפתוח שוק.",
+      "importance": 7,
+      "topics": [
+        "רגולציית AI",
+        "ביג טק",
+        "קונגרס",
+        "בטיחות AI"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "מחירי היבולים החקלאיים בדרך לסגור את 2026 עם העלייה השנתית החדה ביותר מאז 2021.\n\nמה שמרתק כאן הוא השילוב: מתחים גאופוליטיים ומזג אוויר קיצוני שיבשו את האספקה במקביל, וזה מעלה את הסיכון שמחירי המזון יעלו מהר יותר ב-2027.\n\nוההשפעה לא נעצרת בסופר. מזון לבעלי חיים מתייקר, מה שעלול להגיע למחירי הבשר, החלב והביצים. ואם האינפלציה תתחמם, לבנקים המרכזיים יהיה קשה יותר להוריד ריבית, וזה כבר נוגע גם למשכנתאות. בישראל, שמייבאת הרבה מהדגנים שלה, שווה לשים לב גם לשער הדולר.",
+      "importance": 7,
+      "topics": [
+        "מזון",
+        "אינפלציה",
+        "אקלים",
+        "סחורות"
+      ],
+      "tag": "גלובלי"
+    },
+    {
       "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
       "source": "CNBC Top News",
       "url": "",
@@ -274,15 +274,27 @@
   ],
   "tech": [
     {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "importance": 7,
+      "topics": [
+        "AI",
+        "NVIDIA",
+        "שבבים"
+      ],
+      "published": "Tue, 29 Dec 2026 16:05:00 +0000"
+    },
+    {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "importance": 8,
+      "importance": 7,
       "topics": [
         "AI",
-        "תמחור",
-        "בחירות השקעה"
+        "כלכלה"
       ],
       "published": "Tue, 29 Dec 2026 15:45:00 +0000"
     },
@@ -291,39 +303,12 @@
       "source": "The Verge",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
-      "importance": 8,
+      "importance": 7,
       "topics": [
         "AI",
-        "Meta",
-        "ניהול"
+        "Meta"
       ],
       "published": "2026-12-29T17:44:41-05:00"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "Meta",
-        "ניהול"
-      ],
-      "published": "Wed, 30 Dec 2026 00:02:26 +0000"
-    },
-    {
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "importance": 7,
-      "topics": [
-        "NVIDIA",
-        "AI",
-        "השקעות"
-      ],
-      "published": "Tue, 29 Dec 2026 16:05:00 +0000"
     },
     {
       "title": "PlayStation has been training AI on your personal data for months",
@@ -339,6 +324,19 @@
       "published": "2026-12-29T08:57:14-05:00"
     },
     {
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "importance": 7,
+      "topics": [
+        "רגולציה",
+        "AI",
+        "ענף טכנולוגיה"
+      ],
+      "published": "2026-12-29T08:00:00-05:00"
+    },
+    {
       "title": "Get Ready for AI in Your Brain",
       "source": "Wired",
       "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
@@ -346,10 +344,23 @@
       "importance": 7,
       "topics": [
         "AI",
-        "BCI",
-        "חדשנות"
+        "Neurotech",
+        "BCI"
       ],
       "published": "Tue, 29 Dec 2026 11:00:00 +0000"
+    },
+    {
+      "title": "הפדיחה של גוגל: האקר גנב את הקוד של Gemini והיא לא עונה על השאלה הכי חשובה",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/google-admits-hacker-stole-gemini-4-code/",
+      "summary": "מאז שמהפכת ה-AI הגיעה בחסות השקת ChatGPT, נדמה שגוגל מוצאת את עצמה שוב ושוב משתרכת מאחורי המתחרות, שמכתיבות את הקצב ואת הטרנדים החדשים בתחום. עכשיו, סוף סוף, נראה שגוגל יכולה לרשום לזכותה רגע מכונן שבו היא מקדימה את כל המתחרות הגדולות. זה קורה כשהיא מדווחת על אחד המקרים הראשונים בהם האקר הצליח לגנוב את הקוד […] The post הפדיחה של גוגל: האקר גנב את הקוד של Gemini והיא לא עונה על השאלה הכי חשובה app",
+      "importance": 7,
+      "topics": [
+        "Google",
+        "Gemini",
+        "אבטחה"
+      ],
+      "published": "Wed, 30 Dec 2026 07:46:22 +0000"
     },
     {
       "title": "אנת'רופיק מתנצלת על כלי המעקב שהחביאה בקלוד וחושפת עליו פרטים חדשים",
@@ -359,23 +370,10 @@
       "importance": 7,
       "topics": [
         "AI",
-        "פרטיות",
-        "Anthropic"
+        "אנת'רופיק",
+        "פרטיות"
       ],
       "published": "Tue, 29 Dec 2026 12:00:25 +0000"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "importance": 6,
-      "topics": [
-        "רובוטיקה",
-        "XPeng",
-        "AI"
-      ],
-      "published": "Tue, 29 Dec 2026 20:15:00 +0000"
     }
   ]
 }
