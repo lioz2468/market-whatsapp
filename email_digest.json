@@ -1,91 +1,39 @@
 {
-  "generated_at": "2026-12-31T06:45:02.436630+00:00",
+  "generated_at": "2026-12-31T10:29:01.458853+00:00",
   "lookback_hours": 24,
   "world": [
-    {
-      "title": "כוננות גבוהה בישראל: טראמפ כינס דיון על איראן ושוקל לתקוף בימים הקרובים",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hkze36zgql",
-      "summary": "בצה\"ל נערכים גם לאפשרות שאיראן תצא למכת מנע, כשבינתיים טראמפ כינס את בכירי הממשל לדיון על \"פעולות לחימה נרחבות\". בתקשורת האמריקנית דיווחו כי טראמפ טרם החליט, ואף הזהירו: עלול לשנות את דעתו גם רגע לפני תקיפה. כך נראית הדריכות לקראת מערכה אפשרית, והתוכנית שכוללת לא רק מטוסי קרב",
-      "importance": 9,
-      "topics": [
-        "איראן",
-        "ארה״ב",
-        "ישראל"
-      ],
-      "published": "Thu, 31 Dec 2026 00:28:49 +0200"
-    },
-    {
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "importance": 8,
-      "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "שביתת נשק"
-      ],
-      "published": "Wed, 30 Dec 2026 21:03:27 GMT"
-    },
-    {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "importance": 8,
-      "topics": [
-        "קובה",
-        "ארה״ב",
-        "גיאופוליטיקה"
-      ],
-      "published": "Wed, 30 Dec 2026 16:12:12 GMT"
-    },
-    {
-      "title": "הדיון של טראמפ על תקיפה באיראן בימים הקרובים: גם הר המכוש על הכוונת, מחלוקת בין יועציו",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/bj8jjixgqg",
-      "summary": "בארה\"ב מדווחים כי הנשיא לא קיבל החלטה ממשית אם לחדש את התקיפות נגד הרפובליקה האיסלאמית בתום דיון הבכירים שכינס במאר-א-לאגו. לפי \"ניו יורק טיימס\", אנשיו חלוקים לגבי התועלת שיביא מהלך כזה. ב-CNN נטען כי טראמפ שוקל ברצינות לפגוע בהר המכוש, שם אמר השבוע כי מתקיימת פעילות מועטה",
-      "importance": 8,
-      "topics": [
-        "איראן",
-        "ארה״ב",
-        "טראמפ"
-      ],
-      "published": "Thu, 31 Dec 2026 06:52:28 +0200"
-    },
     {
       "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
       "source": "NPR World",
       "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
       "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-      "importance": 7,
+      "importance": 8,
       "topics": [
         "קובה",
-        "ארה״ב",
+        "ארצות הברית",
         "גיאופוליטיקה"
       ],
       "published": "Wed, 30 Dec 2026 07:19:32 -0500"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "importance": 8,
       "topics": [
-        "מסחר",
-        "ארה״ב",
-        "סין"
+        "אסון",
+        "קשמיר",
+        "הודו"
       ],
-      "published": "Thu, 31 Dec 2026 05:26:06 GMT"
+      "published": "Thu, 31 Dec 2026 09:34:08 GMT"
     },
     {
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "source": "BBC World",
       "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
       "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "importance": 7,
+      "importance": 8,
       "topics": [
         "מוזמביק",
         "ביטחון",
@@ -94,43 +42,95 @@
       "published": "Thu, 31 Dec 2026 01:16:09 GMT"
     },
     {
-      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-      "importance": 7,
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+      "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+      "importance": 8,
       "topics": [
-        "ישראל",
-        "לבנון",
-        "חיזבאללה"
+        "גיאופוליטיקה",
+        "איראן",
+        "שווקים"
       ],
-      "published": "Thu, 31 Dec 2026 00:45:45 +0000"
+      "published": "Thu, 31 Dec 2026 08:39:21 +0000"
     },
     {
-      "title": "\"הוא הזמין את כולם\": 10 חודשים לאחר החיסול, איראן חושדת ביועץ הכי קרוב לחמינאי",
+      "title": "ספינות המלחמה שבדרך למזה\"ת - והאיום מטהרן: \"מוכנים למלחמה יותר מאי פעם\"",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/skt5kpqzqx",
-      "summary": "\"ניו יורק טיימס\" מדווח כי עלי שמחאני, שהיה היועץ הבכיר של המנהיג העליון שחוסל, נמצא במוקד החקירה: הוא התעקש, ביטל טיסה לגנרל - וזימן את כולם למעון חמינאי - שם נהרג בעצמו. עכשיו חושדים בטהרן כי היה נכס של ארגון ביון זר. גם יחידת העילית נחקרת",
-      "importance": 7,
+      "url": "https://www.ynet.co.il/news/article/r1m111qxg7l",
+      "summary": "בישראל עוקבים בדריכות אחר המתיחות בין וושינגטון לטהרן והאפשרות לחידוש הלחימה, וחרף הגעה של משחתת ואוניית סער מסינגפור, בשלב זה עדיין אין תגבור אמריקני משמעותי באזור. התיאום בין ישראל לארה\"ב נמשך, ושר החוץ של איראן עבאס עראקצ'י שוב שיגר איום והוסיף: \"האמריקנים לא רציניים בשיחות\"",
+      "importance": 8,
       "topics": [
         "איראן",
-        "חמינאי",
-        "ביטחון"
+        "ישראל",
+        "ארה״ב"
       ],
-      "published": "Thu, 31 Dec 2026 08:18:49 +0200"
+      "published": "Thu, 31 Dec 2026 11:18:42 +0200"
     },
     {
-      "title": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hkpb1117z7x",
-      "summary": "תחקיר \"וול סטריט ג'ורנל\" על מעורבות איל ההון במלחמת רוסיה-אוקראינה חושף כי ברקע להגבלות על השימוש של קייב ברשת הלוויינים סטארלינק, אותה מפעילה חברת SpaceX ושליכולותיה חשיבות צבאית-אסטרטגית, ניצבו איומים רוסיים שהלוויינים \"יהפכו ליעד\". התלות האמריקנית שמעוררת דאגה בוושינגטון, והרגע שבו טראמפ צלצל למאסק - ולא קיבל מענה: \"הוא, פוטין וזלנסקי מתחרים על לבו\"",
+      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+      "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
       "importance": 7,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "טכנולוגיה"
+        "שלום"
       ],
-      "published": "Thu, 31 Dec 2026 00:31:40 +0200"
+      "published": "Thu, 31 Dec 2026 04:56:52 -0500"
+    },
+    {
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "importance": 7,
+      "topics": [
+        "אוקראינה",
+        "רוסיה",
+        "שלום"
+      ],
+      "published": "Thu, 31 Dec 2026 06:49:42 GMT"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "importance": 7,
+      "topics": [
+        "סודן",
+        "ביטחון",
+        "עיתונות"
+      ],
+      "published": "Thu, 31 Dec 2026 10:21:51 GMT"
+    },
+    {
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "importance": 7,
+      "topics": [
+        "קובה",
+        "ארה״ב",
+        "גיאופוליטיקה"
+      ],
+      "published": "Wed, 30 Dec 2026 16:12:12 GMT"
+    },
+    {
+      "title": "What’s next for the global economy in 2027?",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "importance": 7,
+      "topics": [
+        "כלכלה עולמית",
+        "אנרגיה",
+        "בינה מלאכותית"
+      ],
+      "published": "Thu, 31 Dec 2026 09:56:11 +0000"
     }
   ],
   "business": [
@@ -146,34 +146,6 @@
         "סחר"
       ],
       "tag": "ארה\"ב"
-    },
-    {
-      "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-      "summary": "ראשי חברות ה-AI הגדולות צפויים להתייצב לשימועים מול הקונגרס החדש בארה\"ב, בהובלה דמוקרטית, סביב נושא הבטיחות.\n\nיש מומחים שרואים בזה בעיקר \"תיאטרון פוליטי\", אבל פה זה נהיה מרתק: כללי בטיחות חדשים יכולים דווקא לעזור לענקיות הטק. עמידה ברגולציה עולה הרבה כסף, ולחברה ענקית קל לספוג את זה הרבה יותר מאשר למתחרה קטנה.\n\nומי עוד עשוי להרגיש את זה: סטארטאפים ישראליים בתחום, שאולי יצטרכו להשקיע יותר בעמידה בדרישות כדי למכור בארה\"ב. מצד שני, לחברות שמפתחות כלי בטיחות ובקרה ל-AI זה יכול לפתוח שוק.",
-      "importance": 7,
-      "topics": [
-        "רגולציית AI",
-        "ביג טק",
-        "קונגרס",
-        "בטיחות AI"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "War, Extreme Weather Put Crops on Track for Best Year Since 2021",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "מחירי היבולים החקלאיים בדרך לסגור את 2026 עם העלייה השנתית החדה ביותר מאז 2021.\n\nמה שמרתק כאן הוא השילוב: מתחים גאופוליטיים ומזג אוויר קיצוני שיבשו את האספקה במקביל, וזה מעלה את הסיכון שמחירי המזון יעלו מהר יותר ב-2027.\n\nוההשפעה לא נעצרת בסופר. מזון לבעלי חיים מתייקר, מה שעלול להגיע למחירי הבשר, החלב והביצים. ואם האינפלציה תתחמם, לבנקים המרכזיים יהיה קשה יותר להוריד ריבית, וזה כבר נוגע גם למשכנתאות. בישראל, שמייבאת הרבה מהדגנים שלה, שווה לשים לב גם לשער הדולר.",
-      "importance": 7,
-      "topics": [
-        "מזון",
-        "אינפלציה",
-        "אקלים",
-        "סחורות"
-      ],
-      "tag": "גלובלי"
     },
     {
       "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
@@ -229,9 +201,47 @@
         "יפן"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "שוק המניות בארה\"ב נהיה השנה זול יותר, ובלי לרדת. לפי MarketWatch זה עדיין לא אומר שאפשר להתלהב.\n\nאיך זה עובד: כשרווחי החברות (או התחזיות לרווחים) עולים מהר יותר ממחירי המניות, משלמים פחות על כל שקל של רווח. אבל \"זול יותר\" זה לא בהכרח זול, ונקודת הפתיחה חשובה לתשואות בהמשך.\n\nוזה נוגע גם למי שלא קונה מניות בעצמו: הרבה פנסיות וקרנות השתלמות בישראל חשופות לשוק האמריקאי, כך שרמת המחירים שם משפיעה על החיסכון של הרבה מאיתנו. שווה לשים לב לזה כשנכנסים ל-2027.",
+      "importance": 7,
+      "topics": [
+        "הערכות שווי",
+        "וול סטריט",
+        "תשואות"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "מערכת ניהול שדה הקרב של Palantir, שנקראת Maven ומבוססת AI, עברה קצב הכנסות שנתי של מיליארד דולר. לפי אנליסט מ-William Blair, בשנת 2027 זה צפוי להגיע לשני מיליארד.\n\nמה שמרתק פה זה שבינה מלאכותית בצבא כבר מזמן לא נראית כמו ניסוי. הפנטגון מטמיע אותה בהיקפים של תשתית ממש.\n\nומעבר ל-Palantir, שווה לשים לב לחברות ביטחוניות ותיקות ולסטארטאפים בתחום, גם בישראל. כשהלקוח הביטחוני הגדול בעולם הולך לכיוון הזה, זה יכול לפתוח דלתות, אבל גם להעלות את הרף למי שרוצה להתחרות.",
+      "importance": 7,
+      "topics": [
+        "ביטחון",
+        "בינה מלאכותית",
+        "פנטגון"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "importance": 8,
+      "topics": [
+        "אבטחה סייבר",
+        "פריצות נתונים"
+      ],
+      "published": "Wed, 30 Dec 2026 17:05:00 +0000"
+    },
     {
       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
       "source": "The Verge",
@@ -246,28 +256,17 @@
       "published": "2026-12-30T09:28:47-05:00"
     },
     {
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/spacex-used-claude-to-train-grok/",
+      "summary": "כשמהנדסי טסלה גילו בחודש שעבר שהגישה שלהם לקלוד נחסמה מהרגע להרגע, הם אולי חשבתו בהתחלה שמדובר בתקלה או איזה סכסוך מסחרי. אבל תחקיר חדש של הניו יורק טיימס חושף סיפור אחר לגמרי – כזה שמתחיל בחברה אחרת של מאסק, עובר דרך עקיפת חסימות ומגיע עד למאגרי האימון של גרוק. רצו מיליון דוגמאות, נעצרו ב-100 אלף […] The post מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק appeared first on גיקטיים .",
       "importance": 8,
       "topics": [
         "AI",
-        "פרטיות"
+        "מלחמת AI",
+        "מחקר"
       ],
-      "published": "Wed, 30 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-      "importance": 7,
-      "topics": [
-        "אבטחה סייבר",
-        "הפרת נתונים"
-      ],
-      "published": "Wed, 30 Dec 2026 17:05:00 +0000"
+      "published": "Thu, 31 Dec 2026 08:02:51 +0000"
     },
     {
       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
@@ -276,9 +275,8 @@
       "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
       "importance": 7,
       "topics": [
-        "רגולציה",
-        "מדיניות",
-        "פלטפורמות סוציאליות"
+        "סוציאל מדיה",
+        "רגולציה"
       ],
       "published": "2026-12-30T10:23:46-05:00"
     },
@@ -290,8 +288,8 @@
       "importance": 7,
       "topics": [
         "AI",
-        "NVIDIA",
-        "שבבים"
+        "שבבים",
+        "NVIDIA"
       ],
       "published": "2026-12-30T08:00:00-05:00"
     },
@@ -303,22 +301,22 @@
       "importance": 7,
       "topics": [
         "AI",
-        "אבטחת סייבר"
+        "אבטחה סייבר"
       ],
       "published": "2026-12-30T07:00:00-05:00"
     },
     {
-      "title": "בני האדם כאלה מפגרים, ה-AI ינצח: ההקלטה הסודית שמביכה את מטא",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/meta-alexandr-wang-ai-will-replace-humans/",
-      "summary": "\"אני לא מבין למה שמישהו שמאמין ש-AI יחסל את רוב המשרות ויהפוך את האנושות לרלוונטית הרבה פחות ימהר לבנות את העתיד הזה\". את הדברים הללו כתב באוגוסט האחרון מארק צוקרברג, מנכ\"ל ומייסד מטא, במניפסט שפרסם. מתברר שבאותו קיץ בדיוק, מי שצוקרברג בחר שיעמוד בראש חטיבת ה-AI שלו סיפק תשובה די מעניינת לשאלה הזאת. גם את […] The post בני האדם כאלה מפגרים, ה-AI ינצח: ההקלטה הסודית שמביכה את מטא appeared first on ג",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "source": "Wired",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
       "importance": 7,
       "topics": [
-        "Meta",
         "AI",
-        "AGI"
+        "פרטיות",
+        "סוכנים"
       ],
-      "published": "Wed, 30 Dec 2026 08:43:35 +0000"
+      "published": "Wed, 30 Dec 2026 11:00:00 +0000"
     },
     {
       "title": "Trump signs ban on prediction market gambling involving war and death",
@@ -328,7 +326,7 @@
       "importance": 6,
       "topics": [
         "רגולציה",
-        "מדיניות"
+        "מדיניות ממשלתית"
       ],
       "published": "2026-12-30T13:25:25-05:00"
     }
