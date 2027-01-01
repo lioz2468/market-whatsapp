@@ -1,206 +1,234 @@
 {
-  "generated_at": "2026-12-31T10:29:01.458853+00:00",
+  "generated_at": "2027-01-01T06:45:05.363013+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-      "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-      "importance": 8,
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "importance": 9,
       "topics": [
-        "קובה",
+        "איראן",
         "ארצות הברית",
         "גיאופוליטיקה"
       ],
-      "published": "Wed, 30 Dec 2026 07:19:32 -0500"
+      "published": "Thu, 31 Dec 2026 12:33:17 GMT"
     },
     {
-      "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-      "importance": 8,
-      "topics": [
-        "אסון",
-        "קשמיר",
-        "הודו"
-      ],
-      "published": "Thu, 31 Dec 2026 09:34:08 GMT"
-    },
-    {
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "importance": 8,
-      "topics": [
-        "מוזמביק",
-        "ביטחון",
-        "דרום אפריקה"
-      ],
-      "published": "Thu, 31 Dec 2026 01:16:09 GMT"
-    },
-    {
-      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
-      "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
-      "importance": 8,
-      "topics": [
-        "גיאופוליטיקה",
-        "איראן",
-        "שווקים"
-      ],
-      "published": "Thu, 31 Dec 2026 08:39:21 +0000"
-    },
-    {
-      "title": "ספינות המלחמה שבדרך למזה\"ת - והאיום מטהרן: \"מוכנים למלחמה יותר מאי פעם\"",
+      "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/r1m111qxg7l",
-      "summary": "בישראל עוקבים בדריכות אחר המתיחות בין וושינגטון לטהרן והאפשרות לחידוש הלחימה, וחרף הגעה של משחתת ואוניית סער מסינגפור, בשלב זה עדיין אין תגבור אמריקני משמעותי באזור. התיאום בין ישראל לארה\"ב נמשך, ושר החוץ של איראן עבאס עראקצ'י שוב שיגר איום והוסיף: \"האמריקנים לא רציניים בשיחות\"",
-      "importance": 8,
+      "url": "https://www.ynet.co.il/news/article/hj2f3gez7e",
+      "summary": "דריכות בישראל - כשהכול תלוי בטראמפ: למרות פריסה של שתי נושאות מטוסים, 250 מטוסי קרב ו-114 כלי שיט, טרם נרשמה האצה בהצבת הכוחות. התרחישים, ותמונות הלוויין: \"איראן מנסה למנוע את תקיפת הר המכוש ע\"י כוחות מיוחדים\"",
+      "importance": 9,
       "topics": [
         "איראן",
         "ישראל",
-        "ארה״ב"
+        "ארה\"ב"
       ],
-      "published": "Thu, 31 Dec 2026 11:18:42 +0200"
+      "published": "Fri, 01 Jan 2027 00:57:06 +0200"
     },
     {
       "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
       "source": "NPR World",
       "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
       "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-      "importance": 7,
+      "importance": 8,
       "topics": [
         "אוקראינה",
         "רוסיה",
-        "שלום"
+        "דיפלומטיה"
       ],
       "published": "Thu, 31 Dec 2026 04:56:52 -0500"
     },
     {
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "שלום"
+        "ארצות הברית",
+        "קנדה",
+        "כלכלה"
       ],
-      "published": "Thu, 31 Dec 2026 06:49:42 GMT"
+      "published": "Fri, 01 Jan 2027 04:10:27 GMT"
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "importance": 7,
+      "title": "טראמפ: \"אין תכנון מיידי\" | צה\"ל דוחף לפעולה באיראן, מול חלון הזדמנויות שנסגר",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/yokra15008654",
+      "summary": "בצה\"ל סבורים כי יש לנצל את המאזן הפוליטי בארה\"ב לפני השבעת הקונגרס החדש, אך הנשיא שכבר ביטל תקיפות ברגע האחרון, ממשיך לשגר מסרים סותרים. \"לא הייתי מספר לכם אם היינו עומדים לעשות את זה\", אמר לכתבים בחגיגות השנה החדשה באחוזתו. במערכת הביטחון חוששים ממיסקלקולציה של טהרן, שמכנסת מפגש אזורי: \"לא נזנח את הדיפלומטיה, ולא ניכנע לתכתיבים\"",
+      "importance": 8,
       "topics": [
-        "סודן",
-        "ביטחון",
-        "עיתונות"
+        "איראן",
+        "ישראל",
+        "ארה\"ב"
       ],
-      "published": "Thu, 31 Dec 2026 10:21:51 GMT"
+      "published": "Fri, 01 Jan 2027 05:36:10 +0200"
     },
     {
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "title": "The year ahead: What the world can expect in 2027",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
+      "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+      "importance": 7,
+      "topics": [
+        "ארצות הברית",
+        "לטינו אמריקה",
+        "גיאופוליטיקה"
+      ],
+      "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+    },
+    {
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+      "importance": 7,
+      "topics": [
+        "הודו",
+        "אסון טבע",
+        "קשמיר"
+      ],
+      "published": "Thu, 31 Dec 2026 06:13:35 -0500"
+    },
+    {
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
       "importance": 7,
       "topics": [
         "קובה",
-        "ארה״ב",
+        "ארצות הברית",
         "גיאופוליטיקה"
       ],
-      "published": "Wed, 30 Dec 2026 16:12:12 GMT"
+      "published": "Thu, 31 Dec 2026 21:09:02 GMT"
     },
     {
-      "title": "What’s next for the global economy in 2027?",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "importance": 7,
       "topics": [
-        "כלכלה עולמית",
-        "אנרגיה",
-        "בינה מלאכותית"
+        "ארצות הברית",
+        "סחר בינלאומי",
+        "כלכלה"
       ],
-      "published": "Thu, 31 Dec 2026 09:56:11 +0000"
+      "published": "Thu, 31 Dec 2026 07:20:23 GMT"
+    },
+    {
+      "title": "Putin hails war effort as Russians wish for peace",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "importance": 7,
+      "topics": [
+        "רוסיה",
+        "אוקראינה",
+        "גיאופוליטיקה"
+      ],
+      "published": "Fri, 01 Jan 2027 06:01:15 +0000"
     }
   ],
   "business": [
     {
-      "title": "US to Impose 15% Tariff on Refined Copper Imports",
-      "source": "Bloomberg Markets",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
-      "summary": "ממחר ארה\"ב מטילה מכס של 15% על ייבוא נחושת מזוקקת, ובינואר 2028 הוא אמור לעלות ל-30%. המכס כולל גם סגסוגות נחושת.\n\nזה מרתק כי נחושת נמצאת כמעט בכל מקום: רשתות חשמל, רכבים, בנייה. יצרנים אמריקאים של נחושת עשויים להרוויח, ומי שקונה אותה כחומר גלם עלול לשלם יותר.\n\nומה שפחות רואים במבט ראשון: גם מרוץ ה-AI קשור לזה. חוות שרתים צריכות המון חשמל ותשתיות, ולכן הרבה נחושת. ואם פחות סחורה תזרום לארה\"ב, זה יכול להשפיע על ההיצע והמחירים גם בשאר העולם.",
+      "title": "Four changes affecting investment portfolios in 2027",
+      "source": "גלובס כללי",
+      "url": "https://en.globes.co.il/en/article-1001569811#utm_source=RSS",
+      "summary": "מחר מתחילה 2027, ואיתה ארבעה שינויים שנוגעים לתיק ההשקעות שלך: דמי ניהול גבוהים יותר, תקן דיווח חדש לחברות, ושינויי מיסוי בהשקעות ובפנסיה.\n\nשווה לשים לב, כי חלק מזה יכול להשפיע על מה שנשאר לך נטו לאורך שנים. זה זמן טוב לפתוח את הדוחות ולבדוק כמה אתה משלם היום.\n\nויש גם השפעה פחות ברורה: תקן דיווח חדש יכול לשנות את האופן שבו רווחים מוצגים, כך שהשוואה לשנים קודמות תדרוש קצת יותר זהירות. גם מי שמושקע רק דרך הפנסיה חשוף לזה, כי חלק מהכסף שלו נמצא במניות של חברות כאלה.",
+      "importance": 9,
+      "topics": [
+        "מיסוי",
+        "פנסיה",
+        "דמי ניהול",
+        "רגולציה"
+      ],
+      "tag": "ישראל"
+    },
+    {
+      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "summary": "הנפט מזנק ב-6% אחרי דיווח בניו יורק טיימס שטראמפ שוקל תקיפות משמעותיות חדשות באיראן. וזה קורה ביום האחרון של שנה שבדרך להיות החזקה ביותר לנפט מזה חמש שנים.\n\nמה שמרתק פה הוא שמספיק דיווח על כך שהאפשרות על השולחן כדי להזיז את השוק ככה. החשש הוא מפגיעה באספקה מהמפרץ.\n\nוזה לא נעצר בתחנת הדלק. חברות תעופה ותובלה מרגישות את זה בעלויות, ואם המחירים יישארו גבוהים, זה יכול ללחוץ על האינפלציה ולהקשות על בנקים מרכזיים להוריד ריבית. משם זה כבר עלול להגיע גם למשכנתאות.",
       "importance": 8,
       "topics": [
-        "מכסים",
-        "נחושת",
-        "סחר"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "China Curbs ‘Cash-for-Clunkers’ Subsidy, Showing Stimulus Limits",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "סין מתכננת לצמצם את רשימת המוצרים בתוכנית הדגל שלה לסבסוד צרכנים, זו שמעודדת להחליף מוצרים ישנים בחדשים.\n\nלמה זה קורה: ההשפעה של התוכנית על הצמיחה הולכת ונחלשת, וזה מראה כמה רחוק אפשר להגיע עם תמריצים. סבסוד יכול להקדים קניות, אבל קשה לו לייצר ביקוש לאורך זמן.\n\nומעבר לסין: אם הקניות בבית ייחלשו, יצרנים סיניים עשויים לדחוף יותר סחורה לחו\"ל. זה יכול להוזיל מוצרים לצרכנים, גם בישראל, ולהקשות על המתחרים שלהם. מרתק לראות במה בייג'ינג תבחר להשתמש עכשיו כדי לתמוך בצמיחה.",
-      "importance": 7,
-      "topics": [
-        "סין",
-        "סובסידיות",
-        "צריכה",
-        "צמיחה"
+        "נפט",
+        "איראן",
+        "גיאופוליטיקה"
       ],
       "tag": "גלובלי"
     },
     {
-      "title": "The Fed may be finished hiking sooner than markets think. Why this strategist sees a dovish pivot coming.",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
-      "summary": "הפד אולי קרוב לסוף העלאות הריבית יותר ממה שהשוק חושב. לפחות לפי טום לי, אסטרטג מוכר בוול סטריט, שצופה שבשנה הבאה, 2027, הבנק המרכזי יעבור לעמדה ניטרלית ואחר כך יתחיל להקל.\n\nמה שמרתק כאן הוא הפער בין התחזית שלו לציפיות בשוק. זו כמובן רק הערכה אחת, אבל אם היא תתממש, ההשפעה תגיע רחוק מעבר למניות: לסטארטאפים ישראלים שמחפשים מימון, לחברות נדל\"ן ממונפות ולשער הדולר-שקל, כי ציפיות לריבית בארה\"ב משפיעות על תנועת הכסף בעולם.",
-      "importance": 7,
-      "topics": [
-        "פד",
-        "ריבית",
-        "מדיניות מוניטרית"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
       "source": "CNBC Top News",
       "url": "",
-      "summary": "Oracle עשויה לרכוש מ-Broadcom שבבים עבור OpenAI בהיקף של עד 15.7 מיליארד דולר, ולהשכיר לה אותם. כך לפי דיווח ב-The Information.\n\nמדובר בשבבים מותאמים אישית להרצת מודלים (inference), השלב שבו ה-AI עונה למשתמשים. זה יכול להקטין את התלות של OpenAI ב-Nvidia.\n\nמה שמרתק פה הוא המודל: Oracle הופכת גם למעין מממנת של התשתית, וכך לוקחת על עצמה חלק מהסיכון. שווה לעקוב גם מהזווית הישראלית, כי לשתי יצרניות השבבים יש פעילות פיתוח בארץ, והתחרות ביניהן יכולה להשפיע על הביקוש למהנדסים כאן.",
-      "importance": 7,
+      "summary": "לפי הפנטגון, סין תרגלה דרכים להשאיר את כוחות ארה\"ב מחוץ לעימות על טייוואן, האי שמייצר בערך 90% מהשבבים המתקדמים בעולם. במקביל היא הרחיבה את האפשרויות שלה לתקוף אותו, להטיל עליו מצור או להשתלט עליו.\n\nשווה לשים לב לעניין המצור: גם בלי פלישה, שיבוש בתנועה הימית יכול לפגוע באספקת השבבים. וזה כבר הרבה מעבר ל-NVIDIA או Apple. יצרניות רכב, חוות שרתים לבינה מלאכותית וחברות ציוד רפואי תלויות בשרשרת הזאת, וכך גם מי שמושקע במדדים שבהם לחברות הטכנולוגיה יש משקל גדול.\n\nתרגול הוא עדיין לא החלטה לפעול, אבל הוא מראה למה סין מתכוננת.",
+      "importance": 8,
       "topics": [
+        "טייוואן",
+        "סין",
         "שבבים",
-        "OpenAI",
-        "Nvidia",
-        "תשתיות AI"
+        "שרשראות אספקה"
+      ],
+      "tag": "גלובלי"
+    },
+    {
+      "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "תשואת האג\"ח של ממשלת ארה\"ב ל-10 שנים צפויה לסיים את 2026 מעל 5%, לראשונה בסוף שנה מאז 2001.\n\nזה מרתק, כי זו אחת הריביות הכי חשובות בעולם. ממנה נגזרות משכנתאות והלוואות בארה\"ב, והיא משפיעה על התמחור של כמעט כל נכס. כשאפשר לקבל יותר מ-5% מאג\"ח ממשלתית, מניות צריכות להצדיק הרבה יותר את הסיכון.\n\nוההשפעה העקיפה: גם מי שמשקיע מישראל במדדים אמריקאיים יכול להרגיש את זה, בעיקר בחברות צמיחה שהשווי שלהן נשען על רווחים עתידיים. גם לממשלות ולחברות עם הרבה חוב, מחזור ההלוואות נעשה יקר יותר.",
+      "importance": 8,
+      "topics": [
+        "אג\"ח",
+        "ריבית",
+        "אינפלציה",
+        "ארה\"ב"
       ],
       "tag": "ארה\"ב"
     },
     {
-      "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
-      "source": "Bloomberg Markets",
+      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+      "source": "CNBC Top News",
       "url": "",
-      "summary": "ענקית הבנקאות היפנית SMFG סיכמה לרכוש שליטה ב-Yes Bank ההודי בעסקה של 5.7 מיליארד דולר, ההשקעה הזרה הגדולה ביותר אי פעם במגזר הפיננסי בהודו.\n\nמה שמרתק: Yes Bank נזקק ב-2020 לתוכנית חילוץ, ועכשיו הוא יעד אסטרטגי. ביפן האוכלוסייה מזדקנת והצמיחה איטית, אז הבנקים מחפשים את המנוע הבא בחוץ.\n\nההשפעה יכולה להגיע רחוק: בנקים הודיים יקבלו מתחרה עם כיס עמוק, וגופים זרים נוספים עשויים לבחון עסקאות דומות. גם למי שמשקיע בשווקים מתעוררים שווה לעקוב, כי זו הבעת אמון גדולה בהודו.",
-      "importance": 7,
+      "summary": "יותר ממיליון דולר ביום: לשם זינקו בסתיו מחירי ההובלה של נפט מהמפרץ הפרסי לאסיה, אחרי שאיראן הסלימה את התקיפות על מיכליות במצר הורמוז. ולפי CNBC, העסקה הכי טובה של 2026 הייתה בכלל לא AI, אלא קרן סל שעוקבת אחרי מחירי ההובלה האלה.\n\nמה שמרתק פה הוא שהסיפור לא נגמר בנפט. כשהשינוע מתייקר ככה, בתי זיקוק באסיה עלולים לחפש ספקים רחוקים מהמפרץ, והעלות יכולה לחלחל לדלק, לטיסות ולמוצרים שמיוצרים שם. גם מי שלא נוגע בשוק האנרגיה עשוי להרגיש את זה בכיס.",
+      "importance": 8,
       "topics": [
-        "בנקאות",
-        "הודו",
-        "השקעות זרות",
-        "יפן"
+        "נפט",
+        "הורמוז",
+        "שילוח",
+        "אנרגיה"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
+      "summary": "ארה\"ב סוגרת את הדלת בפני מכוניות סיניות עד 2042 לפחות: הנשיא טראמפ חתם ביום רביעי על החוק, אחרי שמחוקקים הזהירו מסיכון לביטחון הלאומי.\n\nמה שמרתק פה הוא טווח הזמן. זה כבר הרבה מעבר לעוד סיבוב במלחמת הסחר, ויצרניות הרכב צריכות לתכנן סביבו שנים קדימה.\n\nההשפעה הפחות ברורה: היצרניות בארה\"ב מקבלות הגנה מתחרות, והקונה האמריקאי עלול לשלם על זה במחיר. ובמקביל, היצרניות הסיניות עשויות להילחם חזק יותר על שווקים אחרים, כמו אירופה וגם ישראל.",
+      "importance": 8,
+      "topics": [
+        "רגולציה",
+        "רכב חשמלי",
+        "סין",
+        "סחר בינלאומי"
+      ],
+      "tag": "ארה\"ב"
+    },
+    {
+      "title": "Hapoalim says out loud what everyone knows",
+      "source": "גלובס שוק ההון",
+      "url": "",
+      "summary": "בנק הפועלים, אחד מעמודי התווך של המערכת הפיננסית בישראל, אומר בגלוי: בגלל הבינה המלאכותית הוא לא צריך כל כך הרבה עובדים.\n\nזה מרתק כי על זה מדברים הרבה, אבל כשבנק גדול אומר את זה בפשטות, השיחה עוברת מתחזיות להחלטות ניהוליות. ייתכן שגם בנקים וחברות ביטוח אחרים ירגישו עכשיו יותר בנוח ללכת לשם.\n\nההשפעה העקיפה יכולה להגיע לצעירים שמחפשים משרה ראשונה, לחברות ההשמה ואפילו לשוק המשרדים. פחות עובדים זה בסוף גם פחות שולחנות. שווה לעקוב מי יהיה הבא בתור.",
+      "importance": 8,
+      "topics": [
+        "בינה מלאכותית",
+        "תעסוקה",
+        "בנקאות"
+      ],
+      "tag": "ישראל"
     },
     {
       "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
@@ -227,33 +255,34 @@
         "פנטגון"
       ],
       "tag": "ארה\"ב"
+    },
+    {
+      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "source": "CNBC Top News",
+      "url": "",
+      "summary": "הזהב רשם את הירידה החדה ביותר שלו מאז 2013, וזה מגיע עד לשוק ההלוואות בהודו.\n\nשם לוקחים הרבה הלוואות כשהזהב משמש כבטוחה, והתחום צמח כל כך מהר שמוקדם יותר השנה Bain Capital, Blackstone והענקית היפנית MUFG השקיעו בגופי אשראי חוץ-בנקאיים שם.\n\nהבעיה: כשהזהב יורד, הבטוחה שווה פחות. לווים עלולים להידרש להחזיר חלק מהכסף, ומלווים עלולים למכור זהב וללחוץ עוד על המחיר.\n\nזה יכול להגיע גם לצריכה של משקי בית בהודו ולבנקים שמממנים את המלווים. מרתק לראות איך נכס שנחשב \"מקלט בטוח\" הופך פתאום למקור סיכון.",
+      "importance": 7,
+      "topics": [
+        "זהב",
+        "הלוואות",
+        "הודו"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-      "importance": 8,
-      "topics": [
-        "אבטחה סייבר",
-        "פריצות נתונים"
-      ],
-      "published": "Wed, 30 Dec 2026 17:05:00 +0000"
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title": "2026’s biggest power play",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
       "importance": 8,
       "topics": [
+        "Meta",
         "AI",
-        "אבטחה סייבר",
-        "Google"
+        "תשתיות"
       ],
-      "published": "2026-12-30T09:28:47-05:00"
+      "published": "2026-12-31T07:00:00-05:00"
     },
     {
       "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק",
@@ -262,73 +291,74 @@
       "summary": "כשמהנדסי טסלה גילו בחודש שעבר שהגישה שלהם לקלוד נחסמה מהרגע להרגע, הם אולי חשבתו בהתחלה שמדובר בתקלה או איזה סכסוך מסחרי. אבל תחקיר חדש של הניו יורק טיימס חושף סיפור אחר לגמרי – כזה שמתחיל בחברה אחרת של מאסק, עובר דרך עקיפת חסימות ומגיע עד למאגרי האימון של גרוק. רצו מיליון דוגמאות, נעצרו ב-100 אלף […] The post מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק appeared first on גיקטיים .",
       "importance": 8,
       "topics": [
-        "AI",
-        "מלחמת AI",
-        "מחקר"
+        "xAI",
+        "Anthropic",
+        "אתיקה"
       ],
       "published": "Thu, 31 Dec 2026 08:02:51 +0000"
     },
     {
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are […]",
-      "importance": 7,
-      "topics": [
-        "סוציאל מדיה",
-        "רגולציה"
-      ],
-      "published": "2026-12-30T10:23:46-05:00"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
       "importance": 7,
       "topics": [
         "AI",
-        "שבבים",
-        "NVIDIA"
+        "אנרגיה"
       ],
-      "published": "2026-12-30T08:00:00-05:00"
+      "published": "Thu, 31 Dec 2026 16:10:00 +0000"
     },
     {
-      "title": "The year AI hacked it all",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+      "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/bank-leumi-meta-phishing-supreme-court/",
+      "summary": "לא כך ציפו לבלות את סוף השנה האזרחית במחלקה המשפטית של מטא… רק לפני שבועיים הוציא בית הדין לתחרות צו מניעה ארעי נגד מטא, לאחר שזו חסמה את הפעילות של Instinct, סוכן ה-AI הסופר-פופולרי בישראל, בוואטסאפ. בהמשך הגיעה מטא להסכמות עם רשות התחרות והסוכן חזר לפעילות. אבל אם נדמה לכם שכאן הסתיימו כאבי הראש של […] The post פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון appeared first on גיקט",
+      "importance": 7,
+      "topics": [
+        "מטא",
+        "רגולציה",
+        "AI"
+      ],
+      "published": "Thu, 31 Dec 2026 17:12:35 +0000"
+    },
+    {
+      "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/claude-desktop-sift-chat-titles/",
+      "summary": "אחרי שבוע סוער במיוחד והתנצלות פומבית על איסוף מידע ממחשבי המשתמשים, באנת'רופיק רק רצו לסגור את 2026 בשקט. אלא שהסערה שלחה חוקר AI לחטט בקובצי ה-cache של קלוד על המק שלו – ושם הוא גילה שחברה חיצונית קיבלה מידע שהעדיף לשמור לעצמו. מה הקשר בין ויטמין B12 להונאות ברשת? \"כבר הפסקתי להשתמש בקלוד, אבל עכשיו […] The post לא שוב! חוקר גילה עוד כלי מעקב בקלוד appeared first on גיקטיים .",
       "importance": 7,
       "topics": [
         "AI",
-        "אבטחה סייבר"
+        "אבטחה",
+        "Anthropic"
       ],
-      "published": "2026-12-30T07:00:00-05:00"
+      "published": "Thu, 31 Dec 2026 15:39:31 +0000"
     },
     {
-      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
-      "source": "Wired",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
-      "importance": 7,
-      "topics": [
-        "AI",
-        "פרטיות",
-        "סוכנים"
-      ],
-      "published": "Wed, 30 Dec 2026 11:00:00 +0000"
-    },
-    {
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
       "importance": 6,
       "topics": [
-        "רגולציה",
-        "מדיניות ממשלתית"
+        "AI",
+        "מחקר"
       ],
-      "published": "2026-12-30T13:25:25-05:00"
+      "published": "Thu, 31 Dec 2026 19:27:58 +0000"
+    },
+    {
+      "title": "החברה שבה השקיע סם אלטמן רוצה להחזיר את רובוטי המשלוחים לתל אביב. יש רק בעיה אחת",
+      "source": "גיקטיים",
+      "url": "https://www.geektime.co.il/coco-robotics-are-coming-to-israel/",
+      "summary": "כמעט קשה לזכור, אבל בתחילת העשור הנוכחי קרה בישראל משהו מפתיע יחסית בתחום המשלוחים, כאשר רובוטים אוטונומיים החלו לבצע משלוחים ברחובות תל אביב. ביולי 2022, בעקבות ציוץ שהפך לוויראלי בטוויטר (היי, אז זה עוד לא היה X), הודיעה העירייה שעצרה את פעילות הרובוטים. מאז אנחנו תלויים בשליחים בשר-ודם-וקטנועים-על-המדרכה בשביל כל משלוח. עכשיו, כארבע שנים וחצי […] The post החברה שבה השקיע סם אלטמן רוצה להחזיר את",
+      "importance": 6,
+      "topics": [
+        "רובוטיקה",
+        "אוטונומיה",
+        "starcorn"
+      ],
+      "published": "Thu, 31 Dec 2026 09:11:01 +0000"
     }
   ]
 }
