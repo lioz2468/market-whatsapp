@@ -1,45 +1,19 @@
 {
-  "generated_at": "2027-01-01T06:45:05.363013+00:00",
+  "generated_at": "2027-01-01T10:52:31.181900+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "importance": 9,
-      "topics": [
-        "איראן",
-        "ארצות הברית",
-        "גיאופוליטיקה"
-      ],
-      "published": "Thu, 31 Dec 2026 12:33:17 GMT"
-    },
-    {
-      "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/hj2f3gez7e",
-      "summary": "דריכות בישראל - כשהכול תלוי בטראמפ: למרות פריסה של שתי נושאות מטוסים, 250 מטוסי קרב ו-114 כלי שיט, טרם נרשמה האצה בהצבת הכוחות. התרחישים, ותמונות הלוויין: \"איראן מנסה למנוע את תקיפת הר המכוש ע\"י כוחות מיוחדים\"",
-      "importance": 9,
-      "topics": [
-        "איראן",
-        "ישראל",
-        "ארה\"ב"
-      ],
-      "published": "Fri, 01 Jan 2027 00:57:06 +0200"
-    },
-    {
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-      "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
       "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "דיפלומטיה"
+        "ארצות הברית",
+        "איראן",
+        "ביטחון"
       ],
-      "published": "Thu, 31 Dec 2026 04:56:52 -0500"
+      "published": "Fri, 01 Jan 2027 06:13:43 GMT"
     },
     {
       "title": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -48,24 +22,50 @@
       "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
       "importance": 8,
       "topics": [
-        "ארצות הברית",
-        "קנדה",
-        "כלכלה"
+        "מסחר",
+        "טריפים",
+        "קנדה"
       ],
       "published": "Fri, 01 Jan 2027 04:10:27 GMT"
     },
     {
-      "title": "טראמפ: \"אין תכנון מיידי\" | צה\"ל דוחף לפעולה באיראן, מול חלון הזדמנויות שנסגר",
-      "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/yokra15008654",
-      "summary": "בצה\"ל סבורים כי יש לנצל את המאזן הפוליטי בארה\"ב לפני השבעת הקונגרס החדש, אך הנשיא שכבר ביטל תקיפות ברגע האחרון, ממשיך לשגר מסרים סותרים. \"לא הייתי מספר לכם אם היינו עומדים לעשות את זה\", אמר לכתבים בחגיגות השנה החדשה באחוזתו. במערכת הביטחון חוששים ממיסקלקולציה של טהרן, שמכנסת מפגש אזורי: \"לא נזנח את הדיפלומטיה, ולא ניכנע לתכתיבים\"",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
       "importance": 8,
       "topics": [
+        "ארצות הברית",
         "איראן",
-        "ישראל",
-        "ארה\"ב"
+        "ביטחון"
       ],
-      "published": "Fri, 01 Jan 2027 05:36:10 +0200"
+      "published": "Thu, 31 Dec 2026 12:33:17 GMT"
+    },
+    {
+      "title": "Israeli attacks in Gaza kill 15, including two children",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
+      "importance": 8,
+      "topics": [
+        "עזה",
+        "ישראל",
+        "פלסטינים"
+      ],
+      "published": "Fri, 01 Jan 2027 08:36:29 +0000"
+    },
+    {
+      "title": "בין טראמפ לקונגרס הדמוקרטי: הדילמה של איזנקוט לקראת תקיפה אפשרית באיראן",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/sjc2jrngmx",
+      "summary": "פרסום ראשון: בעוד טראמפ מעוניין לנטרל את הגרעין והכלכלה האיראנית, 3 גורמים המקורבים לדמוקרטים מתריעים: חידוש המלחמה יהיה מכה קשה לאתחול היחסים עם ישראל ועלול לחסום אישור נשק וסיוע בקונגרס החדש",
+      "importance": 8,
+      "topics": [
+        "ישראל",
+        "איראן",
+        "אמריקה"
+      ],
+      "published": "Fri, 01 Jan 2027 09:53:45 +0200"
     },
     {
       "title": "The year ahead: What the world can expect in 2027",
@@ -87,50 +87,50 @@
       "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
       "importance": 7,
       "topics": [
+        "אסון",
         "הודו",
-        "אסון טבע",
         "קשמיר"
       ],
       "published": "Thu, 31 Dec 2026 06:13:35 -0500"
     },
     {
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
       "importance": 7,
       "topics": [
         "קובה",
         "ארצות הברית",
         "גיאופוליטיקה"
       ],
-      "published": "Thu, 31 Dec 2026 21:09:02 GMT"
+      "published": "Fri, 01 Jan 2027 10:41:37 GMT"
     },
     {
-      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "importance": 7,
       "topics": [
-        "ארצות הברית",
-        "סחר בינלאומי",
-        "כלכלה"
+        "אוקראינה",
+        "רוסיה",
+        "סכסוך"
       ],
-      "published": "Thu, 31 Dec 2026 07:20:23 GMT"
+      "published": "Thu, 31 Dec 2026 20:15:31 GMT"
     },
     {
-      "title": "Putin hails war effort as Russians wish for peace",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-      "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source": "BBC World",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
       "importance": 7,
       "topics": [
-        "רוסיה",
-        "אוקראינה",
-        "גיאופוליטיקה"
+        "סודאן",
+        "ביטחון",
+        "עיתונות"
       ],
-      "published": "Fri, 01 Jan 2027 06:01:15 +0000"
+      "published": "Thu, 31 Dec 2026 10:52:37 GMT"
     }
   ],
   "business": [
@@ -231,43 +231,45 @@
       "tag": "ישראל"
     },
     {
-      "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "שוק המניות בארה\"ב נהיה השנה זול יותר, ובלי לרדת. לפי MarketWatch זה עדיין לא אומר שאפשר להתלהב.\n\nאיך זה עובד: כשרווחי החברות (או התחזיות לרווחים) עולים מהר יותר ממחירי המניות, משלמים פחות על כל שקל של רווח. אבל \"זול יותר\" זה לא בהכרח זול, ונקודת הפתיחה חשובה לתשואות בהמשך.\n\nוזה נוגע גם למי שלא קונה מניות בעצמו: הרבה פנסיות וקרנות השתלמות בישראל חשופות לשוק האמריקאי, כך שרמת המחירים שם משפיעה על החיסכון של הרבה מאיתנו. שווה לשים לב לזה כשנכנסים ל-2027.",
-      "importance": 7,
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "summary": "טראמפ מעלה את המכס על רכבים מקנדה ל-35%, ולפי הבית הלבן זו תגובה לצעדים קנדיים שפוגעים בביטחון הלאומי של ארה\"ב.\n\nמה שמרתק פה זה שתעשיית הרכב בשתי המדינות שזורה זו בזו. חלקים ורכיבים חוצים את הגבול שוב ושוב, ויצרניות כמו GM, Ford, Toyota ו-Honda מייצרות בקנדה. כלומר, מכס שמכוון לשכנה יכול לפגוע גם בחברות אמריקאיות.\n\nושווה לשים לב למעגל הרחב יותר: ספקיות חלקים עלולות להיפגע, רכבים בארה\"ב עשויים להתייקר, ומדינות אחרות יבדקו היטב מה זה אומר על הסכמי סחר עם וושינגטון.",
+      "importance": 8,
       "topics": [
-        "הערכות שווי",
-        "וול סטריט",
-        "תשואות"
+        "מכסים",
+        "קנדה",
+        "רכב",
+        "סחר"
       ],
       "tag": "ארה\"ב"
     },
     {
-      "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
-      "source": "MarketWatch",
-      "url": "",
-      "summary": "מערכת ניהול שדה הקרב של Palantir, שנקראת Maven ומבוססת AI, עברה קצב הכנסות שנתי של מיליארד דולר. לפי אנליסט מ-William Blair, בשנת 2027 זה צפוי להגיע לשני מיליארד.\n\nמה שמרתק פה זה שבינה מלאכותית בצבא כבר מזמן לא נראית כמו ניסוי. הפנטגון מטמיע אותה בהיקפים של תשתית ממש.\n\nומעבר ל-Palantir, שווה לשים לב לחברות ביטחוניות ותיקות ולסטארטאפים בתחום, גם בישראל. כשהלקוח הביטחוני הגדול בעולם הולך לכיוון הזה, זה יכול לפתוח דלתות, אבל גם להעלות את הרף למי שרוצה להתחרות.",
-      "importance": 7,
-      "topics": [
-        "ביטחון",
-        "בינה מלאכותית",
-        "פנטגון"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "source": "CNBC Top News",
       "url": "",
-      "summary": "הזהב רשם את הירידה החדה ביותר שלו מאז 2013, וזה מגיע עד לשוק ההלוואות בהודו.\n\nשם לוקחים הרבה הלוואות כשהזהב משמש כבטוחה, והתחום צמח כל כך מהר שמוקדם יותר השנה Bain Capital, Blackstone והענקית היפנית MUFG השקיעו בגופי אשראי חוץ-בנקאיים שם.\n\nהבעיה: כשהזהב יורד, הבטוחה שווה פחות. לווים עלולים להידרש להחזיר חלק מהכסף, ומלווים עלולים למכור זהב וללחוץ עוד על המחיר.\n\nזה יכול להגיע גם לצריכה של משקי בית בהודו ולבנקים שמממנים את המלווים. מרתק לראות איך נכס שנחשב \"מקלט בטוח\" הופך פתאום למקור סיכון.",
-      "importance": 7,
+      "summary": "עסקה שהושגה ביוני האחרון התפרקה, ועכשיו, בפתח 2027, ארה\"ב ואיראן חלוקות על הסנקציות ועל המצור הימי. המומחים לא תמימי דעים לגבי הסיכוי להפסקת אש השנה, ויש תרחיש של עימות ממושך.\n\nזה חשוב כי מצור ימי נוגע ישר בצווארי בקבוק של הסחר העולמי ובמחירי האנרגיה.\n\nופה ההשפעה הפחות מובנת מאליה: אנרגיה יקרה מחלחלת להובלה, לטיסות ולמחירי מוצרים. אם זה מזין את האינפלציה, לבנקים המרכזיים יהיה קשה יותר להוריד ריבית, וזה כבר יכול להגיע גם למשכנתא ולתיק ההשקעות.",
+      "importance": 8,
       "topics": [
-        "זהב",
-        "הלוואות",
-        "הודו"
+        "איראן",
+        "סנקציות",
+        "מצור ימי",
+        "אנרגיה"
       ],
       "tag": "גלובלי"
+    },
+    {
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "source": "MarketWatch",
+      "url": "",
+      "summary": "ריביות המשכנתא בארה\"ב תקועות מעל 7%, וככה נסגרת שנה קשה לקוני הדירות שם. 2026 הייתה אמורה להיות שנת האיפוס של שוק הדיור, וזה פשוט לא קרה. לפי MarketWatch, גם 2027 שמתחילה מחר אולי לא תהיה הרבה יותר טובה.\n\nמה שמעניין זה האפקט מסביב: כשקשה לקנות, יותר אנשים נשארים בשכירות, ופחות עסקאות יכולות להשפיע גם על קבלנים, חברות שיפוצים ומוכרי רהיטים. גם ישראלים שמושקעים בנדל\"ן אמריקאי צריכים לשים לב, כי מימון יקר לוחץ על התשואות.",
+      "importance": 7,
+      "topics": [
+        "משכנתאות",
+        "ריבית",
+        "שוק הנדל\"ן"
+      ],
+      "tag": "ארה\"ב"
     }
   ],
   "tech": [
@@ -278,36 +280,11 @@
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
       "importance": 8,
       "topics": [
+        "AI",
         "Meta",
-        "AI",
-        "תשתיות"
-      ],
-      "published": "2026-12-31T07:00:00-05:00"
-    },
-    {
-      "title": "מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/spacex-used-claude-to-train-grok/",
-      "summary": "כשמהנדסי טסלה גילו בחודש שעבר שהגישה שלהם לקלוד נחסמה מהרגע להרגע, הם אולי חשבתו בהתחלה שמדובר בתקלה או איזה סכסוך מסחרי. אבל תחקיר חדש של הניו יורק טיימס חושף סיפור אחר לגמרי – כזה שמתחיל בחברה אחרת של מאסק, עובר דרך עקיפת חסימות ומגיע עד למאגרי האימון של גרוק. רצו מיליון דוגמאות, נעצרו ב-100 אלף […] The post מאסק מודה: אימנו את גרוק על חשבון קלוד של אנת'רופיק appeared first on גיקטיים .",
-      "importance": 8,
-      "topics": [
-        "xAI",
-        "Anthropic",
-        "אתיקה"
-      ],
-      "published": "Thu, 31 Dec 2026 08:02:51 +0000"
-    },
-    {
-      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-      "importance": 7,
-      "topics": [
-        "AI",
         "אנרגיה"
       ],
-      "published": "Thu, 31 Dec 2026 16:10:00 +0000"
+      "published": "2026-12-31T07:00:00-05:00"
     },
     {
       "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
@@ -318,7 +295,7 @@
       "topics": [
         "מטא",
         "רגולציה",
-        "AI"
+        "ישראל"
       ],
       "published": "Thu, 31 Dec 2026 17:12:35 +0000"
     },
@@ -331,7 +308,7 @@
       "topics": [
         "AI",
         "אבטחה",
-        "Anthropic"
+        "Claude"
       ],
       "published": "Thu, 31 Dec 2026 15:39:31 +0000"
     },
@@ -348,17 +325,17 @@
       "published": "Thu, 31 Dec 2026 19:27:58 +0000"
     },
     {
-      "title": "החברה שבה השקיע סם אלטמן רוצה להחזיר את רובוטי המשלוחים לתל אביב. יש רק בעיה אחת",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/coco-robotics-are-coming-to-israel/",
-      "summary": "כמעט קשה לזכור, אבל בתחילת העשור הנוכחי קרה בישראל משהו מפתיע יחסית בתחום המשלוחים, כאשר רובוטים אוטונומיים החלו לבצע משלוחים ברחובות תל אביב. ביולי 2022, בעקבות ציוץ שהפך לוויראלי בטוויטר (היי, אז זה עוד לא היה X), הודיעה העירייה שעצרה את פעילות הרובוטים. מאז אנחנו תלויים בשליחים בשר-ודם-וקטנועים-על-המדרכה בשביל כל משלוח. עכשיו, כארבע שנים וחצי […] The post החברה שבה השקיע סם אלטמן רוצה להחזיר את",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
       "importance": 6,
       "topics": [
-        "רובוטיקה",
-        "אוטונומיה",
-        "starcorn"
+        "AI",
+        "אנרגיה",
+        "סטארטאפים"
       ],
-      "published": "Thu, 31 Dec 2026 09:11:01 +0000"
+      "published": "Thu, 31 Dec 2026 16:10:00 +0000"
     }
   ]
 }
