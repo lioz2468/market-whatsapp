@@ -1,249 +1,139 @@
 {
-  "generated_at": "2027-01-01T10:52:31.181900+00:00",
+  "generated_at": "2027-01-02T10:06:39.208444+00:00",
   "lookback_hours": 24,
   "world": [
     {
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "importance": 8,
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "source": "NPR World",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+      "summary": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "importance": 9,
       "topics": [
-        "ארצות הברית",
         "איראן",
-        "ביטחון"
+        "ישראל",
+        "ארה\"ב"
       ],
-      "published": "Fri, 01 Jan 2027 06:13:43 GMT"
+      "published": "Fri, 01 Jan 2027 18:48:46 -0500"
     },
     {
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "title": "What we know about US and Israel's latest strikes on Iran",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "importance": 8,
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "importance": 9,
       "topics": [
-        "מסחר",
-        "טריפים",
-        "קנדה"
-      ],
-      "published": "Fri, 01 Jan 2027 04:10:27 GMT"
-    },
-    {
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "importance": 8,
-      "topics": [
-        "ארצות הברית",
         "איראן",
-        "ביטחון"
+        "ישראל",
+        "ארה\"ב"
       ],
-      "published": "Thu, 31 Dec 2026 12:33:17 GMT"
+      "published": "Sat, 02 Jan 2027 09:33:32 GMT"
     },
     {
-      "title": "Israeli attacks in Gaza kill 15, including two children",
+      "title": "Iran pledges military response after new US-Israel attacks on key officials",
       "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-      "summary": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent.",
-      "importance": 8,
+      "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+      "importance": 9,
       "topics": [
-        "עזה",
-        "ישראל",
-        "פלסטינים"
+        "איראן",
+        "ארה\"ב",
+        "ישראל"
       ],
-      "published": "Fri, 01 Jan 2027 08:36:29 +0000"
+      "published": "Sat, 02 Jan 2027 09:03:12 +0000"
     },
     {
-      "title": "בין טראמפ לקונגרס הדמוקרטי: הדילמה של איזנקוט לקראת תקיפה אפשרית באיראן",
+      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+      "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+      "importance": 9,
+      "topics": [
+        "איראן",
+        "ארה\"ב",
+        "מפרץ פרסי"
+      ],
+      "published": "Sat, 02 Jan 2027 08:42:48 +0000"
+    },
+    {
+      "title": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+      "importance": 9,
+      "topics": [
+        "ישראל",
+        "אירן",
+        "ארה״ב"
+      ],
+      "published": "Sat, 02 Jan 2027 08:13:06 +0000"
+    },
+    {
+      "title": "\"מחכים לתוצאות\": ניסיון החיסול של חמינאי הבן - והפרטים על מטס \"פרא\"",
       "source": "Ynet חדשות",
-      "url": "https://www.ynet.co.il/news/article/sjc2jrngmx",
-      "summary": "פרסום ראשון: בעוד טראמפ מעוניין לנטרל את הגרעין והכלכלה האיראנית, 3 גורמים המקורבים לדמוקרטים מתריעים: חידוש המלחמה יהיה מכה קשה לאתחול היחסים עם ישראל ועלול לחסום אישור נשק וסיוע בקונגרס החדש",
-      "importance": 8,
+      "url": "https://www.ynet.co.il/news/article/ryhi8numqg",
+      "summary": "דובר צה\"ל אמר בהצהרתו כי יותר מ-200 מטוסי קרב השלימו מהלומה על אתרי שיגור הטילים ומערכות ההגנה האווירית באיראן, ואישר כי ישראל ניסתה לחסל את מוג'תבא חמינאי. על הנשק הכימי: \"לא איום ממשי על אזרחי ישראל\". על חיזבאללה: \"אם יעשה טעות - ישלם\"",
+      "importance": 9,
+      "topics": [
+        "איראן",
+        "ישראל",
+        "ביטחון"
+      ],
+      "published": "Sat, 02 Jan 2027 10:47:08 +0200"
+    },
+    {
+      "title": "איזנקוט בהצהרה ראשונה: \"הגיע הזמן לייצר מציאות חדשה במזרח התיכון\"",
+      "source": "Ynet חדשות",
+      "url": "https://www.ynet.co.il/news/article/r1uwfthfqx",
+      "summary": "רה\"מ אמר בהצהרה מצולמת אחרי פתיחת מבצע \"ברית אמת\" כי המטרות הן פגיעה ביכולות הצבאיות והגרעיניות של המשטר האיראני. \"הוא האיץ את המאמצים בחודשים האחרונים\", קבע. זה המסר לחיזבאללה, חמאס והחות'ים",
+      "importance": 9,
       "topics": [
         "ישראל",
         "איראן",
-        "אמריקה"
+        "ביטחון"
       ],
-      "published": "Fri, 01 Jan 2027 09:53:45 +0200"
+      "published": "Sat, 02 Jan 2027 02:23:16 +0200"
     },
     {
-      "title": "The year ahead: What the world can expect in 2027",
+      "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
       "source": "NPR World",
-      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
-      "summary": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
-      "importance": 7,
+      "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+      "summary": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+      "importance": 8,
       "topics": [
-        "ארצות הברית",
-        "לטינו אמריקה",
+        "איראן",
+        "ארה\"ב",
         "גיאופוליטיקה"
       ],
-      "published": "Fri, 01 Jan 2027 00:00:00 -0500"
+      "published": "Fri, 01 Jan 2027 07:23:19 -0500"
     },
     {
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "source": "NPR World",
-      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
-      "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-      "importance": 7,
-      "topics": [
-        "אסון",
-        "הודו",
-        "קשמיר"
-      ],
-      "published": "Thu, 31 Dec 2026 06:13:35 -0500"
-    },
-    {
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
       "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "importance": 7,
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "importance": 8,
       "topics": [
+        "איראן",
         "קובה",
-        "ארצות הברית",
-        "גיאופוליטיקה"
+        "ארה\"ב"
       ],
-      "published": "Fri, 01 Jan 2027 10:41:37 GMT"
+      "published": "Sat, 02 Jan 2027 03:28:53 GMT"
     },
     {
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "importance": 7,
+      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+      "importance": 8,
       "topics": [
-        "אוקראינה",
-        "רוסיה",
-        "סכסוך"
+        "איראן",
+        "ארה\"ב",
+        "ביטחון"
       ],
-      "published": "Thu, 31 Dec 2026 20:15:31 GMT"
-    },
-    {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "source": "BBC World",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "importance": 7,
-      "topics": [
-        "סודאן",
-        "ביטחון",
-        "עיתונות"
-      ],
-      "published": "Thu, 31 Dec 2026 10:52:37 GMT"
+      "published": "Sat, 02 Jan 2027 08:48:47 +0000"
     }
   ],
   "business": [
-    {
-      "title": "Four changes affecting investment portfolios in 2027",
-      "source": "גלובס כללי",
-      "url": "https://en.globes.co.il/en/article-1001569811#utm_source=RSS",
-      "summary": "מחר מתחילה 2027, ואיתה ארבעה שינויים שנוגעים לתיק ההשקעות שלך: דמי ניהול גבוהים יותר, תקן דיווח חדש לחברות, ושינויי מיסוי בהשקעות ובפנסיה.\n\nשווה לשים לב, כי חלק מזה יכול להשפיע על מה שנשאר לך נטו לאורך שנים. זה זמן טוב לפתוח את הדוחות ולבדוק כמה אתה משלם היום.\n\nויש גם השפעה פחות ברורה: תקן דיווח חדש יכול לשנות את האופן שבו רווחים מוצגים, כך שהשוואה לשנים קודמות תדרוש קצת יותר זהירות. גם מי שמושקע רק דרך הפנסיה חשוף לזה, כי חלק מהכסף שלו נמצא במניות של חברות כאלה.",
-      "importance": 9,
-      "topics": [
-        "מיסוי",
-        "פנסיה",
-        "דמי ניהול",
-        "רגולציה"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "summary": "הנפט מזנק ב-6% אחרי דיווח בניו יורק טיימס שטראמפ שוקל תקיפות משמעותיות חדשות באיראן. וזה קורה ביום האחרון של שנה שבדרך להיות החזקה ביותר לנפט מזה חמש שנים.\n\nמה שמרתק פה הוא שמספיק דיווח על כך שהאפשרות על השולחן כדי להזיז את השוק ככה. החשש הוא מפגיעה באספקה מהמפרץ.\n\nוזה לא נעצר בתחנת הדלק. חברות תעופה ותובלה מרגישות את זה בעלויות, ואם המחירים יישארו גבוהים, זה יכול ללחוץ על האינפלציה ולהקשות על בנקים מרכזיים להוריד ריבית. משם זה כבר עלול להגיע גם למשכנתאות.",
-      "importance": 8,
-      "topics": [
-        "נפט",
-        "איראן",
-        "גיאופוליטיקה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "לפי הפנטגון, סין תרגלה דרכים להשאיר את כוחות ארה\"ב מחוץ לעימות על טייוואן, האי שמייצר בערך 90% מהשבבים המתקדמים בעולם. במקביל היא הרחיבה את האפשרויות שלה לתקוף אותו, להטיל עליו מצור או להשתלט עליו.\n\nשווה לשים לב לעניין המצור: גם בלי פלישה, שיבוש בתנועה הימית יכול לפגוע באספקת השבבים. וזה כבר הרבה מעבר ל-NVIDIA או Apple. יצרניות רכב, חוות שרתים לבינה מלאכותית וחברות ציוד רפואי תלויות בשרשרת הזאת, וכך גם מי שמושקע במדדים שבהם לחברות הטכנולוגיה יש משקל גדול.\n\nתרגול הוא עדיין לא החלטה לפעול, אבל הוא מראה למה סין מתכוננת.",
-      "importance": 8,
-      "topics": [
-        "טייוואן",
-        "סין",
-        "שבבים",
-        "שרשראות אספקה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "US 10-Year Treasury Yields Set to End Year Above 5% for First Time in 25 Years",
-      "source": "Bloomberg Markets",
-      "url": "",
-      "summary": "תשואת האג\"ח של ממשלת ארה\"ב ל-10 שנים צפויה לסיים את 2026 מעל 5%, לראשונה בסוף שנה מאז 2001.\n\nזה מרתק, כי זו אחת הריביות הכי חשובות בעולם. ממנה נגזרות משכנתאות והלוואות בארה\"ב, והיא משפיעה על התמחור של כמעט כל נכס. כשאפשר לקבל יותר מ-5% מאג\"ח ממשלתית, מניות צריכות להצדיק הרבה יותר את הסיכון.\n\nוההשפעה העקיפה: גם מי שמשקיע מישראל במדדים אמריקאיים יכול להרגיש את זה, בעיקר בחברות צמיחה שהשווי שלהן נשען על רווחים עתידיים. גם לממשלות ולחברות עם הרבה חוב, מחזור ההלוואות נעשה יקר יותר.",
-      "importance": 8,
-      "topics": [
-        "אג\"ח",
-        "ריבית",
-        "אינפלציה",
-        "ארה\"ב"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-      "source": "CNBC Top News",
-      "url": "",
-      "summary": "יותר ממיליון דולר ביום: לשם זינקו בסתיו מחירי ההובלה של נפט מהמפרץ הפרסי לאסיה, אחרי שאיראן הסלימה את התקיפות על מיכליות במצר הורמוז. ולפי CNBC, העסקה הכי טובה של 2026 הייתה בכלל לא AI, אלא קרן סל שעוקבת אחרי מחירי ההובלה האלה.\n\nמה שמרתק פה הוא שהסיפור לא נגמר בנפט. כשהשינוע מתייקר ככה, בתי זיקוק באסיה עלולים לחפש ספקים רחוקים מהמפרץ, והעלות יכולה לחלחל לדלק, לטיסות ולמוצרים שמיוצרים שם. גם מי שלא נוגע בשוק האנרגיה עשוי להרגיש את זה בכיס.",
-      "importance": 8,
-      "topics": [
-        "נפט",
-        "הורמוז",
-        "שילוח",
-        "אנרגיה"
-      ],
-      "tag": "גלובלי"
-    },
-    {
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
-      "summary": "ארה\"ב סוגרת את הדלת בפני מכוניות סיניות עד 2042 לפחות: הנשיא טראמפ חתם ביום רביעי על החוק, אחרי שמחוקקים הזהירו מסיכון לביטחון הלאומי.\n\nמה שמרתק פה הוא טווח הזמן. זה כבר הרבה מעבר לעוד סיבוב במלחמת הסחר, ויצרניות הרכב צריכות לתכנן סביבו שנים קדימה.\n\nההשפעה הפחות ברורה: היצרניות בארה\"ב מקבלות הגנה מתחרות, והקונה האמריקאי עלול לשלם על זה במחיר. ובמקביל, היצרניות הסיניות עשויות להילחם חזק יותר על שווקים אחרים, כמו אירופה וגם ישראל.",
-      "importance": 8,
-      "topics": [
-        "רגולציה",
-        "רכב חשמלי",
-        "סין",
-        "סחר בינלאומי"
-      ],
-      "tag": "ארה\"ב"
-    },
-    {
-      "title": "Hapoalim says out loud what everyone knows",
-      "source": "גלובס שוק ההון",
-      "url": "",
-      "summary": "בנק הפועלים, אחד מעמודי התווך של המערכת הפיננסית בישראל, אומר בגלוי: בגלל הבינה המלאכותית הוא לא צריך כל כך הרבה עובדים.\n\nזה מרתק כי על זה מדברים הרבה, אבל כשבנק גדול אומר את זה בפשטות, השיחה עוברת מתחזיות להחלטות ניהוליות. ייתכן שגם בנקים וחברות ביטוח אחרים ירגישו עכשיו יותר בנוח ללכת לשם.\n\nההשפעה העקיפה יכולה להגיע לצעירים שמחפשים משרה ראשונה, לחברות ההשמה ואפילו לשוק המשרדים. פחות עובדים זה בסוף גם פחות שולחנות. שווה לעקוב מי יהיה הבא בתור.",
-      "importance": 8,
-      "topics": [
-        "בינה מלאכותית",
-        "תעסוקה",
-        "בנקאות"
-      ],
-      "tag": "ישראל"
-    },
-    {
-      "title": "Trump hikes Canada auto tariffs to 35%",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-      "summary": "טראמפ מעלה את המכס על רכבים מקנדה ל-35%, ולפי הבית הלבן זו תגובה לצעדים קנדיים שפוגעים בביטחון הלאומי של ארה\"ב.\n\nמה שמרתק פה זה שתעשיית הרכב בשתי המדינות שזורה זו בזו. חלקים ורכיבים חוצים את הגבול שוב ושוב, ויצרניות כמו GM, Ford, Toyota ו-Honda מייצרות בקנדה. כלומר, מכס שמכוון לשכנה יכול לפגוע גם בחברות אמריקאיות.\n\nושווה לשים לב למעגל הרחב יותר: ספקיות חלקים עלולות להיפגע, רכבים בארה\"ב עשויים להתייקר, ומדינות אחרות יבדקו היטב מה זה אומר על הסכמי סחר עם וושינגטון.",
-      "importance": 8,
-      "topics": [
-        "מכסים",
-        "קנדה",
-        "רכב",
-        "סחר"
-      ],
-      "tag": "ארה\"ב"
-    },
     {
       "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
       "source": "CNBC Top News",
@@ -259,83 +149,86 @@
       "tag": "גלובלי"
     },
     {
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "source": "MarketWatch",
+      "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+      "source": "CNBC Top News",
       "url": "",
-      "summary": "ריביות המשכנתא בארה\"ב תקועות מעל 7%, וככה נסגרת שנה קשה לקוני הדירות שם. 2026 הייתה אמורה להיות שנת האיפוס של שוק הדיור, וזה פשוט לא קרה. לפי MarketWatch, גם 2027 שמתחילה מחר אולי לא תהיה הרבה יותר טובה.\n\nמה שמעניין זה האפקט מסביב: כשקשה לקנות, יותר אנשים נשארים בשכירות, ופחות עסקאות יכולות להשפיע גם על קבלנים, חברות שיפוצים ומוכרי רהיטים. גם ישראלים שמושקעים בנדל\"ן אמריקאי צריכים לשים לב, כי מימון יקר לוחץ על התשואות.",
+      "summary": "השנה מזג האוויר עשוי להפוך לסיפור כלכלי. לפי CNBC, אל ניניו (התחממות של מי האוקיינוס השקט) צפוי להיות החזק ביותר מאז 1950, ועלול לייקר ב-2027 גם מזון וגם שילוח.\n\nהסיבה: הוא משבש גידולים חקלאיים ומסבך נתיבי הובלה.\n\nומה שפחות רואים במבט ראשון: ישראל מייבאת הרבה מהמזון שלה, כך שזה יכול להגיע גם לסופר כאן. ואם המחירים ילחצו על האינפלציה, זה עשוי להשפיע גם על החלטות הריבית. מרתק איך טמפרטורה של ים רחוק יכולה להגיע עד למשכנתא.",
       "importance": 7,
       "topics": [
-        "משכנתאות",
-        "ריבית",
-        "שוק הנדל\"ן"
+        "אל ניניו",
+        "מזון",
+        "שילוח",
+        "אקלים"
       ],
-      "tag": "ארה\"ב"
+      "tag": "גלובלי"
+    },
+    {
+      "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+      "source": "Bloomberg Markets",
+      "url": "",
+      "summary": "וול סטריט פותחת את 2027 עם הרבה תחזיות, אבל לפי בלומברג, דווקא התרחישים שלא נמצאים בהן עשויים להיות המשמעותיים ביותר השנה. בין הסיכונים שעל הפרק: כאוס סביב בינה מלאכותית ומשבר חוב.\n\nזה מרתק, כי שוק שמתכונן לתסריט מסוים עלול להגיב בחדות כשמגיע משהו אחר.\n\nוזה לא נשאר רק בוול סטריט. זעזוע בתחום ה-AI יכול להגיע גם להייטק הישראלי, לגיוסים ולמשרות. משבר חוב יכול לייקר הלוואות לעסקים ולהשפיע על שער הדולר-שקל ועל החסכונות בפנסיה.",
+      "importance": 7,
+      "topics": [
+        "סיכונים",
+        "בינה מלאכותית",
+        "חוב",
+        "כלכלה עולמית"
+      ],
+      "tag": "גלובלי"
     }
   ],
   "tech": [
     {
-      "title": "2026’s biggest power play",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "source": "The Verge",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
       "importance": 8,
       "topics": [
-        "AI",
-        "Meta",
-        "אנרגיה"
+        "אבטחה סייבר",
+        "הדלפת נתונים",
+        "AI"
       ],
-      "published": "2026-12-31T07:00:00-05:00"
+      "published": "2027-01-01T16:08:31-05:00"
     },
     {
-      "title": "פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/bank-leumi-meta-phishing-supreme-court/",
-      "summary": "לא כך ציפו לבלות את סוף השנה האזרחית במחלקה המשפטית של מטא… רק לפני שבועיים הוציא בית הדין לתחרות צו מניעה ארעי נגד מטא, לאחר שזו חסמה את הפעילות של Instinct, סוכן ה-AI הסופר-פופולרי בישראל, בוואטסאפ. בהמשך הגיעה מטא להסכמות עם רשות התחרות והסוכן חזר לפעילות. אבל אם נדמה לכם שכאן הסתיימו כאבי הראש של […] The post פרשת ההונאות בפייסבוק: בנק לאומי לוקח את מטא לבית המשפט העליון appeared first on גיקט",
-      "importance": 7,
+      "title": "Meet the new tech laws of 2027",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "importance": 8,
       "topics": [
-        "מטא",
         "רגולציה",
-        "ישראל"
+        "AI",
+        "רשתות חברתיות"
       ],
-      "published": "Thu, 31 Dec 2026 17:12:35 +0000"
+      "published": "2027-01-01T08:00:00-05:00"
     },
     {
-      "title": "לא שוב! חוקר גילה עוד כלי מעקב בקלוד",
-      "source": "גיקטיים",
-      "url": "https://www.geektime.co.il/claude-desktop-sift-chat-titles/",
-      "summary": "אחרי שבוע סוער במיוחד והתנצלות פומבית על איסוף מידע ממחשבי המשתמשים, באנת'רופיק רק רצו לסגור את 2026 בשקט. אלא שהסערה שלחה חוקר AI לחטט בקובצי ה-cache של קלוד על המק שלו – ושם הוא גילה שחברה חיצונית קיבלה מידע שהעדיף לשמור לעצמו. מה הקשר בין ויטמין B12 להונאות ברשת? \"כבר הפסקתי להשתמש בקלוד, אבל עכשיו […] The post לא שוב! חוקר גילה עוד כלי מעקב בקלוד appeared first on גיקטיים .",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+      "importance": 7,
+      "topics": [
+        "אבטחה סייבר",
+        "AI",
+        "פרטיות"
+      ],
+      "published": "2027-01-01T11:56:47-05:00"
+    },
+    {
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "importance": 7,
       "topics": [
         "AI",
-        "אבטחה",
-        "Claude"
+        "רובוטיקה",
+        "אוטומציה"
       ],
-      "published": "Thu, 31 Dec 2026 15:39:31 +0000"
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "מחקר"
-      ],
-      "published": "Thu, 31 Dec 2026 19:27:58 +0000"
-    },
-    {
-      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-      "importance": 6,
-      "topics": [
-        "AI",
-        "אנרגיה",
-        "סטארטאפים"
-      ],
-      "published": "Thu, 31 Dec 2026 16:10:00 +0000"
+      "published": "Fri, 01 Jan 2027 12:00:59 +0000"
     }
   ]
 }
